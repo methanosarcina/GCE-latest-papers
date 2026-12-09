@@ -192,7 +192,26 @@
             "publisherLabel": "Image inside publisher abstract section",
             "checkedAt": "2026-12-07T15:05:03.392076+00:00"
           },
-          "publisherImageStatus": "found"
+          "publisherImageStatus": "found",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": [
+              "basic-tools"
+            ]
+          }
         },
         {
           "id": "MED:43131756",
@@ -256,7 +275,28 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "access_restricted",
+          "pubTypes": [
+            "Review",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "review"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": [
+              "protein-function",
+              "imaging"
+            ]
+          }
         },
         {
           "id": "MED:43131757",
@@ -307,7 +347,27 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "pubTypes": [
+            "Review",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "review"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "application"
+            ],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "MED:43130020",
@@ -512,7 +572,24 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "access_restricted",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "MED:43126576",
@@ -621,7 +698,26 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "access_restricted",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [
+              "efficiency"
+            ],
+            "application": []
+          }
         },
         {
           "id": "MED:43117118",
@@ -720,7 +816,25 @@
             "caption": "",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13832638/"
           },
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "pubTypes": [
+            "research-article",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "ecoli"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "MED:43117078",
@@ -810,6 +924,32 @@
             "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/achre4/59/23/10.1021_acs.accounts.6c00703/1/ar6c00703_0008.png",
             "sha256": "521299c13342fe29a314aae7d4c576bfcd737d5df535cb2c23a8b83da23be2a4",
             "checkedAt": "2026-12-07T15:06:22.447717+00:00"
+          },
+          "pubTypes": [
+            "Review",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "review"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology",
+              "application"
+            ],
+            "innovation": [],
+            "application": [
+              "protein-function",
+              "imaging",
+              "therapeutics",
+              "basic-tools"
+            ]
           }
         },
         {
@@ -986,7 +1126,29 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "application"
+            ],
+            "innovation": [],
+            "application": [
+              "imaging",
+              "therapeutics"
+            ]
+          }
         },
         {
           "id": "MED:43124400",
@@ -1153,7 +1315,27 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "yeast"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [
+              "new-strategy",
+              "efficiency"
+            ],
+            "application": []
+          }
         },
         {
           "id": "MED:43100075",
@@ -1425,7 +1607,29 @@
             "caption": "Figure 1. Neurodegeneration-relevant Lys acetylation sites in αS. ( A ) αS sequence with positions 12, 21, 23, 32, 34, 43, 45, 58, 60, 80, 96, and 102 marked. ( B ) Solution NMR structure of micelle-bound αS (PDB: 1qx8) ( Ulmer et al., 2005 ). ( C ) Proposed structure of vesicle-bound αS based on electron paramagnetic resonance and fluorescence data, where the first ~100 residues form an amphipathic membrane-bound helix that matches vesicle curvature ( Jao et al., 2004 ;  Middleton and Rhoades, 2010 ). ( D ) Solid-state NMR structure of recombinant αS fibrils (PDB: 2noa) ( Tuttle et al., 2016 ). ( E ) Cryo-EM structure of MSA patient αS fibrils (PDB: 6xyo) ( Schweighauser et al., 2020 ).",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814389/"
           },
-          "publisherImageStatus": "doi_not_verified"
+          "publisherImageStatus": "doi_not_verified",
+          "pubTypes": [
+            "research-article",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "application"
+            ],
+            "innovation": [],
+            "application": [
+              "therapeutics"
+            ]
+          }
         },
         {
           "id": "MED:43101552",
@@ -1547,6 +1751,28 @@
             "kind": "正文插图",
             "caption": "We developed and optimised a novel, rapid and environmentally sustainable protocol for the synthesis of 1,2,4-triazole derivatives from amides and hydrazides, applicable to a large diversity of substrates.",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13811596/"
+          },
+          "pubTypes": [
+            "research-article",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology"
+            ],
+            "innovation": [],
+            "application": [
+              "therapeutics"
+            ]
           }
         },
         {
@@ -1716,7 +1942,24 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "MED:43107347",
@@ -1773,7 +2016,32 @@
             "caption": "Graphical abstract",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815717/"
           },
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "pubTypes": [
+            "research-article",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "ecoli"
+            ],
+            "synthetase": [
+              "other-aars"
+            ],
+            "nature": [
+              "methodology"
+            ],
+            "innovation": [
+              "efficiency"
+            ],
+            "application": [
+              "imaging",
+              "basic-tools"
+            ]
+          }
         },
         {
           "id": "MED:43056202",
@@ -1847,7 +2115,24 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "access_restricted",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "ecoli"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "MED:43077178",
@@ -1972,7 +2257,26 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "no_graphic_detected",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "ecoli"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": [
+              "basic-tools"
+            ]
+          }
         },
         {
           "id": "MED:43124378",
@@ -2057,7 +2361,26 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [
+              "efficiency"
+            ],
+            "application": []
+          }
         },
         {
           "id": "PPR:PPR1370141",
@@ -2100,7 +2423,25 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "request_failed"
+          "publisherImageStatus": "request_failed",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology"
+            ],
+            "innovation": [],
+            "application": [
+              "imaging"
+            ]
+          }
         },
         {
           "id": "MED:42872603",
@@ -2168,7 +2509,32 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "pubTypes": [
+            "Review",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "review"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology",
+              "application"
+            ],
+            "innovation": [
+              "efficiency"
+            ],
+            "application": [
+              "therapeutics"
+            ]
+          }
         },
         {
           "id": "MED:43115765",
@@ -2312,7 +2678,30 @@
             "caption": "Graphical abstract",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13818711/"
           },
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "pubTypes": [
+            "research-article",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology"
+            ],
+            "innovation": [],
+            "application": [
+              "imaging",
+              "basic-tools"
+            ]
+          }
         },
         {
           "id": "MED:43091753",
@@ -2433,7 +2822,28 @@
             "caption": "Figure 1 Workflow of NAA-Param.",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13804573/"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "no_graphic_detected",
+          "pubTypes": [
+            "research-article",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": [
+              "protein-function",
+              "therapeutics"
+            ]
+          }
         },
         {
           "id": "MED:42998977",
@@ -2523,7 +2933,33 @@
             "match": "pmcid",
             "checkedAt": "2026-12-07T15:04:25.052029+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "no_graphic_detected",
+          "pubTypes": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "review"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology",
+              "application"
+            ],
+            "innovation": [
+              "efficiency"
+            ],
+            "application": [
+              "basic-tools"
+            ]
+          }
         },
         {
           "id": "DOI:10.1016/j.gresc.2025.04.009",
@@ -2587,7 +3023,21 @@
           "dateSource": "print",
           "onlinePublicationDate": "",
           "printPublicationDate": "2026-12",
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "DOI:10.1016/j.cclet.2026.113170",
@@ -2671,7 +3121,21 @@
           "dateSource": "print",
           "onlinePublicationDate": "",
           "printPublicationDate": "2027-01",
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "DOI:10.1016/j.biortech.2026.135616",
@@ -2720,7 +3184,23 @@
           "dateSource": "print",
           "onlinePublicationDate": "",
           "printPublicationDate": "2026-12",
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology"
+            ],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "DOI:10.1016/j.synbio.2026.08.009",
@@ -2784,7 +3264,23 @@
           "dateSource": "print",
           "onlinePublicationDate": "",
           "printPublicationDate": "2027-04",
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "yeast"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology"
+            ],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "DOI:10.1128/mbio.01273-26",
@@ -2863,7 +3359,27 @@
           "dateSource": "print",
           "onlinePublicationDate": "",
           "printPublicationDate": "2026-11-11",
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "access_restricted",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "ecoli"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology"
+            ],
+            "innovation": [
+              "efficiency"
+            ],
+            "application": [
+              "basic-tools"
+            ]
+          }
         },
         {
           "id": "DOI:10.1021/acs.chemrev.6c00290",
@@ -2922,7 +3438,24 @@
           "dateSource": "online",
           "onlinePublicationDate": "2026-11-19",
           "printPublicationDate": "",
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "categories": {
+            "type": [
+              "review"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": [
+              "imaging",
+              "basic-tools"
+            ]
+          }
         },
         {
           "id": "DOI:10.1021/acscentsci.6c01159",
@@ -2981,7 +3514,21 @@
           "dateSource": "online",
           "onlinePublicationDate": "2026-11-25",
           "printPublicationDate": "",
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "DOI:10.1002/ejoc.71014",
@@ -3020,7 +3567,23 @@
           "dateSource": "online",
           "onlinePublicationDate": "2026-11-24",
           "printPublicationDate": "",
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "access_restricted",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": [
+              "therapeutics"
+            ]
+          }
         },
         {
           "id": "DOI:10.1002/chem.71964",
@@ -3064,7 +3627,21 @@
           "dateSource": "online",
           "onlinePublicationDate": "2026-11-25",
           "printPublicationDate": "",
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "access_restricted",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "DOI:10.7554/elife.109043.3",
@@ -3168,7 +3745,25 @@
           "dateSource": "online",
           "onlinePublicationDate": "2026-11-27",
           "printPublicationDate": "",
-          "publisherImageStatus": "doi_not_verified"
+          "publisherImageStatus": "doi_not_verified",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "application"
+            ],
+            "innovation": [],
+            "application": [
+              "therapeutics"
+            ]
+          }
         },
         {
           "id": "DOI:10.1093/protein/gzag036",
@@ -3212,7 +3807,21 @@
           "dateSource": "online",
           "onlinePublicationDate": "2026-12-02",
           "printPublicationDate": "",
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "access_restricted",
+          "categories": {
+            "type": [
+              "method"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "DOI:10.1021/acs.orglett.6c04736",
@@ -3286,7 +3895,21 @@
           "dateSource": "online",
           "onlinePublicationDate": "2026-12-03",
           "printPublicationDate": "",
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "DOI:10.1017/s0033583526100286",
@@ -3335,7 +3958,21 @@
           "dateSource": "online",
           "onlinePublicationDate": "2026-12-04",
           "printPublicationDate": "",
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "no_graphic_detected",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "MED:42985535",
@@ -3559,6 +4196,28 @@
             "kind": "正文插图",
             "caption": "Acridonylalanine (Acd) and methyltetrazinyl phenylalanine (Tet) form a genetically encodable fluorophore–quencher pair for which quenching can be switched off by biorthogonal or photochemical reactions of Tet.",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13732730/"
+          },
+          "pubTypes": [
+            "research-article",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "ecoli"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": [
+              "imaging",
+              "therapeutics",
+              "basic-tools"
+            ]
           }
         },
         {
@@ -3727,7 +4386,29 @@
             "directed-evolution",
             "gce-core"
           ],
-          "publisherImageStatus": "request_failed"
+          "publisherImageStatus": "request_failed",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology"
+            ],
+            "innovation": [],
+            "application": [
+              "protein-function",
+              "basic-tools"
+            ]
+          }
         },
         {
           "id": "MED:42992766",
@@ -3842,7 +4523,26 @@
             "directed-evolution",
             "gce-core"
           ],
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "access_restricted",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology"
+            ],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "MED:42985972",
@@ -3955,7 +4655,26 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "request_failed"
+          "publisherImageStatus": "request_failed",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "yeast"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": [
+              "therapeutics"
+            ]
+          }
         },
         {
           "id": "MED:42900016",
@@ -4086,6 +4805,26 @@
             "kind": "正文插图",
             "caption": "",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13741828/"
+          },
+          "pubTypes": [
+            "research-article",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": [
+              "imaging"
+            ]
           }
         },
         {
@@ -4160,7 +4899,21 @@
           "dateSource": "print",
           "onlinePublicationDate": "",
           "printPublicationDate": "2026-11",
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "access_restricted",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "DOI:10.1021/acsbiomedchemau.6c00175",
@@ -4259,7 +5012,25 @@
           "dateSource": "online",
           "onlinePublicationDate": "2026-11-04",
           "printPublicationDate": "",
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "application"
+            ],
+            "innovation": [
+              "new-ncaa"
+            ],
+            "application": []
+          }
         },
         {
           "id": "DOI:10.1111/cbdd.70443",
@@ -4313,7 +5084,21 @@
           "dateSource": "online",
           "onlinePublicationDate": "2026-11-27",
           "printPublicationDate": "2026-11",
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "access_restricted",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "PPR:PPR1354209",
@@ -4372,7 +5157,23 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "access_restricted",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [
+              "efficiency"
+            ],
+            "application": []
+          }
         },
         {
           "id": "MED:42952372",
@@ -4470,7 +5271,29 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "access_restricted",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "application"
+            ],
+            "innovation": [],
+            "application": [
+              "imaging",
+              "therapeutics"
+            ]
+          }
         },
         {
           "id": "MED:43081327",
@@ -4566,7 +5389,31 @@
             "caption": "Figure 1 A summary of PTM roles in expanding the diversity and functionality of the cellular proteome and the major methodologies for profiling novel protein PTMs.",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13797695/"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "no_graphic_detected",
+          "pubTypes": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "review"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "application"
+            ],
+            "innovation": [],
+            "application": [
+              "imaging",
+              "therapeutics"
+            ]
+          }
         },
         {
           "id": "PPR:PPR1351770",
@@ -4687,7 +5534,28 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "access_restricted",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "other-aars"
+            ],
+            "nature": [
+              "application"
+            ],
+            "innovation": [
+              "new-ncaa"
+            ],
+            "application": [
+              "imaging",
+              "therapeutics"
+            ]
+          }
         },
         {
           "id": "PPR:PPR1348453",
@@ -4736,7 +5604,28 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "categories": {
+            "type": [
+              "method"
+            ],
+            "host": [
+              "other"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology",
+              "application"
+            ],
+            "innovation": [
+              "efficiency"
+            ],
+            "application": [
+              "therapeutics"
+            ]
+          }
         },
         {
           "id": "MED:42902028",
@@ -4931,7 +5820,27 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "no_graphic_detected",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "other"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": [
+              "protein-function",
+              "basic-tools"
+            ]
+          }
         },
         {
           "id": "PPR:PPR1345638",
@@ -4968,7 +5877,23 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "doi_not_verified"
+          "publisherImageStatus": "doi_not_verified",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "application"
+            ],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "PPR:PPR1345337",
@@ -5019,7 +5944,21 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "PPR:PPR1345214",
@@ -5128,7 +6067,21 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "MED:43022620",
@@ -5209,7 +6162,25 @@
             "caption": "",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13757076/"
           },
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "access_restricted",
+          "pubTypes": [
+            "research-article",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "multi"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "MED:42875301",
@@ -5286,7 +6257,28 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "access_restricted",
+          "pubTypes": [
+            "Review",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "review"
+            ],
+            "host": [
+              "mammalian",
+              "other"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": [
+              "imaging"
+            ]
+          }
         },
         {
           "id": "PPR:PPR1342736",
@@ -5423,7 +6415,23 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": [
+              "imaging"
+            ]
+          }
         },
         {
           "id": "MED:42863605",
@@ -5558,7 +6566,27 @@
             "caption": "Figure 1 γS-W163S retains the overall structure of γS-WT at ambient temperature. Results for γS-WT and γS-W163(5HTP) were previously published 27  and are replotted with permission (license number 6295410703193) for purposes of comparison. (A) The CD spectrum of γS-W163S largely resembles that of γS-WT, indicating the retention of β-sheet packing despite the mutation. (B) The intrinsic Trp fluorescence of γS-W163S is much higher in intensity than that of γS-WT and γS-W163(5HTP), due to the loss of the C-terminal FRET acceptor.",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13722077/"
           },
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "pubTypes": [
+            "research-article",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": [
+              "imaging"
+            ]
+          }
         },
         {
           "id": "MED:42848426",
@@ -5677,7 +6705,25 @@
             "caption": "Fig. 1. Pyrrolysine biosynthesis and tRNA Pyl  aminoacylation are correlated with pyrrolysine demand. ( A ) RT-qPCR data (n = 3 biological replicates of each condition) for  pylB  ( P  = 9.45 × 10 −5 ), ( B )  pylC  ( P  = 0.0001), and ( C )  pylT  ( P  = 0.473) in both methanol and TMA conditions from total RNA of exponentially grown cells in triplicate. The normalization control for  pylBC  is  rpoB,  for  pylT  the control is  alaT.  Fold change was calculated using the ΔΔCt method, and the  P -value was calculated using Student’s  t  test. ( D ) Representative northern blot of charging states of tRNA Pyl  ( Top ) and tRNA Ala  ( Bottom ). Total RNA was isolated from exponentially growing cells (n = 4 biological replicates for each condition) in methanol (lane 1) and TMA (lane 2), separated using acid-urea electrophoresis, and visualized using a probe specific to the tRNA. On each membrane, the top band is charged tRNA and the bottom band is uncharged tRNA. The membrane is imaged at IR700 for tRNA Pyl  and IR800 for tRNA Ala . ( E  and  F ) Quantification of the amount charged (n = 4 biological replicates of each condition). The ratio of acylated tRNA to total tRNA is calculated",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13663744/"
           },
-          "publisherImageStatus": "request_failed"
+          "publisherImageStatus": "request_failed",
+          "pubTypes": [
+            "research-article",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "MED:42836839",
@@ -5812,7 +6858,29 @@
             "match": "pmcid",
             "checkedAt": "2026-12-09T02:59:55.786903+00:00"
           },
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "access_restricted",
+          "pubTypes": [
+            "research-article",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "application"
+            ],
+            "innovation": [],
+            "application": [
+              "therapeutics"
+            ]
+          }
         },
         {
           "id": "PPR:PPR1333264",
@@ -5861,7 +6929,23 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": [
+              "imaging"
+            ]
+          }
         },
         {
           "id": "MED:42916578",
@@ -6007,7 +7091,29 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "access_restricted",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "ecoli",
+              "other"
+            ],
+            "synthetase": [
+              "other-aars",
+              "multi"
+            ],
+            "nature": [],
+            "innovation": [
+              "new-orthogonal",
+              "new-strategy"
+            ],
+            "application": []
+          }
         },
         {
           "id": "MED:42913588",
@@ -6171,7 +7277,27 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": [
+              "imaging",
+              "basic-tools"
+            ]
+          }
         },
         {
           "id": "MED:42870666",
@@ -6250,7 +7376,31 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "access_restricted",
+          "pubTypes": [
+            "Review",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "review"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology"
+            ],
+            "innovation": [
+              "new-ncaa"
+            ],
+            "application": [
+              "imaging"
+            ]
+          }
         },
         {
           "id": "MED:42799611",
@@ -6424,7 +7574,28 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology"
+            ],
+            "innovation": [],
+            "application": [
+              "basic-tools"
+            ]
+          }
         },
         {
           "id": "MED:42715419",
@@ -6569,7 +7740,29 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "pubTypes": [
+            "research-article",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology"
+            ],
+            "innovation": [],
+            "application": [
+              "basic-tools"
+            ]
+          }
         },
         {
           "id": "DOI:10.1016/j.apsb.2026.02.022",
@@ -6658,7 +7851,21 @@
           "dateSource": "print",
           "onlinePublicationDate": "",
           "printPublicationDate": "2026-10",
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "access_restricted",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "DOI:10.1016/j.biotechadv.2026.108961",
@@ -6702,7 +7909,21 @@
           "dateSource": "print",
           "onlinePublicationDate": "",
           "printPublicationDate": "2026-10",
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "DOI:10.1038/s42004-026-02227-9",
@@ -6796,7 +8017,21 @@
           "dateSource": "online",
           "onlinePublicationDate": "2026-10-02",
           "printPublicationDate": "",
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "no_graphic_detected",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "DOI:10.1021/jacs.6c14950",
@@ -6865,7 +8100,21 @@
           "dateSource": "online",
           "onlinePublicationDate": "2026-10-09",
           "printPublicationDate": "2026-10-21",
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "DOI:10.47287/cen.571856.featurearticle",
@@ -6899,7 +8148,21 @@
           "dateSource": "online",
           "onlinePublicationDate": "2026-10-12",
           "printPublicationDate": "",
-          "publisherImageStatus": "doi_not_verified"
+          "publisherImageStatus": "doi_not_verified",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "DOI:10.1021/acs.joc.6c01777",
@@ -6943,7 +8206,21 @@
           "dateSource": "online",
           "onlinePublicationDate": "2026-10-14",
           "printPublicationDate": "2026-10-30",
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "DOI:10.1002/biot.70321",
@@ -7007,7 +8284,25 @@
           "dateSource": "online",
           "onlinePublicationDate": "2026-10-14",
           "printPublicationDate": "2026-10",
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "categories": {
+            "type": [
+              "review"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology"
+            ],
+            "innovation": [
+              "efficiency"
+            ],
+            "application": []
+          }
         },
         {
           "id": "DOI:10.1021/jacs.6c14337",
@@ -7066,7 +8361,21 @@
           "dateSource": "online",
           "onlinePublicationDate": "2026-10-22",
           "printPublicationDate": "2026-11-04",
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "DOI:10.1055/a-2954-4197",
@@ -7094,7 +8403,21 @@
           "dateSource": "online",
           "onlinePublicationDate": "2026-10-28",
           "printPublicationDate": "2026-11",
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "no_graphic_detected",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         },
         {
           "id": "DOI:10.1055/a-2954-4257",
@@ -7122,7 +8445,21 @@
           "dateSource": "online",
           "onlinePublicationDate": "2026-10-28",
           "printPublicationDate": "2026-11",
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "no_graphic_detected",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         }
       ],
       "total": 48,
