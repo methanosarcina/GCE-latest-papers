@@ -49,6 +49,22 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(p['abstract'], '')
         self.assertFalse(p['oa'])
 
+    def test_normalize_captures_pub_types_and_classifies(self):
+        p = collect.normalize({'source': 'MED', 'id': '1', 'pubYear': '2026',
+            'title': 'A review of genetic code expansion in Escherichia coli',
+            'abstractText': 'We review orthogonal translation with PylRS.',
+            'pubTypeList': {'pubType': ['Review', 'Journal Article']}})
+        self.assertEqual(p['pubTypes'], ['Review', 'Journal Article'])
+        self.assertEqual(p['categories']['type'], ['review'])
+        self.assertEqual(p['categories']['host'], ['ecoli'])
+        self.assertEqual(p['categories']['synthetase'], ['pylrs'])
+
+    def test_normalize_without_pub_types_falls_back_to_keywords(self):
+        p = collect.normalize({'source': 'MED', 'id': '1', 'pubYear': '2026',
+            'title': 'Genetic encoding of a new amino acid', 'abstractText': ''})
+        self.assertEqual(p['pubTypes'], [])
+        self.assertEqual(p['categories']['type'], ['research'])
+
     def test_online_date_takes_precedence_over_imputed_issue_day(self):
         p = collect.normalize({'source':'MED', 'id':'1', 'pubYear':'2026',
             'electronicPublicationDate':'2026-09-07', 'firstPublicationDate':'2026-09-01',

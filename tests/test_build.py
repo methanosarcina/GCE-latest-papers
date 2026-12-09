@@ -24,6 +24,10 @@ class StaticBuildTests(unittest.TestCase):
                                                 'complete': True,
                                                 'query': 'TITLE_ABS:"genetic code expansion" AND FIRST_PDATE:[2025-12-07 TO 2026-12-07]'}}}
         self.write_json('topics.json', self.topics)
+        self.write_json('categories.json', {'version': 1, 'topic': 'gce-core', 'unknownId': 'unknown',
+                                            'unknownLabel': '未明确',
+                                            'dimensions': [{'id': 'type', 'label': '文献类型',
+                                                            'categories': [{'id': 'research', 'label': '研究论文'}]}]})
         self.write_json('data/catalog.json', self.catalog)
         self.write_json('data/source-report.json', {'crossref': {'addedPapers': 1}})
         for name in ('index.html', 'app.js', 'style.css'):

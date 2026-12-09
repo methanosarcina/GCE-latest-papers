@@ -122,6 +122,34 @@ class MergeCatalogTests(unittest.TestCase):
         self.assertEqual(merged['topics']['gce-core']['total'], 12)
         self.assertTrue(merged['topics']['gce-core']['complete'])
 
+    def test_merge_preserves_categories_and_carries_them_over(self):
+        master_categories = {'type': ['review'], 'host': ['unknown'],
+                             'synthetase': ['unknown'], 'nature': [], 'innovation': [], 'application': []}
+        chunk_categories = {'type': ['research'], 'host': ['ecoli'],
+                            'synthetase': ['pylrs'], 'nature': [], 'innovation': [], 'application': []}
+        master_paper = paper('MED:1', '10.1000/a')
+        master_paper['categories'] = dict(master_categories)
+        master = catalog('2026-11-07', '2026-12-07', {
+            'gce-core': {'papers': [master_paper, paper('MED:3', '10.1000/c')],
+                         'query': 'Q', 'complete': True, 'total': 10},
+            'directed-evolution': {'papers': [], 'query': 'Q', 'complete': True, 'total': 5}})
+        chunk_paper = paper('MED:2', '10.1000/b')
+        chunk_paper['categories'] = dict(chunk_categories)
+        chunk_dup = paper('MED:3', '10.1000/c')
+        chunk_dup['categories'] = dict(chunk_categories)
+        chunk = catalog('2026-11-01', '2026-12-07', {
+            'gce-core': {'papers': [paper('MED:1', '10.1000/a'), chunk_paper, chunk_dup],
+                         'query': 'Q', 'complete': True, 'total': 12},
+            'directed-evolution': {'papers': [], 'query': 'Q', 'complete': True, 'total': 6}})
+        merged = merge_chunk.merge_catalogs(master, chunk, self.topics)
+        by_id = {p['id']: p for p in merged['topics']['gce-core']['papers']}
+        # The master copy wins for a duplicate, so its categories stay.
+        self.assertEqual(by_id['MED:1']['categories'], master_categories)
+        # A new paper from the chunk keeps its categories.
+        self.assertEqual(by_id['MED:2']['categories'], chunk_categories)
+        # A master copy without categories inherits them from the chunk.
+        self.assertEqual(by_id['MED:3']['categories'], chunk_categories)
+
     def test_incomplete_chunk_marks_merged_coverage_incomplete(self):
         master = catalog('2026-11-07', '2026-12-07', {
             'gce-core': {'papers': [], 'query': 'Q', 'complete': True, 'total': 10},
