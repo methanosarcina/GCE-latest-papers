@@ -4,6 +4,8 @@ const safeURL = value => { try { const u = new URL(value); return u.protocol ===
 const topicName = t => [t.name, t.nameEn].filter(Boolean).join(' · ');
 let topics = [], catalog, current, entry;
 let sourceReport = null;
+let categoryConfig = null;
+let categorySelects = [];
 const safeImageURL = value => /^assets\/publisher\/[a-f0-9]{32}\.(png|jpg|gif|webp)$/.test(value || '') ? new URL(value,document.baseURI).href : safeURL(value);
 const imageAccessRestricted = p => ['access_restricted','host_deferred'].includes(p.publisherImageStatus);
 const figureLabel = p => (p.figure || {}).provider === 'publisher' ? '摘要图 · 出版社' : ((p.figure || {}).provider === 'publisher-rss' ? p.figure.kind+' · 出版社' : ((p.figure || {}).provider === 'pmc-cloud' ? '摘要图 · PMC' : ((p.figure || {}).kind || (imageAccessRestricted(p) ? '原图获取受限 · 文献封面' : '文献封面'))));
@@ -38,6 +40,54 @@ function cover(p) {
 function visual(p) {
   return `<div class="visual ${p.figure ? '' : 'no-image'}">${p.figure ? `<img loading="lazy" src="${esc(safeImageURL(p.figure.url))}" alt="${esc(figureLabel(p))}"><div class="image-fallback" hidden>${cover(p)}</div>` : cover(p)}<span class="tag">${esc(figureLabel(p))}</span></div>`;
 }
+function categoryLabel(dim, id) {
+  if (categoryConfig && id === categoryConfig.unknownId) return categoryConfig.unknownLabel || id;
+  var found = null;
+  (dim.categories || []).forEach(function(c) { if (c.id === id) found = c.label; });
+  return found || id;
+}
+function categoryTags(p) {
+  if (!p.categories || !categoryConfig) return '';
+  var parts = [];
+  categoryConfig.dimensions.forEach(function(dim) {
+    (p.categories[dim.id] || []).forEach(function(id) {
+      var label = categoryLabel(dim, id);
+      if (label) parts.push(label);
+    });
+  });
+  return parts.length ? '<div class="category-tags">' + parts.map(function(n) { return '<span class="category-tag">' + esc(n) + '</span>'; }).join('') + '</div>' : '';
+}
+function buildCategoryFilters() {
+  var box = $('cat-filters');
+  if (!box || !categoryConfig || !Array.isArray(categoryConfig.dimensions)) return;
+  box.innerHTML = '';
+  categorySelects = [];
+  categoryConfig.dimensions.forEach(function(dim) {
+    var select = document.createElement('select');
+    select.id = 'cat-' + dim.id;
+    select.setAttribute('aria-label', dim.label);
+    var html = '<option value="">' + esc(dim.label) + '</option>';
+    (dim.categories || []).forEach(function(c) {
+      html += '<option value="' + esc(c.id) + '">' + esc(c.label) + '</option>';
+    });
+    if (categoryConfig.unknownId) html += '<option value="' + esc(categoryConfig.unknownId) + '">' + esc(categoryConfig.unknownLabel || '未明确') + '</option>';
+    select.innerHTML = html;
+    select.addEventListener('input', render);
+    categorySelects.push(select);
+    box.appendChild(select);
+  });
+}
+function categoryMatch(p) {
+  if (!categoryConfig || !current || current.id !== 'gce-core') return true;
+  var cats = p.categories || {};
+  for (var i = 0; i < categoryConfig.dimensions.length; i++) {
+    var dim = categoryConfig.dimensions[i];
+    var select = $('cat-' + dim.id);
+    var value = select ? select.value : '';
+    if (value && (cats[dim.id] || []).indexOf(value) === -1) return false;
+  }
+  return true;
+}
 function topicTags(p) {
   const names = (p.topics || []).map(id => { const t = topics.find(x => x.id === id); return t ? t.name : id; });
   return names.length ? `<div class="topic-tags">${names.map(n => `<span class="topic-tag">${esc(n)}</span>`).join('')}</div>` : '';
@@ -52,6 +102,7 @@ let selectionVersion = 0;
 let bootVersion = 0;
 function setControlsDisabled(disabled) {
   ['paper-search','year','sort','only-images','only-abstracts','sources','export'].forEach(id => { $(id).disabled = disabled; });
+  categorySelects.forEach(function(select) { select.disabled = disabled; });
 }
 function clearLoadError() {
   $('load-error').hidden = true;
@@ -104,6 +155,14 @@ async function select(id) {
   topicHeading(); nav(); clearLoadError(); setControlsDisabled(true);
   $('paper-search').value = ''; $('year').value = ''; $('only-images').checked = false;
   $('only-abstracts').checked = false;
+  if (categoryConfig) {
+    categoryConfig.dimensions.forEach(function(dim) {
+      var select = $('cat-' + dim.id);
+      if (select) select.value = '';
+    });
+  }
+  var catBox = $('cat-filters');
+  if (catBox) catBox.hidden = !(current.id === 'gce-core' && categoryConfig);
   $('loaded').textContent = '—'; $('total').textContent = '—'; $('figures').textContent = '—';
   $('updated').textContent = '';
   $('papers').innerHTML = '';
@@ -141,6 +200,13 @@ async function boot() {
     topics = [all].concat(data); $('topic-count').textContent = data.length;
     current = topics.find(t => t.id === location.hash.slice(1)) || topics[0];
     topicHeading(); nav();
+    requestJSON('categories.json').then(function(config) {
+      if (config && Array.isArray(config.dimensions)) {
+        categoryConfig = config;
+        buildCategoryFilters();
+        if (current && current.id === 'gce-core') $('cat-filters').hidden = false;
+      }
+    }, function() {});
     const index = await requestJSON('data/catalog-index.json');
     if (version !== bootVersion) return;
     if (!index || !index.topics || typeof index.topics !== 'object') throw new Error('Invalid catalog index');
@@ -159,7 +225,7 @@ function years() {
 function filtered() {
   if (!entry) return [];
   const term = $('paper-search').value.toLowerCase();
-  return entry.papers.filter(p => (!term || `${p.title} ${p.abstract} ${p.journal}`.toLowerCase().includes(term)) && (!$('year').value || p.year === $('year').value) && (!$('only-images').checked || p.figure) && (!$('only-abstracts').checked || ['摘要图','期刊目录图'].includes((p.figure || {}).kind)))
+  return entry.papers.filter(p => (!term || `${p.title} ${p.abstract} ${p.journal}`.toLowerCase().includes(term)) && (!$('year').value || p.year === $('year').value) && (!$('only-images').checked || p.figure) && (!$('only-abstracts').checked || ['摘要图','期刊目录图'].includes((p.figure || {}).kind)) && categoryMatch(p))
     .sort((a,b) => {
       if ($('sort').value === 'cited' && b.citations !== a.citations) return b.citations - a.citations;
       if (!publicationDate(a) || !publicationDate(b)) return Number(!publicationDate(a)) - Number(!publicationDate(b));
@@ -175,7 +241,7 @@ function render() {
   $('figures').textContent = entry.papers.filter(p=>p.figure).length;
   $('result-count').textContent = `${papers.length} 篇当前可见 · 筛选仅作用于已载入论文`;
   $('updated').textContent = entry.updated ? '数据快照 ' + entry.updated.slice(0,10) : '实时检索';
-  $('papers').innerHTML = papers.map(p => `<button class="card" data-id="${esc(p.id)}">${visual(p)}<div class="body"><div class="paper-date">${dateMarkup(p)}</div><div class="meta">${esc(p.journal || '期刊未提供')}</div><h3>${esc(p.title)}</h3><div class="authors">${esc(p.authors)}</div>${topicTags(p)}<div class="card-bottom"><span>${p.citations} 次引用 ${p.oa ? '· 开放获取' : ''}</span><span>阅读论文 ↗</span></div></div></button>`).join('') || '<div class="empty">没有符合条件的论文。可以调整筛选条件，或等待数据更新。</div>';
+  $('papers').innerHTML = papers.map(p => `<button class="card" data-id="${esc(p.id)}">${visual(p)}<div class="body"><div class="paper-date">${dateMarkup(p)}</div><div class="meta">${esc(p.journal || '期刊未提供')}</div><h3>${esc(p.title)}</h3><div class="authors">${esc(p.authors)}</div>${topicTags(p)}${categoryTags(p)}<div class="card-bottom"><span>${p.citations} 次引用 ${p.oa ? '· 开放获取' : ''}</span><span>阅读论文 ↗</span></div></div></button>`).join('') || '<div class="empty">没有符合条件的论文。可以调整筛选条件，或等待数据更新。</div>';
   $('papers').querySelectorAll('.card').forEach(b => b.onclick = () => detail(entry.papers.find(p=>p.id===b.dataset.id)));
   $('papers').querySelectorAll('img').forEach(img => img.onerror = () => { img.hidden = true; img.parentElement.querySelector('.image-fallback').hidden = false; img.parentElement.classList.add('no-image'); img.parentElement.querySelector('.tag').textContent = '原图暂不可用 · 文献封面'; });
 }
@@ -190,7 +256,7 @@ function closeDetail() {
   else { dialog.removeAttribute('open'); dialog.classList.remove('legacy-modal'); }
 }
 function detail(p) {
-  $('detail-content').innerHTML = `<p class="eyebrow">${esc(p.journal)}</p><h2>${esc(p.title)}</h2><div class="paper-date">${dateMarkup(p)}</div>${p.onlinePublicationDate && p.printPublicationDate ? `<p class="caption">期刊出版日期：<time datetime="${esc(p.printPublicationDate)}">${esc(p.printPublicationDate)}</time>${p.printPublicationDate.length < 10 ? '（来源未提供具体日）' : ''}</p>` : ''}<p class="caption authors">${esc(p.authors)}</p>${topicTags(p)}${p.figure ? `<img src="${esc(safeImageURL(p.figure.url))}" alt="${esc(p.figure.kind)}"><p class="caption">${esc(p.figure.kind)} · ${esc(p.figure.caption)}<br><a target="_blank" rel="noopener" href="${esc(safeURL(p.figure.source))}">图片来源 ↗</a>${esc(p.license || p.figure.license || "")}</p>` : ''}<h3>摘要</h3><p>${esc(p.abstract || '数据源未提供摘要，请访问原文。')}</p><a target="_blank" rel="noopener" href="${esc(safeURL(p.metadataURL || p.url))}">${esc(metadataLabel(p))} ↗</a>${p.doi ? `<a target="_blank" rel="noopener" href="https://doi.org/${encodeURIComponent(p.doi)}">出版社原文 ↗</a>` : ''}`;
+  $('detail-content').innerHTML = `<p class="eyebrow">${esc(p.journal)}</p><h2>${esc(p.title)}</h2><div class="paper-date">${dateMarkup(p)}</div>${p.onlinePublicationDate && p.printPublicationDate ? `<p class="caption">期刊出版日期：<time datetime="${esc(p.printPublicationDate)}">${esc(p.printPublicationDate)}</time>${p.printPublicationDate.length < 10 ? '（来源未提供具体日）' : ''}</p>` : ''}<p class="caption authors">${esc(p.authors)}</p>${topicTags(p)}${categoryTags(p)}${p.figure ? `<img src="${esc(safeImageURL(p.figure.url))}" alt="${esc(p.figure.kind)}"><p class="caption">${esc(p.figure.kind)} · ${esc(p.figure.caption)}<br><a target="_blank" rel="noopener" href="${esc(safeURL(p.figure.source))}">图片来源 ↗</a>${esc(p.license || p.figure.license || "")}</p>` : ''}<h3>摘要</h3><p>${esc(p.abstract || '数据源未提供摘要，请访问原文。')}</p><a target="_blank" rel="noopener" href="${esc(safeURL(p.metadataURL || p.url))}">${esc(metadataLabel(p))} ↗</a>${p.doi ? `<a target="_blank" rel="noopener" href="https://doi.org/${encodeURIComponent(p.doi)}">出版社原文 ↗</a>` : ''}`;
   openDetail();
   const detailImage = $('detail-content').querySelector('img');
   if (detailImage) detailImage.onerror = () => { detailImage.hidden = true; detailImage.insertAdjacentHTML('afterend', cover(p)); };

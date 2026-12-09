@@ -16,6 +16,8 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
+import classify
+
 ROOT = Path(__file__).resolve().parent
 API = 'https://www.ebi.ac.uk/europepmc/webservices/rest/'
 
@@ -119,13 +121,21 @@ def publication_dates(p):
                 onlinePublicationDate=online, printPublicationDate=issue)
 
 def normalize(p):
-    return dict(id=p['source'] + ':' + p['id'], title=plain(p.get('title')), year=p.get('pubYear', ''),
-                journal=p.get('journalInfo', {}).get('journal', {}).get('title', ''),
-                abstract=plain(p.get('abstractText')), authors=p.get('authorString', ''),
-                doi=p.get('doi', ''), pmcid=p.get('pmcid', ''), oa=p.get('isOpenAccess') == 'Y',
-                citations=p.get('citedByCount', 0), license=p.get('license', ''),
-                url='https://europepmc.org/article/' + p['source'] + '/' + p['id'],
-                authorDetails=p.get('authorList', {}).get('author', []), **publication_dates(p))
+    record = dict(id=p['source'] + ':' + p['id'], title=plain(p.get('title')), year=p.get('pubYear', ''),
+                  journal=p.get('journalInfo', {}).get('journal', {}).get('title', ''),
+                  abstract=plain(p.get('abstractText')), authors=p.get('authorString', ''),
+                  doi=p.get('doi', ''), pmcid=p.get('pmcid', ''), oa=p.get('isOpenAccess') == 'Y',
+                  citations=p.get('citedByCount', 0), license=p.get('license', ''),
+                  url='https://europepmc.org/article/' + p['source'] + '/' + p['id'],
+                  authorDetails=p.get('authorList', {}).get('author', []), **publication_dates(p))
+    # Europe PMC core results carry the publication-type list; keep it so the
+    # classifier can map 文献类型 without guessing from keywords alone.
+    pub_types = p.get('pubTypeList', {}).get('pubType', []) if isinstance(p.get('pubTypeList'), dict) else []
+    record['pubTypes'] = [t for t in pub_types if isinstance(t, str) and t.strip()]
+    # Classification is computed for every record here; the caller strips it
+    # for topics other than gce-core, so only gce-core papers keep it.
+    record['categories'] = classify.classify_record(record)
+    return record
 
 def search(query, cursor='*', size=36):
     data = json.loads(fetch(API + 'search?' + urllib.parse.urlencode(dict(
@@ -209,6 +219,10 @@ def main():
             budget = args.figures
             for p in entry['papers']:
                 p['topics'] = [t['id']]
+                # Categories are scoped to gce-core only; other topics keep
+                # the plain record (pubTypes stays: it is source metadata).
+                if t['id'] != classify.TOPIC:
+                    p.pop('categories', None)
                 prior = preserved.get(p['id'], {})
                 for key in ('figure', 'fallbackFigure'):
                     if prior.get(key):

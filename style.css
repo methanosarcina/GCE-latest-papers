@@ -9,3 +9,9 @@ nav button .count{margin-left:auto;color:var(--muted);font-size:11px;white-space
 nav button.active .count{color:#225c47}
 .topic-tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
 .topic-tag{display:inline-block;background:#e8f1e9;color:#225c47;border-radius:20px;padding:2px 9px;font-size:11px}
+.cat-filters{display:flex;gap:10px;flex-wrap:wrap;flex-basis:100%}
+.cat-filters[hidden]{display:none}
+.cat-filters select{flex:1 1 140px;min-width:0;max-width:100%}
+.category-tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.category-tag{display:inline-block;background:#f0f3ee;color:#4b5c59;border:1px solid var(--line);border-radius:20px;padding:2px 9px;font-size:11px}
+@media(max-width:720px){.cat-filters select{flex-basis:calc(50% - 5px)}}

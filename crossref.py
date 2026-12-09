@@ -15,6 +15,7 @@ import urllib.parse
 from pathlib import Path
 
 import collect
+import classify
 
 ROOT = Path(__file__).resolve().parent
 API = 'https://api.crossref.org/works'
@@ -102,15 +103,20 @@ def normalize(work, topic):
         citations = max(0, int(work.get('is-referenced-by-count', 0)))
     except (ValueError, TypeError):
         citations = 0
-    return dict(id='DOI:' + doi, doi=doi, title=title_text,
-                journal=clean(journal[0] if isinstance(journal, list) and journal else ''),
-                abstract=abstract_text,
-                authors=', '.join(author['fullName'] for author in authors if author['fullName']),
-                authorDetails=authors, year=publication['publicationDate'][:4],
-                oa=False, pmcid='', license='', citations=citations,
-                url='https://doi.org/' + urllib.parse.quote(doi, safe='/'),
-                metadataSource='crossref', metadataURL=API + '/' + urllib.parse.quote(doi, safe='/'),
-                source='Crossref', type='journal-article', topics=[topic['id']], **publication)
+    record = dict(id='DOI:' + doi, doi=doi, title=title_text,
+                  journal=clean(journal[0] if isinstance(journal, list) and journal else ''),
+                  abstract=abstract_text,
+                  authors=', '.join(author['fullName'] for author in authors if author['fullName']),
+                  authorDetails=authors, year=publication['publicationDate'][:4],
+                  oa=False, pmcid='', license='', citations=citations,
+                  url='https://doi.org/' + urllib.parse.quote(doi, safe='/'),
+                  metadataSource='crossref', metadataURL=API + '/' + urllib.parse.quote(doi, safe='/'),
+                  source='Crossref', type='journal-article', topics=[topic['id']], **publication)
+    # Crossref has no pubType list, so classification falls back to title and
+    # abstract keywords. Categories are scoped to gce-core only.
+    if topic['id'] == classify.TOPIC:
+        record['categories'] = classify.classify_record(record)
+    return record
 
 
 def fetch_works_topic(topic, from_date, to_date=None):
@@ -229,12 +235,20 @@ def supplement(catalog, topics, cache, *, selected=None, days=365, apply_only=Fa
                 record.update(status=status, error=error)
         # Revalidate after merging; cached identities cannot grant name matches.
         cached = safe_cached(list(cached.values()), topic)
+        # Cached gce-core papers predate classification; classify any that
+        # still lack categories (keyword fallback: no pubType in Crossref).
+        if tid == classify.TOPIC:
+            for paper in cached.values():
+                if 'categories' not in paper:
+                    paper['categories'] = classify.classify_record(paper)
         record['papers'] = list(cached.values())
         refreshed['topics'][tid] = record
         existing_dois = {canonical_doi(paper.get('doi')) for paper in entry.get('papers', [])}
         added = 0
         for doi, paper in cached.items():
             if doi not in existing_dois:
+                if tid != classify.TOPIC:
+                    paper.pop('categories', None)
                 entry.setdefault('papers', []).append(copy.deepcopy(paper))
                 existing_dois.add(doi)
                 added += 1

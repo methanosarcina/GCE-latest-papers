@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SLUG = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*')
-PUBLIC_FILES = ('index.html', 'app.js', 'style.css', 'topics.json',
+PUBLIC_FILES = ('index.html', 'app.js', 'style.css', 'topics.json', 'categories.json',
                 'data/catalog.json', 'data/source-report.json')
 
 
@@ -44,6 +44,16 @@ def build_site(source=ROOT, output=None):
     catalog = read_json(source / 'data/catalog.json')
     if not isinstance(topics, list) or not isinstance(catalog, dict):
         raise ValueError('Invalid topic configuration or catalog')
+    categories = read_json(source / 'categories.json')
+    if not isinstance(categories, dict) or not isinstance(categories.get('dimensions'), list):
+        raise ValueError('Invalid category configuration')
+    known_categories = {}
+    for dimension in categories['dimensions']:
+        if not isinstance(dimension, dict) or not isinstance(dimension.get('id'), str):
+            raise ValueError('Invalid category dimension')
+        known_categories[dimension['id']] = {c['id'] for c in dimension.get('categories', [])
+                                             if isinstance(c, dict) and isinstance(c.get('id'), str)}
+        known_categories[dimension['id']].add(categories.get('unknownId', 'unknown'))
     entries = catalog.get('topics')
     if not isinstance(entries, dict):
         raise ValueError('Catalog must contain topic entries')
@@ -71,6 +81,14 @@ def build_site(source=ROOT, output=None):
         for paper in entry['papers']:
             if paper_topics(paper, configured) is None:
                 raise ValueError('Paper is missing valid topic tags: ' + tid)
+            paper_categories = paper.get('categories')
+            if paper_categories is not None:
+                if not isinstance(paper_categories, dict):
+                    raise ValueError('Paper categories must be an object: ' + tid)
+                for dim_id, values in paper_categories.items():
+                    if dim_id not in known_categories or not isinstance(values, list) \
+                            or not all(isinstance(v, str) and v in known_categories[dim_id] for v in values):
+                        raise ValueError('Paper has an unknown category value: ' + tid)
         shards[tid] = json_bytes(entry)
         index['topics'][tid] = {
             **{key: value for key, value in entry.items() if key != 'papers'},

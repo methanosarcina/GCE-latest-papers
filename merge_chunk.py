@@ -51,7 +51,8 @@ def is_crossref_record(paper):
     return paper.get('metadataSource') == 'crossref'
 
 
-DECORATIONS = ('figure', 'fallbackFigure', 'labSources', 'publisherImageStatus')
+DECORATIONS = ('figure', 'fallbackFigure', 'labSources', 'publisherImageStatus',
+               'categories', 'pubTypes')
 
 
 def resolve_duplicate(master_paper, chunk_paper):
@@ -74,7 +75,14 @@ def resolve_duplicate(master_paper, chunk_paper):
             if key in chunk_paper and key not in merged:
                 merged[key] = copy.deepcopy(chunk_paper[key])
         return merged
-    return copy.deepcopy(master_paper)
+    # Same source: the master copy wins, but a classification the master
+    # lacks (e.g. written before categories existed) is carried over from
+    # the chunk instead of being dropped by the merge.
+    merged = copy.deepcopy(master_paper)
+    for key in ('categories', 'pubTypes'):
+        if key not in merged and key in chunk_paper:
+            merged[key] = copy.deepcopy(chunk_paper[key])
+    return merged
 
 
 def merge_total(master_total, chunk_total, master_from, master_to, chunk_from, chunk_to):
