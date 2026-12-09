@@ -1,0 +1,57 @@
+Backfill chunk 2026-10: 2026-10-01 -> 2026-10-31
+Before: {"assignments": 148, "uniqueDois": 141, "perTopic": {"gce-core": 42, "directed-evolution": 54, "enzyme-engineering": 29, "ultrasound-prodrug": 23}, "fromDate": "2026-11-01", "toDate": "2026-12-07", "windowDays": 36}
+
+### collect
+$ /home/hatch/workspace/gce-latest-papers/.venv/bin/python collect.py --from-date 2026-10-01 --to-date 2026-10-31 --figures 4 --output /home/hatch/workspace/gce-latest-papers/data/chunks/chunk-2026-10.json
+酶工程 17 / 17 
+超声前药 10 / 12 (dropped 2 without a topic term in title/abstract)
+遗传密码子拓展 21 / 21 
+蛋白质定向进化 44 / 44 
+[collect exit=0 137.0s]
+
+### merge
+$ /home/hatch/workspace/gce-latest-papers/.venv/bin/python merge_chunk.py --chunk /home/hatch/workspace/gce-latest-papers/data/chunks/chunk-2026-10.json
+{"merged": 90, "totalAssignments": 238, "fromDate": "2026-10-01", "toDate": "2026-12-07", "windowDays": 67}
+[merge exit=0 0.2s]
+
+### crossref
+$ /home/hatch/workspace/gce-latest-papers/.venv/bin/python crossref.py --from-date 2026-10-01 --to-date 2026-10-31
+遗传密码子拓展 Crossref ok cached 37 added 10
+蛋白质定向进化 Crossref ok cached 25 added 4
+酶工程 Crossref ok cached 18 added 2
+超声前药 Crossref ok cached 27 added 6
+{"successfulQueries": 4, "failedQueries": 0, "cachedPapers": 107, "addedPapers": 22}
+[crossref exit=0 144.8s]
+
+### enrich
+$ /home/hatch/workspace/gce-latest-papers/.venv/bin/python enrich.py --all-oa
+{"uniquePapers": 250, "withImages": 45}
+[enrich exit=0 165.0s]
+
+### publisher
+$ /home/hatch/workspace/gce-latest-papers/.venv/bin/python publisher.py
+Publisher DOIs to inspect: 107
+Checked 25 / 107 publisher graphics 3
+Checked 50 / 107 publisher graphics 5
+Checked 75 / 107 publisher graphics 7
+Checked 100 / 107 publisher graphics 7
+{"updated": "2026-12-09T03:02:41.020890+00:00", "doiPapers": 248, "publisherGraphics": 7, "statuses": {"found": 7, "access_restricted": 41, "doi_not_verified": 8, "no_graphic_detected": 37, "request_failed": 12, "host_deferred": 143}}
+[publisher exit=0 75.1s]
+
+### graphics
+$ /home/hatch/workspace/gce-latest-papers/.venv/bin/python graphics.py --repository-limit 150 --max-seconds 600
+Official publisher feeds: 52
+RSS exact DOI matches: 7
+PMC Cloud articles to inspect: 14
+{"updated": "2026-12-09T03:03:56.137932+00:00", "cachedFigures": 10, "run": {"feedsRead": 52, "rssMatches": 7, "rssImages": 1, "cachedImages": 6, "no_graphic_detected": 13, "no_repository_media": 1}, "addedImages": 1, "upgradedToAbstract": 0, "providers": {"publisher-rss": 7, "pmc-cloud": 3}, "policy": "Only exact DOI matches in the topic catalog; no UI or browser sessions"}
+[graphics exit=0 32.2s]
+
+### build
+$ /home/hatch/workspace/gce-latest-papers/.venv/bin/python build.py --output _site
+{"output": "/home/hatch/workspace/gce-latest-papers/_site", "topics": 5, "indexBytes": 2191, "shardBytes": {"gce-core": 247746, "directed-evolution": 405731, "enzyme-engineering": 213454, "ultrasound-prodrug": 139057, "all": 954744}}
+[build exit=0 0.1s]
+
+### inspect
+$ /home/hatch/workspace/gce-latest-papers/.venv/bin/python .agents/skills/gce-latest-maintainer/scripts/inspect_project.py --root .
+{"root":"/home/hatch/workspace/gce-latest-papers","catalogUpdated":"2026-12-09T02:57:30.722629+00:00","topicIntegrity":true,"membership":{"matches":true,"configOnly":[],"catalogOnly":[]},"topics":[{"id":"gce-core","name":"\u9057\u4f20\u5bc6\u7801\u5b50\u62d3\u5c55","papers":73,"images":16,"crossrefRecords":26},{"id":"directed-evolution","name":"\u86cb\u767d\u8d28\u5b9a\u5411\u8fdb\u5316","papers":102,"images":17,"crossrefRecords":12},{"id":"enzyme-engineering","name":"\u9176\u5de5\u7a0b","papers":48,"images":12,"crossrefRecords":7},{"id":"ultrasound-prodrug","name":"\u8d85\u58f0\u524d\u836f","papers":37,"images":8,"crossrefRecords":17}],"global":{"configuredTopics":4,"catalogTopics":4,"uniqueDOIs":248,"crossTopicDuplicateDOIs":11,"crossref":{"records":62,"uniqueDOIs":62,"europePMCOverlapDOIs":["10.1021/jacs.6c14337"],"crossTopicDuplicates":[]}},"sourceReportUpdated":"2026-12-09T02:59:55.786903+00:00","crossrefReportUpdated":"2026-12-09T02:57:30.949474+00:00","ok":true,"issueCount":0,"issues":[]}
+[inspect exit=0 0.1s]

@@ -1,0 +1,53 @@
+Backfill chunk 2026-11: 2026-11-01 -> 2026-12-07
+Before: {"assignments": 107, "uniqueDois": 105, "perTopic": {"gce-core": 34, "directed-evolution": 35, "enzyme-engineering": 22, "ultrasound-prodrug": 16}, "fromDate": "2026-11-07", "toDate": "2026-12-07", "windowDays": 30}
+
+### collect
+$ /home/hatch/workspace/gce-latest-papers/.venv/bin/python collect.py --from-date 2026-11-01 --to-date 2026-12-07 --figures 4 --output /home/hatch/workspace/gce-latest-papers/data/chunks/chunk-2026-11.json
+遗传密码子拓展 26 / 27 (dropped 1 without a topic term in title/abstract)
+酶工程 24 / 26 (dropped 2 without a topic term in title/abstract)
+蛋白质定向进化 46 / 46 
+超声前药 10 / 10 
+[collect exit=0 235.0s]
+
+### merge
+$ /home/hatch/workspace/gce-latest-papers/.venv/bin/python merge_chunk.py --chunk /home/hatch/workspace/gce-latest-papers/data/chunks/chunk-2026-11.json
+{"merged": 33, "totalAssignments": 140, "fromDate": "2026-11-01", "toDate": "2026-12-07", "windowDays": 36}
+[merge exit=0 0.2s]
+
+### crossref
+$ /home/hatch/workspace/gce-latest-papers/.venv/bin/python crossref.py --from-date 2026-11-01 --to-date 2026-12-07
+遗传密码子拓展 Crossref ok cached 23 added 3
+蛋白质定向进化 Crossref ok cached 14 added 2
+酶工程 Crossref ok cached 10 added 0
+超声前药 Crossref ok cached 18 added 3
+{"successfulQueries": 4, "failedQueries": 0, "cachedPapers": 65, "addedPapers": 8}
+[crossref exit=0 168.5s]
+
+### enrich
+$ /home/hatch/workspace/gce-latest-papers/.venv/bin/python enrich.py --all-oa
+{"uniquePapers": 141, "withImages": 22}
+[enrich exit=0 0.2s]
+
+### publisher
+$ /home/hatch/workspace/gce-latest-papers/.venv/bin/python publisher.py
+Publisher DOIs to inspect: 0
+{"updated": "2026-12-08T01:53:29.741183+00:00", "doiPapers": 141, "publisherGraphics": 1, "statuses": {"found": 1, "access_restricted": 26, "doi_not_verified": 4, "no_graphic_detected": 20, "request_failed": 10, "host_deferred": 80}}
+[publisher exit=0 0.4s]
+
+### graphics
+$ /home/hatch/workspace/gce-latest-papers/.venv/bin/python graphics.py --repository-limit 150 --max-seconds 600
+Official publisher feeds: 42
+RSS exact DOI matches: 6
+PMC Cloud articles to inspect: 0
+{"updated": "2026-12-08T02:02:00.141630+00:00", "cachedFigures": 9, "run": {"feedsRead": 42, "rssMatches": 6, "cachedImages": 6}, "addedImages": 1, "upgradedToAbstract": 2, "providers": {"publisher-rss": 6, "pmc-cloud": 3}, "policy": "Only exact DOI matches in the topic catalog; no UI or browser sessions"}
+[graphics exit=0 13.0s]
+
+### build
+$ /home/hatch/workspace/gce-latest-papers/.venv/bin/python build.py --output _site
+{"output": "/home/hatch/workspace/gce-latest-papers/_site", "topics": 5, "indexBytes": 2187, "shardBytes": {"gce-core": 148762, "directed-evolution": 217613, "enzyme-engineering": 119736, "ultrasound-prodrug": 81395, "all": 532199}}
+[build exit=0 0.1s]
+
+### inspect
+$ /home/hatch/workspace/gce-latest-papers/.venv/bin/python .agents/skills/gce-latest-maintainer/scripts/inspect_project.py --root .
+{"root":"/home/hatch/workspace/gce-latest-papers","catalogUpdated":"2026-12-08T01:59:10.853050+00:00","topicIntegrity":true,"membership":{"matches":true,"configOnly":[],"catalogOnly":[]},"topics":[{"id":"gce-core","name":"\u9057\u4f20\u5bc6\u7801\u5b50\u62d3\u5c55","papers":42,"images":11,"crossrefRecords":16},{"id":"directed-evolution","name":"\u86cb\u767d\u8d28\u5b9a\u5411\u8fdb\u5316","papers":54,"images":4,"crossrefRecords":8},{"id":"enzyme-engineering","name":"\u9176\u5de5\u7a0b","papers":29,"images":4,"crossrefRecords":5},{"id":"ultrasound-prodrug","name":"\u8d85\u58f0\u524d\u836f","papers":23,"images":4,"crossrefRecords":13}],"global":{"configuredTopics":4,"catalogTopics":4,"uniqueDOIs":141,"crossTopicDuplicateDOIs":7,"crossref":{"records":42,"uniqueDOIs":42,"europePMCOverlapDOIs":[],"crossTopicDuplicates":[]}},"sourceReportUpdated":"2026-12-08T02:01:59.524718+00:00","crossrefReportUpdated":"2026-12-08T01:59:11.091575+00:00","ok":true,"issueCount":0,"issues":[]}
+[inspect exit=0 0.1s]

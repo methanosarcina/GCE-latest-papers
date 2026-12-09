@@ -1,0 +1,90 @@
+{
+  "window": {
+    "from": "2025-12-07",
+    "to": "2026-12-07"
+  },
+  "order": "most-recent-first",
+  "chunks": [
+    {
+      "id": "2026-11",
+      "from": "2026-11-01",
+      "to": "2026-12-07",
+      "status": "done",
+      "failedAt": "2026-12-08T01:54:08.490995+00:00",
+      "completedAt": "2026-12-08T02:02:13.128979+00:00",
+      "durationSeconds": 417.5,
+      "addedUniqueDois": 36,
+      "addedAssignments": 41
+    },
+    {
+      "id": "2026-10",
+      "from": "2026-10-01",
+      "to": "2026-10-31",
+      "status": "done",
+      "completedAt": "2026-12-09T03:04:28.300033+00:00",
+      "durationSeconds": 554.7,
+      "addedUniqueDois": 107,
+      "addedAssignments": 112
+    },
+    {
+      "id": "2026-09",
+      "from": "2026-09-01",
+      "to": "2026-09-30",
+      "status": "pending"
+    },
+    {
+      "id": "2026-08",
+      "from": "2026-08-01",
+      "to": "2026-08-31",
+      "status": "pending"
+    },
+    {
+      "id": "2026-07",
+      "from": "2026-07-01",
+      "to": "2026-07-31",
+      "status": "pending"
+    },
+    {
+      "id": "2026-06",
+      "from": "2026-06-01",
+      "to": "2026-06-30",
+      "status": "pending"
+    },
+    {
+      "id": "2026-05",
+      "from": "2026-05-01",
+      "to": "2026-05-31",
+      "status": "pending"
+    },
+    {
+      "id": "2026-04",
+      "from": "2026-04-01",
+      "to": "2026-04-30",
+      "status": "pending"
+    },
+    {
+      "id": "2026-03",
+      "from": "2026-03-01",
+      "to": "2026-03-31",
+      "status": "pending"
+    },
+    {
+      "id": "2026-02",
+      "from": "2026-02-01",
+      "to": "2026-02-28",
+      "status": "pending"
+    },
+    {
+      "id": "2026-01",
+      "from": "2026-01-01",
+      "to": "2026-01-31",
+      "status": "pending"
+    },
+    {
+      "id": "2025-12",
+      "from": "2025-12-07",
+      "to": "2025-12-31",
+      "status": "pending"
+    }
+  ]
+}

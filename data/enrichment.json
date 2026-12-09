@@ -1,0 +1,153 @@
+{
+  "figures": {
+    "10.1038/s42004-026-02270-6": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b63e/13744570/ea44efe6c6a6/42004_2026_2270_Fig1_HTML.webp",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Conceptual framework of established and ncAA-enabled strategies for ArM design. Traditional protein engineering is often constrained by the limited chemical repertoire of the twenty canonical amino acids (cAAs), while site-directed mutagenesis can impose structural trade-offs and limit the precision of cofactor orientation. In contrast, the incorporation of ncAAs represents a paradigm shift in ArM design. By bypassing the limitations of the genetic code, ncAAs allow for the introduction of novel functional groups and precise stereochemical control while minimizing perturbation of the protein’s global fold 215 . The use of ncAAs offers a dual advantage: they provide specific “bio-orthogonal handles” for the seamless coupling of synthetic cofactors—ensuring that the assembly occurs without interference from the cellular environment—and they allow for the creation of new metal-binding motifs that are not readily accessible through cAAs 216 . By precisely tailoring the electronic and steric environment around the metal center, ncAAs can modulate the catalytic properties of ArMs, thereby enabling challenging chemical reactions 217 .",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13744570/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-07T15:04:25.052029+00:00"
+    },
+    "10.1128/jb.00253-26": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6895/13784201/aa7f82d6cc83/jb.00253-26.f001.webp",
+      "kind": "正文插图",
+      "caption": "Fig 1 BONCAT labeling of proteins secreted by the LVS. The LVS WT and ∆ pilE4  (∆ E4 ), ∆ pilF  (∆ F ), and ∆ pilT  (∆ T ) mutant strains, without (−) or with (+) the  att ::NLL-MetRS tRNA synthase, were incubated in minimal infection medium in the presence of ANL. Whole bacterial lysates ( A ) or cell-free supernatant fractions ( B ) were collected, labeled with biotin via click chemistry, and analyzed by SDS-PAGE and blotting using streptavidin-HRP. Parallel samples were detected by silver staining (SS), and sections from these gels are shown as loading controls (boxed rows). The images shown are representative of three independent experiments. Western blots show NLL-MetRS-dependent biotin labeling in whole bacteria and supernatant fractions from LVS wild-type, delta pilE4, delta pilF, and delta pilT strains, with silver staining as loading controls.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13784201/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-09T02:59:55.786903+00:00"
+    },
+    "10.3390/microorganisms14112414": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/52d1/13807137/5ceb8242e3ab/microorganisms-14-02414-g001.webp",
+      "kind": "正文插图",
+      "caption": "Figure 1 Scheme of the biodegradation of various environmental pollutants using microbiology or enzymes.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13807137/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-09T02:59:55.786903+00:00"
+    },
+    "10.3390/biology15201879": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7573/13701716/21fd9632cf88/biology-15-01879-g001.webp",
+      "kind": "正文插图",
+      "caption": "Figure 1 Functional classification of the microbial rhodopsin family and the seven-transmembrane structural topology. Left: the four functional groups (ion pumps, ion channels, photosensors, and enzyme rhodopsins) with representative members. Right: top view of the seven-transmembrane helix bundle of an ion-pumping rhodopsin, showing the retinal chromophore, the counterion pair (Asp85/Asp212), the cytoplasmic proton donor (Asp96), and the extracellular proton-release complex (Glu194/Glu204) [ 6 , 25 , 54 , 55 ]. Lower panel: the proton-transfer cascade of an outward proton pump—photoconversion of  all-trans -retinal to  13-cis  (K), proton transfer from the protonated Schiff base to Asp85 with formation of M, reprotonation of the Schiff base from Asp96 during N, proton release at the Glu194/Glu204 proton-release complex, and re-isomerization to  all-trans  in O [ 6 , 25 , 44 ]; this panel is discussed in  Section 3.3 .",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13701716/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-09T02:59:55.786903+00:00"
+    },
+    "10.1021/acsomega.6c08421": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3a26/13717786/0dc5f9bb6547/ao6c08421_0008.webp",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13717786/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-09T02:59:55.786903+00:00"
+    },
+    "10.1126/sciadv.aeh3246": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/722e/13644767/f975e07fd80a/sciadv.aeh3246-f1.webp",
+      "kind": "正文插图",
+      "caption": "Fig. 1. Evolution of  Nt RbcL using ESM-IF1 in silico DMS. ( A ) ESM-IF1 inputs structural information alongside protein sequence. In silico DMS resulted in several recommended variants with log-likelihood scores greater than wild-type  Nt RbcL. ( B ) Input structures used for ESM-IF1. PDB ID: 4RUB differs from PDB ID: 1RLC by activation (carbamylation) of the catalytic lysine, causing the closure of Loop 6 toward the bound substrate and compaction of the C terminus toward the active site. ( C ) Average conservation of amino acid loci recommended by ESM-1bv and ESM-IF1. Full species names and RbcL GenBank accession codes are listed in table S2. ( D ) Percentage of the top 24 ESM-1bv and ESM-IF1–recommended substitutions that occur rarely (<0.01% of the time) in sequenced plant Rubisco. ( E ) Location of recommended substitutions in the  Nt RbcL sequence using different input structures. Conservation and secondary structure at each residue is shown. Approximate boundaries of the N-terminal, TIM barrel, and C-terminal domains are indicated. Sequence is not shown from residues 143 to 250 as no ML recommendations were made in this region.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13644767/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-09T02:59:55.786903+00:00"
+    },
+    "10.1007/s12551-026-01469-0": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a818/13751811/3dcddf3ad022/12551_2026_1469_Fig1_HTML.webp",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Workflow of protein engineering",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13751811/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-09T02:59:55.786903+00:00"
+    },
+    "10.3389/fbioe.2026.1857362": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1178/13678489/b78aafbe8886/fbioe-14-1857362-g001.webp",
+      "kind": "正文插图",
+      "caption": "FIGURE 1 This diagram illustrates the main strategies used in protein engineering to modify existing proteins or create new proteins with improved or novel functions.  De novo  design creates new proteins from scratch, often using advanced computational tools and AI to identify unique structures and functions. Directed evolution mimics natural selection by improving existing proteins through iterative cycles of random mutagenesis followed by selecting or screening variants with desirable properties. This approach relies heavily on combinatorial methods to generate and evaluate large libraries of protein variants. In contrast, rational design modifies proteins based on a detailed understanding of their three-dimensional (3D) structure and its relationship to function. Finally, synthetic biology, a broader interdisciplinary field, incorporates protein-engineering strategies as key tools for designing and constructing complex biological systems and pathways with specific engineered functions. Flowchart illustrating three main protein engineering approaches—de novo design, directed evolution, and rational design—linked to synthetic biology. Each approach shows sequential steps ending i",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13678489/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-09T02:59:55.786903+00:00"
+    },
+    "10.1002/nbm.70381": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/339b/13569970/0534999033d7/NBM-39-e70381-g003.webp",
+      "kind": "摘要图",
+      "caption": "In this study, Dayan et al. employed a machine‐learning‐driven peptide‐evolution platform, the Protein Optimization Engineering Tool (POET), to design and optimize short Gd‐binding motifs to enhance longitudinal relaxivity ( r \n 1 ).",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13569970/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-09T02:59:55.786903+00:00"
+    },
+    "10.1093/bioadv/vbag299": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4cfb/13760221/f92cede87308/vbag299f5.webp",
+      "kind": "摘要图",
+      "caption": "Graphical Abstract \n For image description, please refer to the figure legend and surrounding text.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13760221/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-09T02:59:55.786903+00:00"
+    },
+    "10.1021/acs.jcim.5c02688": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/39e1/13663853/be5b2ebf249b/ci5c02688_0008.webp",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13663853/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-09T02:59:55.786903+00:00"
+    }
+  },
+  "attempts": {
+    "MED:42998977": {
+      "checkedAt": "2026-12-07T15:04:25.052029+00:00",
+      "status": "found"
+    },
+    "MED:42836839": {
+      "checkedAt": "2026-12-09T02:59:55.786903+00:00",
+      "status": "found"
+    },
+    "MED:43092280": {
+      "checkedAt": "2026-12-09T02:59:55.786903+00:00",
+      "status": "found"
+    },
+    "MED:42939480": {
+      "checkedAt": "2026-12-09T02:59:55.786903+00:00",
+      "status": "found"
+    },
+    "MED:43003863": {
+      "checkedAt": "2026-12-09T02:59:55.786903+00:00",
+      "status": "The read operation timed out"
+    },
+    "MED:42959945": {
+      "checkedAt": "2026-12-09T02:59:55.786903+00:00",
+      "status": "found"
+    },
+    "MED:42842665": {
+      "checkedAt": "2026-12-09T02:59:55.786903+00:00",
+      "status": "found"
+    },
+    "MED:43016801": {
+      "checkedAt": "2026-12-09T02:59:55.786903+00:00",
+      "status": "found"
+    },
+    "MED:42898688": {
+      "checkedAt": "2026-12-09T02:59:55.786903+00:00",
+      "status": "found"
+    },
+    "MED:42728757": {
+      "checkedAt": "2026-12-09T02:59:55.786903+00:00",
+      "status": "found"
+    },
+    "MED:43032223": {
+      "checkedAt": "2026-12-09T02:59:55.786903+00:00",
+      "status": "found"
+    },
+    "MED:42912922": {
+      "checkedAt": "2026-12-09T02:59:55.786903+00:00",
+      "status": "found"
+    }
+  }
+}

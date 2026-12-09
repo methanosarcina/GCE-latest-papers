@@ -1,0 +1,1771 @@
+{
+  "updated": "2026-12-09T02:59:55.786903+00:00",
+  "policy": "Only existing topic-qualified papers may be enriched; no paper is added here.",
+  "summary": {
+    "uniquePapers": 250,
+    "withImages": 51,
+    "abstractGraphics": 27,
+    "catalogGraphics": 5
+  },
+  "publisher": {
+    "updated": "2026-12-09T03:02:41.020890+00:00",
+    "doiPapers": 248,
+    "publisherGraphics": 7,
+    "statuses": {
+      "found": 7,
+      "access_restricted": 41,
+      "doi_not_verified": 8,
+      "no_graphic_detected": 37,
+      "request_failed": 12,
+      "host_deferred": 143
+    }
+  },
+  "publisherAttempts": [
+    {
+      "doi": "10.1038/s41557-026-02313-4",
+      "status": "found",
+      "source": "https://www.nature.com/articles/s41557-026-02313-4",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.cbpa.2026.102832",
+      "status": "access_restricted",
+      "source": "https://www.sciencedirect.com/science/article/pii/S136759312600181X",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/acs.orglett.6c04458",
+      "status": "access_restricted",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.orglett.6c04458",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.7554/elife.109043",
+      "status": "doi_not_verified",
+      "source": "https://elifesciences.org/articles/109043",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1039/d6ra08335h",
+      "status": "access_restricted",
+      "source": "https://pubs.rsc.org/RA/article-lookup/doi/10.1039/D6RA08335H",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1007/s11427-026-3589-y",
+      "status": "no_graphic_detected",
+      "source": "https://link.springer.com/article/10.1007/s11427-026-3589-y",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.64898/2026.11.14.766694",
+      "status": "request_failed",
+      "source": "https://doi.org/10.64898/2026.11.14.766694",
+      "detail": "Remote end closed connection without response",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.3390/ijms272210125",
+      "status": "no_graphic_detected",
+      "source": "https://www.mdpi.com/1422-0067/27/22/10125",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1128/mbio.01273-26",
+      "status": "access_restricted",
+      "source": "https://journals.asm.org/doi/10.1128/mbio.01273-26",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1002/ejoc.71014",
+      "status": "access_restricted",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/ejoc.71014",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1093/protein/gzag036",
+      "status": "access_restricted",
+      "source": "https://academic.oup.com/peds/advance-article/doi/10.1093/protein/gzag036/9176323",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1017/s0033583526100286",
+      "status": "no_graphic_detected",
+      "source": "https://www.cambridge.org/core/journals/quarterly-reviews-of-biophysics/article/abs/from-interrogation-to-modulation-biophysical-applications-of-nucleoside-analogs-unnatural-amino-acids-and-artificial-cofactors/3CCC2982D04744D8BFC4C7A3679A777C",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1073/pnas.2610074123",
+      "status": "access_restricted",
+      "source": "https://pnas.org/doi/10.1073/pnas.2610074123",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1126/sciadv.aej6470",
+      "status": "request_failed",
+      "source": "https://doi.org/10.1126/sciadv.aej6470",
+      "detail": "Remote end closed connection without response",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1107/s2059798326011563",
+      "status": "access_restricted",
+      "source": "https://journals.iucr.org/paper",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.47262/sl/14.3.132026250",
+      "status": "doi_not_verified",
+      "source": "https://thesciencepublishers.com/science_letters/v14i3abstract2.html",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1080/10826068.2026.2766985",
+      "status": "access_restricted",
+      "source": "https://www.tandfonline.com/doi/full/10.1080/10826068.2026.2766985",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.3389/fpls.2026.1851260",
+      "status": "no_graphic_detected",
+      "source": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1851260/full",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.2147/ijn.s651011",
+      "status": "no_graphic_detected",
+      "source": "https://www.dovepress.com/a-precision-strategy-for-rheumatoid-arthritis-integrating-ultrasound-t-peer-reviewed-fulltext-article-IJN",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.34133/bmr.0465",
+      "status": "access_restricted",
+      "source": "https://spj.science.org/doi/10.34133/bmr.0465",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1038/s42004-026-02270-6",
+      "status": "no_graphic_detected",
+      "source": "https://www.nature.com/articles/s42004-026-02270-6",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.cbpa.2026.102800",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.cbpa.2026.102800",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/acs.inorgchem.6c04068",
+      "status": "access_restricted",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.inorgchem.6c04068",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.7554/elife.109043.3",
+      "status": "doi_not_verified",
+      "source": "https://elifesciences.org/articles/109043",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1039/d6dt02532c",
+      "status": "access_restricted",
+      "source": "https://pubs.rsc.org/DT/article-lookup/doi/10.1039/D6DT02532C",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1007/s11274-026-05423-w",
+      "status": "no_graphic_detected",
+      "source": "https://link.springer.com/article/10.1007/s11274-026-05423-w",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.64898/2026.11.30.764648",
+      "status": "request_failed",
+      "source": "https://doi.org/10.64898/2026.11.30.764648",
+      "detail": "Remote end closed connection without response",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.3390/bios16110671",
+      "status": "no_graphic_detected",
+      "source": "https://www.mdpi.com/2079-6374/16/11/671",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1002/chem.71964",
+      "status": "access_restricted",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/chem.71964",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1093/genetics/iyag313",
+      "status": "access_restricted",
+      "source": "https://academic.oup.com/genetics/advance-article/doi/10.1093/genetics/iyag313/9051544",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1126/sciadv.aej7906",
+      "status": "access_restricted",
+      "source": "https://www.science.org/doi/10.1126/sciadv.aej7906",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1080/08982104.2026.2757735",
+      "status": "request_failed",
+      "source": "https://doi.org/10.1080/08982104.2026.2757735",
+      "detail": "Remote end closed connection without response",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.3389/fchbi.2026.2007193",
+      "status": "no_graphic_detected",
+      "source": "https://www.frontiersin.org/journals/chemical-biology/articles/10.3389/fchbi.2026.2007193/full",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1038/s41598-026-81386-0",
+      "status": "no_graphic_detected",
+      "source": "https://www.nature.com/articles/s41598-026-81386-0",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.bbrep.2026.102897",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.bbrep.2026.102897",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/acs.biochem.6c00562",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.biochem.6c00562",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1039/d6cc01929c",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1039/d6cc01929c",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1007/s11427-026-3498-8",
+      "status": "no_graphic_detected",
+      "source": "https://link.springer.com/article/10.1007/s11427-026-3498-8",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.64898/2026.11.26.768717",
+      "status": "request_failed",
+      "source": "https://doi.org/10.64898/2026.11.26.768717",
+      "detail": "Remote end closed connection without response",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.3390/fermentation12120546",
+      "status": "no_graphic_detected",
+      "source": "https://www.mdpi.com/2311-5637/12/12/546",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1002/anie.7315722",
+      "status": "host_deferred",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/anie.7315722",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.3389/fbioe.2026.2013853",
+      "status": "no_graphic_detected",
+      "source": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.2013853/full",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1038/s41467-026-79968-7",
+      "status": "no_graphic_detected",
+      "source": "https://www.nature.com/articles/s41467-026-79968-7",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.mrl.2026.200314",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.mrl.2026.200314",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/acs.accounts.6c00703",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.accounts.6c00703",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1039/d6np00087h",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1039/d6np00087h",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.64898/2026.11.26.769376",
+      "status": "access_restricted",
+      "source": "https://www.biorxiv.org/lookup/doi/10.64898/2026.11.26.769376",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1002/bit.70445",
+      "status": "host_deferred",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/bit.70445",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.3389/fcell.2026.1993089",
+      "status": "no_graphic_detected",
+      "source": "https://www.frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2026.1993089/full",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.gresc.2025.04.009",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.gresc.2025.04.009",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/acs.bioconjchem.6c00530",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.bioconjchem.6c00530",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.64898/2026.11.24.769005",
+      "status": "access_restricted",
+      "source": "https://www.biorxiv.org/lookup/doi/10.64898/2026.11.24.769005",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1002/bit.70456",
+      "status": "host_deferred",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/bit.70456",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.cclet.2026.113170",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.cclet.2026.113170",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/acssynbio.6c00273",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acssynbio.6c00273",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.64898/2026.11.17.767434",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.11.17.767434",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1002/chem.71910",
+      "status": "host_deferred",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/chem.71910",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.biortech.2026.135616",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.biortech.2026.135616",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/acsami.6c17097",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acsami.6c17097",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.64898/2026.11.13.766565",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.11.13.766565",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1002/advs.78771",
+      "status": "host_deferred",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/advs.78771",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.synbio.2026.08.009",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.synbio.2026.08.009",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/acssynbio.6c00683",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acssynbio.6c00683",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.64898/2026.11.13.766517",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.11.13.766517",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.tibtech.2026.11.002",
+      "status": "request_failed",
+      "source": "https://doi.org/10.1016/j.tibtech.2026.11.002",
+      "detail": "Remote end closed connection without response",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/acs.chemrev.6c00290",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.chemrev.6c00290",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.64898/2026.11.11.766033",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.11.11.766033",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.ijbiomac.2026.155433",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.ijbiomac.2026.155433",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/acscentsci.6c01159",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acscentsci.6c01159",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.64898/2026.11.06.764881",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.11.06.764881",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.cbpa.2026.102826",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.cbpa.2026.102826",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/acs.orglett.6c04736",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.orglett.6c04736",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.64898/2026.11.07.764688",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.11.07.764688",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.jmgm.2026.109667",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.jmgm.2026.109667",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/jacs.6c15449",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/jacs.6c15449",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.64898/2026.12.01.769756",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.12.01.769756",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.ymben.2026.102594",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.ymben.2026.102594",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/jacs.6c20679",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/jacs.6c20679",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.64898/2026.11.26.769339",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.11.26.769339",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.ymben.2026.102579",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.ymben.2026.102579",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/acscatal.6c06579",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acscatal.6c06579",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.64898/2026.11.26.768777",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.11.26.768777",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.synbio.2026.04.040",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.synbio.2026.04.040",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/cbe.6c00208",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/cbe.6c00208",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.64898/2026.11.10.765778",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.11.10.765778",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.biotechadv.2026.109100",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.biotechadv.2026.109100",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/acs.jafc.6c12812",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.jafc.6c12812",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.64898/2026.11.06.764833",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.11.06.764833",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.biotechadv.2026.109098",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.biotechadv.2026.109098",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/jacs.6c15087",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/jacs.6c15087",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.biortech.2026.136216",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.biortech.2026.136216",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/acscatal.6c06176",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acscatal.6c06176",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.actbio.2026.11.038",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.actbio.2026.11.038",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/acs.jafc.6c11525",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.jafc.6c11525",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.jpet.2026.105069",
+      "status": "doi_not_verified",
+      "source": "https://linkinghub.elsevier.com/retrieve/pii/S0022356526012693",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/acssuschemeng.6c04413",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acssuschemeng.6c04413",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.biomaterials.2026.124552",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.biomaterials.2026.124552",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/acs.jmedchem.6c02382",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.jmedchem.6c02382",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.cej.2026.181635",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.cej.2026.181635",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1021/acsami.6c17877",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acsami.6c17877",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.biomaterials.2026.124685",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.biomaterials.2026.124685",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.cej.2026.183264",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.cej.2026.183264",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.cej.2026.183336",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.cej.2026.183336",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.bioadv.2026.215261",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.bioadv.2026.215261",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1016/j.colsurfb.2026.116281",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.colsurfb.2026.116281",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-07T15:05:03.392076+00:00"
+    },
+    {
+      "doi": "10.1039/d6sc06723a",
+      "status": "access_restricted",
+      "source": "https://pubs.rsc.org/SC/article-lookup/doi/10.1039/D6SC06723A",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1021/jacs.6c15079",
+      "status": "request_failed",
+      "source": "https://pubs.acs.org/doi/10.1021/jacs.6c15079",
+      "detail": "Remote end closed connection without response",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1002/cbic.70578",
+      "status": "request_failed",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/cbic.70578",
+      "detail": "Remote end closed connection without response",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1016/j.ejmech.2026.119160",
+      "status": "access_restricted",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0223523426006057",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1111/cbdd.70443",
+      "status": "access_restricted",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1111/cbdd.70443",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.64898/2026.11.03.763809",
+      "status": "access_restricted",
+      "source": "https://www.biorxiv.org/lookup/doi/10.64898/2026.11.03.763809",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.13345/j.cjb.260069",
+      "status": "no_graphic_detected",
+      "source": "https://www.chndoi.org/Resolution/Handler",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1038/s41467-026-79127-y",
+      "status": "no_graphic_detected",
+      "source": "https://www.nature.com/articles/s41467-026-79127-y",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1093/neuonc/noag189.617",
+      "status": "access_restricted",
+      "source": "https://academic.oup.com/neuro-oncology/article/doi/10.1093/neuonc/noag189.617/9043200",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.4111/icu.20260076",
+      "status": "no_graphic_detected",
+      "source": "https://icurology.org/DOIx.php",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1161/circ.154.suppl_1.8657",
+      "status": "request_failed",
+      "source": "https://doi.org/10.1161/circ.154.suppl_1.8657",
+      "detail": "Remote end closed connection without response",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1021/acs.orglett.6c03958",
+      "status": "access_restricted",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.orglett.6c03958",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1002/anie.1296422",
+      "status": "access_restricted",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/anie.1296422",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1016/j.cbpa.2026.102816",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.cbpa.2026.102816",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.64898/2026.11.02.763652",
+      "status": "access_restricted",
+      "source": "https://www.biorxiv.org/lookup/doi/10.64898/2026.11.02.763652",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.13345/j.cjb.260413",
+      "status": "no_graphic_detected",
+      "source": "https://www.chndoi.org/Resolution/Handler",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1021/jacs.6c12964",
+      "status": "access_restricted",
+      "source": "https://pubs.acs.org/doi/10.1021/jacs.6c12964",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1002/advs.78579",
+      "status": "host_deferred",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/advs.78579",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1016/bs.mie.2026.10.002",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/bs.mie.2026.10.002",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.64898/2026.11.04.764151",
+      "status": "request_failed",
+      "source": "https://doi.org/10.64898/2026.11.04.764151",
+      "detail": "Remote end closed connection without response",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.13345/j.cjb.260251",
+      "status": "no_graphic_detected",
+      "source": "https://www.chndoi.org/Resolution/Handler",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1021/acsbiomedchemau.6c00175",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acsbiomedchemau.6c00175",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1016/j.ejps.2026.107705",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.ejps.2026.107705",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1021/jacs.6c08937",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/jacs.6c08937",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1016/j.ejmech.2026.119497",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.ejmech.2026.119497",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1021/acssynbio.6c00630",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acssynbio.6c00630",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1016/j.applthermaleng.2026.133560",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.applthermaleng.2026.133560",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1021/jacs.6c17512",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/jacs.6c17512",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1016/j.ultsonch.2026.108120",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.ultsonch.2026.108120",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1021/acs.analchem.6c02939",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.analchem.6c02939",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01200",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.jcim.6c01200",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1021/acs.jproteome.6c00523",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.jproteome.6c00523",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1021/jacs.6c14337",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/jacs.6c14337",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1021/acs.jafc.6c02612",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.jafc.6c02612",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1021/jacsau.6c01395",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/jacsau.6c01395",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.1021/acsnano.6c10137",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acsnano.6c10137",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-08T01:53:29.741183+00:00"
+    },
+    {
+      "doi": "10.64898/2026.10.29.762733",
+      "status": "access_restricted",
+      "source": "https://www.biorxiv.org/lookup/doi/10.64898/2026.10.29.762733",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1002/anie.5717042",
+      "status": "access_restricted",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/anie.5717042",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.3390/proteomes14040054",
+      "status": "no_graphic_detected",
+      "source": "https://www.mdpi.com/2227-7382/14/4/54",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1038/s41587-026-03360-5",
+      "status": "no_graphic_detected",
+      "source": "https://www.nature.com/articles/s41587-026-03360-5",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.20944/preprints202610.1766.v1",
+      "status": "doi_not_verified",
+      "source": "https://www.preprints.org/manuscript/202610.1766/v1",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1021/acsomega.6c07950",
+      "status": "access_restricted",
+      "source": "https://pubs.acs.org/doi/10.1021/acsomega.6c07950",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1016/j.tplants.2026.09.009",
+      "status": "access_restricted",
+      "source": "https://cell.com/trends/plant-science/retrieve/pii/S1360138526003031",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1073/pnas.2614934123",
+      "status": "request_failed",
+      "source": "https://doi.org/10.1073/pnas.2614934123",
+      "detail": "Remote end closed connection without response",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1128/jb.00253-26",
+      "status": "access_restricted",
+      "source": "https://journals.asm.org/doi/10.1128/jb.00253-26",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.47287/cen.571856.featurearticle",
+      "status": "doi_not_verified",
+      "source": "https://cen.acs.org/synthesis/biocatalysis/aralez-start-up-unnatural-amino-acids/104/web/2026/10",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1055/a-2954-4197",
+      "status": "no_graphic_detected",
+      "source": "https://www.thieme-connect.de/DOI/DOI",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1186/s40643-026-01148-8",
+      "status": "found",
+      "source": "https://link.springer.com/article/10.1186/s40643-026-01148-8",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1109/jbhi.2026.3745526",
+      "status": "doi_not_verified",
+      "source": "https://ieeexplore.ieee.org/document/11743476/",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1039/d6np00027d",
+      "status": "access_restricted",
+      "source": "https://pubs.rsc.org/NP/article-lookup/doi/10.1039/D6NP00027D",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.21203/rs.3.rs-11382864/v1",
+      "status": "no_graphic_detected",
+      "source": "https://www.researchsquare.com/article/rs-11382864/v1",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1080/10408398.2026.2739132",
+      "status": "access_restricted",
+      "source": "https://www.tandfonline.com/doi/full/10.1080/10408398.2026.2739132",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1007/10_2026_369",
+      "status": "found",
+      "source": "https://link.springer.com/chapter/10.1007/10_2026_369",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1126/sciadv.aeh3246",
+      "status": "access_restricted",
+      "source": "https://www.science.org/doi/10.1126/sciadv.aeh3246",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.3389/fbioe.2026.1857362",
+      "status": "no_graphic_detected",
+      "source": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1857362/full",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.6019/tol.highthroughput-microbial-discovery.2026.00001.1",
+      "status": "doi_not_verified",
+      "source": "https://www.ebi.ac.uk/training/events/high-throughput-microbial-discovery-interfacing-droplet-microfluidics-metagenomics/",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1093/jxb/erag350",
+      "status": "request_failed",
+      "source": "https://doi.org/10.1093/jxb/erag350",
+      "detail": "Remote end closed connection without response",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.9734/ajbgmb/2026/v18i10572",
+      "status": "access_restricted",
+      "source": "https://www.journalajbgmb.com/index.php/AJBGMB/article/view/572",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.65591/ces-187-2026",
+      "status": "no_graphic_detected",
+      "source": "https://centerofsciencepress.com/index.php/CES/article/view/187",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.64898/2026.10.25.761628",
+      "status": "access_restricted",
+      "source": "https://www.biorxiv.org/lookup/doi/10.64898/2026.10.25.761628",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1002/cbic.202500949",
+      "status": "access_restricted",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/cbic.202500949",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.3390/microorganisms14112414",
+      "status": "no_graphic_detected",
+      "source": "https://www.mdpi.com/2076-2607/14/11/2414",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1038/s42004-026-02227-9",
+      "status": "no_graphic_detected",
+      "source": "https://www.nature.com/articles/s42004-026-02227-9",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1021/acssynbio.6c00373",
+      "status": "access_restricted",
+      "source": "https://pubs.acs.org/doi/10.1021/acssynbio.6c00373",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1016/j.bpr.2026.100291",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.bpr.2026.100291",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1055/a-2954-4257",
+      "status": "no_graphic_detected",
+      "source": "https://www.thieme-connect.de/DOI/DOI",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1186/s12951-026-05139-x",
+      "status": "found",
+      "source": "https://link.springer.com/article/10.1186/s12951-026-05139-x",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.21203/rs.3.rs-11377962/v1",
+      "status": "no_graphic_detected",
+      "source": "https://www.researchsquare.com/article/rs-11377962/v1",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1007/s12551-026-01469-0",
+      "status": "no_graphic_detected",
+      "source": "https://link.springer.com/article/10.1007/s12551-026-01469-0",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.3389/fimmu.2026.1988247",
+      "status": "no_graphic_detected",
+      "source": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1988247/full",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1093/nar/gkag1003",
+      "status": "access_restricted",
+      "source": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1003/8916836",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.64898/2026.10.21.760500",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.10.21.760500",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1002/biot.70321",
+      "status": "host_deferred",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/biot.70321",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.3390/biology15201879",
+      "status": "no_graphic_detected",
+      "source": "https://www.mdpi.com/2079-7737/15/20/1879",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1038/s41586-026-11317-6",
+      "status": "no_graphic_detected",
+      "source": "https://www.nature.com/articles/s41586-026-11317-6",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1021/jacs.6c12448",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/jacs.6c12448",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1016/j.apsb.2026.02.022",
+      "status": "access_restricted",
+      "source": "https://www.sciencedirect.com/science/article/pii/S2211383526001279",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1186/s12951-026-05187-3",
+      "status": "found",
+      "source": "https://link.springer.com/article/10.1186/s12951-026-05187-3",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.21203/rs.3.rs-10975495/v1",
+      "status": "no_graphic_detected",
+      "source": "https://www.researchsquare.com/article/rs-10975495/v1",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1093/bioadv/vbag299",
+      "status": "access_restricted",
+      "source": "https://academic.oup.com/bioinformaticsadvances/article/doi/10.1093/bioadv/vbag299/8868963",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.64898/2026.10.16.759603",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.10.16.759603",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1002/anie.1024447",
+      "status": "host_deferred",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/anie.1024447",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.3390/ijms27219682",
+      "status": "no_graphic_detected",
+      "source": "https://www.mdpi.com/1422-0067/27/21/9682",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1038/s41467-026-78581-y",
+      "status": "no_graphic_detected",
+      "source": "https://www.nature.com/articles/s41467-026-78581-y",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1021/acschembio.6c00709",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acschembio.6c00709",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1016/j.biotechadv.2026.108961",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.biotechadv.2026.108961",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1186/s11671-026-05072-w",
+      "status": "found",
+      "source": "https://link.springer.com/article/10.1186/s11671-026-05072-w",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1093/eurheartj/ehag785.4631",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1093/eurheartj/ehag785.4631",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.64898/2026.10.16.759720",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.10.16.759720",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1002/anie.8507021",
+      "status": "host_deferred",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/anie.8507021",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1038/s41589-026-02356-1",
+      "status": "found",
+      "source": "https://www.nature.com/articles/s41589-026-02356-1",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1021/acschembio.6c00476",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acschembio.6c00476",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1016/bs.mie.2026.10.005",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/bs.mie.2026.10.005",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.64898/2026.10.12.758561",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.10.12.758561",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1002/nbm.70381",
+      "status": "host_deferred",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/nbm.70381",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1021/jacs.6c14950",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/jacs.6c14950",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1016/bs.mie.2026.09.054",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/bs.mie.2026.09.054",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.64898/2026.10.01.756074",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.10.01.756074",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1002/pld3.70200",
+      "status": "host_deferred",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/pld3.70200",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1021/acs.joc.6c01777",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.joc.6c01777",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1016/j.carres.2026.110138",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.carres.2026.110138",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.64898/2026.10.29.762894",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.10.29.762894",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1002/smll.76538",
+      "status": "host_deferred",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76538",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1021/acsomega.6c08421",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acsomega.6c08421",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1016/j.isci.2026.118029",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.isci.2026.118029",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.64898/2026.10.25.761710",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.10.25.761710",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1002/smll.76244",
+      "status": "host_deferred",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76244",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1021/acs.jafc.6c11041",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.jafc.6c11041",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1016/j.isci.2026.117873",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.isci.2026.117873",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.64898/2026.10.22.760921",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.10.22.760921",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1002/smll.76195",
+      "status": "host_deferred",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76195",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01288",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.jctc.6c01288",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1016/bs.mie.2026.10.001",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/bs.mie.2026.10.001",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.64898/2026.10.13.758590",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.10.13.758590",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1002/jbm.b.70158",
+      "status": "host_deferred",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/jbm.b.70158",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1021/jacs.6c11777",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/jacs.6c11777",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1016/bs.mie.2026.09.063",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/bs.mie.2026.09.063",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.64898/2026.10.15.759323",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.10.15.759323",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1021/acs.accounts.6c00338",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.accounts.6c00338",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1016/j.jinorgbio.2026.113473",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.jinorgbio.2026.113473",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.64898/2026.10.09.757997",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.10.09.757997",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1021/acscatal.6c06572",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acscatal.6c06572",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1016/j.ymben.2026.102564",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.ymben.2026.102564",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.64898/2026.10.07.757362",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.10.07.757362",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1021/acschembio.6c00573",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acschembio.6c00573",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1016/bs.mie.2026.08.002",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/bs.mie.2026.08.002",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.64898/2026.10.08.757645",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.10.08.757645",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01516",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.jcim.6c01516",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1016/j.foodchem.2026.151790",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.foodchem.2026.151790",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.64898/2026.10.06.757046",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.10.06.757046",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1021/acssynbio.6c00038",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acssynbio.6c00038",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1016/j.foodchem.2026.151799",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.foodchem.2026.151799",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.64898/2026.09.30.755785",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.09.30.755785",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1021/acs.jcim.5c02688",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.jcim.5c02688",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1016/j.isci.2026.118003",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.isci.2026.118003",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.64898/2026.10.01.754751",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.64898/2026.10.01.754751",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1021/acscatal.6c07060",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acscatal.6c07060",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1016/j.ijpharm.2026.127457",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.ijpharm.2026.127457",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1021/acscatal.6c06352",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acscatal.6c06352",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1016/j.cej.2026.180032",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.cej.2026.180032",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1021/acsbiomaterials.6c01293",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acsbiomaterials.6c01293",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1016/j.fochx.2026.104384",
+      "status": "host_deferred",
+      "source": "https://doi.org/10.1016/j.fochx.2026.104384",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    },
+    {
+      "doi": "10.1021/acs.bioconjchem.6c00403",
+      "status": "host_deferred",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.bioconjchem.6c00403",
+      "detail": "Publisher host previously returned access restriction",
+      "checkedAt": "2026-12-09T03:02:41.020890+00:00"
+    }
+  ],
+  "crossref": {
+    "updated": "2026-12-09T02:57:30.949474+00:00",
+    "windowDays": 365,
+    "fromDate": "2026-10-01",
+    "toDate": "2026-10-31",
+    "policy": "Journal articles whose title or abstract matches a topic term only; existing Europe PMC records preserved.",
+    "topics": [
+      {
+        "id": "gce-core",
+        "status": "ok",
+        "cached": 37,
+        "added": 10,
+        "lastSuccess": "2026-12-09T02:57:30.949474+00:00"
+      },
+      {
+        "id": "directed-evolution",
+        "status": "ok",
+        "cached": 25,
+        "added": 4,
+        "lastSuccess": "2026-12-09T02:57:30.949474+00:00"
+      },
+      {
+        "id": "enzyme-engineering",
+        "status": "ok",
+        "cached": 18,
+        "added": 2,
+        "lastSuccess": "2026-12-09T02:57:30.949474+00:00"
+      },
+      {
+        "id": "ultrasound-prodrug",
+        "status": "ok",
+        "cached": 27,
+        "added": 6,
+        "lastSuccess": "2026-12-09T02:57:30.949474+00:00"
+      }
+    ],
+    "summary": {
+      "successfulQueries": 4,
+      "failedQueries": 0,
+      "cachedPapers": 107,
+      "addedPapers": 22
+    }
+  },
+  "automaticGraphics": {
+    "updated": "2026-12-09T03:03:56.137932+00:00",
+    "cachedFigures": 10,
+    "run": {
+      "feedsRead": 52,
+      "rssMatches": 7,
+      "rssImages": 1,
+      "cachedImages": 6,
+      "no_graphic_detected": 13,
+      "no_repository_media": 1
+    },
+    "addedImages": 1,
+    "upgradedToAbstract": 0,
+    "providers": {
+      "publisher-rss": 7,
+      "pmc-cloud": 3
+    },
+    "policy": "Only exact DOI matches in the topic catalog; no UI or browser sessions"
+  }
+}
