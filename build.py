@@ -54,6 +54,15 @@ def build_site(source=ROOT, output=None):
         known_categories[dimension['id']] = {c['id'] for c in dimension.get('categories', [])
                                              if isinstance(c, dict) and isinstance(c.get('id'), str)}
         known_categories[dimension['id']].add(categories.get('unknownId', 'unknown'))
+    # Per-topic dimension sets: each topic uses its own ordered subset of the
+    # dimensions above; a paper's categories must only use its own topic's set.
+    topic_dims = categories.get('topics')
+    if not isinstance(topic_dims, dict):
+        raise ValueError('Invalid category configuration')
+    for tid, dim_ids in topic_dims.items():
+        if not isinstance(dim_ids, list) or not dim_ids \
+                or not all(isinstance(d, str) and d in known_categories for d in dim_ids):
+            raise ValueError('Invalid category dimensions for topic: ' + str(tid))
     entries = catalog.get('topics')
     if not isinstance(entries, dict):
         raise ValueError('Catalog must contain topic entries')
@@ -69,6 +78,8 @@ def build_site(source=ROOT, output=None):
         configured[tid] = topic
     if not configured or set(entries) != set(configured):
         raise ValueError('Configured topics and catalog entries must match exactly')
+    if set(topic_dims) != set(configured):
+        raise ValueError('Category topics must match the configured topics')
 
     # Validate everything before writing a publishable output directory.
     index = {key: value for key, value in catalog.items() if key != 'topics'}
@@ -85,8 +96,9 @@ def build_site(source=ROOT, output=None):
             if paper_categories is not None:
                 if not isinstance(paper_categories, dict):
                     raise ValueError('Paper categories must be an object: ' + tid)
+                allowed = set(topic_dims[tid])
                 for dim_id, values in paper_categories.items():
-                    if dim_id not in known_categories or not isinstance(values, list) \
+                    if dim_id not in allowed or not isinstance(values, list) \
                             or not all(isinstance(v, str) and v in known_categories[dim_id] for v in values):
                         raise ValueError('Paper has an unknown category value: ' + tid)
         shards[tid] = json_bytes(entry)

@@ -1,8 +1,13 @@
-"""Keyword classifier for gce-core papers (six approved dimensions).
+"""Keyword classifier for topic papers (per-topic dimensions, scheme B).
 
-Pure functions: input is title + abstract + Europe PMC pubType list, output
-is a mapping of dimension id -> list of category ids. Rules live in
-categories.json so labels and keyword lists can change without touching code.
+Pure functions: input is title + abstract + Europe PMC pubType list + topic
+id, output is a mapping of dimension id -> list of category ids. Rules live
+in categories.json so labels and keyword lists can change without touching
+code. Each topic uses its own ordered dimension list (config['topics']);
+dimensions shared by all topics (文献类型, 研究性质, 应用方向) are defined
+once, and topic-specific dimensions (e.g. 合成酶体系 for gce-core,
+进化方式 for directed-evolution, 负载类型 for ultrasound-prodrug) only
+apply to their own topic.
 
 Matching rules
 --------------
@@ -15,8 +20,8 @@ Matching rules
   records have no pubType and are journal articles by construction, so an
   unmatched one defaults to 研究论文. A record whose pubType list is present
   but maps to nothing (e.g. News) is marked 未明确.
-* Dimensions 2-3 always yield at least one category (未明确 when nothing
-  matches). Dimensions 4-6 are heuristic and may yield an empty list.
+* ``keyword`` dimensions always yield at least one category (未明确 when
+  nothing matches). ``heuristic`` dimensions may yield an empty list.
 * A paper may carry several categories in one dimension.
 """
 import json
@@ -25,7 +30,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 CONFIG_PATH = ROOT / 'categories.json'
-TOPIC = 'gce-core'
+DEFAULT_TOPIC = 'gce-core'
 
 _CONFIG = None
 
@@ -69,6 +74,15 @@ def _dimension(config, dim_id):
         if dimension.get('id') == dim_id:
             return dimension
     raise ValueError('Unknown classification dimension: ' + dim_id)
+
+
+def topic_dimensions(config, topic_id):
+    """Ordered dimension dicts for one topic (config['topics'] map)."""
+    topics = config.get('topics') or {}
+    dim_ids = topics.get(topic_id)
+    if dim_ids is None:
+        raise ValueError('Unknown classification topic: ' + str(topic_id))
+    return [_dimension(config, dim_id) for dim_id in dim_ids]
 
 
 def _categories(dimension):
@@ -120,7 +134,7 @@ def classify_type(title, abstract, pub_types, dimension):
 
 
 def classify_keyword_dimension(title, abstract, dimension, unknown=True):
-    """Dimensions 2-3 (and the generic keyword path): title+abstract match."""
+    """``keyword``-rule dimensions: title+abstract match, 未明确 fallback."""
     text = (title + ' ' + abstract).strip()
     found = [category['id'] for category in _categories(dimension)
              if _matches(text, category.get('keywords'))]
@@ -130,7 +144,7 @@ def classify_keyword_dimension(title, abstract, dimension, unknown=True):
 
 
 def classify_heuristic_dimension(title, abstract, dimension):
-    """Dimensions 4-6: title keywords, abstract phrases, plain keywords.
+    """``heuristic``-rule dimensions: title keywords, abstract phrases, plain keywords.
 
     May return an empty list; these rules are heuristic by design.
     """
@@ -143,25 +157,41 @@ def classify_heuristic_dimension(title, abstract, dimension):
     return found
 
 
-def classify_paper(title, abstract, pub_types=None, config=None):
-    """Classify one paper. Returns {dimension_id: [category_id, ...]}."""
+def classify_paper(title, abstract, pub_types=None, config=None, topic=DEFAULT_TOPIC):
+    """Classify one paper under one topic. Returns {dimension_id: [category_id, ...]}.
+
+    Each dimension dispatches on its ``rule`` field: ``type`` (pubType-first
+    文献类型), ``keyword`` (always yields a category, 未明确 when nothing
+    matches), ``heuristic`` (may yield an empty list).
+    """
     config = config or load_config()
     title = (title or '').lower()
     abstract = (abstract or '').lower()
     result = {}
-    result['type'] = classify_type(title, abstract, pub_types, _dimension(config, 'type'))
-    result['host'] = classify_keyword_dimension(title, abstract, _dimension(config, 'host'))
-    result['synthetase'] = classify_keyword_dimension(title, abstract, _dimension(config, 'synthetase'))
-    result['nature'] = classify_heuristic_dimension(title, abstract, _dimension(config, 'nature'))
-    result['innovation'] = classify_heuristic_dimension(title, abstract, _dimension(config, 'innovation'))
-    result['application'] = classify_heuristic_dimension(title, abstract, _dimension(config, 'application'))
+    for dimension in topic_dimensions(config, topic):
+        rule = dimension.get('rule', 'heuristic')
+        if rule == 'type':
+            result[dimension['id']] = classify_type(title, abstract, pub_types, dimension)
+        elif rule == 'keyword':
+            result[dimension['id']] = classify_keyword_dimension(title, abstract, dimension)
+        elif rule == 'heuristic':
+            result[dimension['id']] = classify_heuristic_dimension(title, abstract, dimension)
+        else:
+            raise ValueError('Unknown classification rule: ' + str(rule))
     return result
 
 
-def classify_record(paper, config=None):
-    """Classify a catalog paper record (title/abstract/pubTypes fields)."""
+def classify_record(paper, config=None, topic=None):
+    """Classify a catalog paper record (title/abstract/pubTypes fields).
+
+    The topic defaults to the record's first topic tag, falling back to
+    gce-core for records without tags (e.g. unit-test fixtures).
+    """
+    if topic is None:
+        topics = paper.get('topics') or []
+        topic = topics[0] if topics else DEFAULT_TOPIC
     return classify_paper(paper.get('title'), paper.get('abstract'),
-                          paper.get('pubTypes'), config=config)
+                          paper.get('pubTypes'), config=config, topic=topic)
 
 
 def labels_for(categories, config=None):

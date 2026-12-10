@@ -120,7 +120,7 @@ def publication_dates(p):
                 dateSource='online' if online else ('print' if issue else ''),
                 onlinePublicationDate=online, printPublicationDate=issue)
 
-def normalize(p):
+def normalize(p, topic_id='gce-core'):
     record = dict(id=p['source'] + ':' + p['id'], title=plain(p.get('title')), year=p.get('pubYear', ''),
                   journal=p.get('journalInfo', {}).get('journal', {}).get('title', ''),
                   abstract=plain(p.get('abstractText')), authors=p.get('authorString', ''),
@@ -132,15 +132,15 @@ def normalize(p):
     # classifier can map 文献类型 without guessing from keywords alone.
     pub_types = p.get('pubTypeList', {}).get('pubType', []) if isinstance(p.get('pubTypeList'), dict) else []
     record['pubTypes'] = [t for t in pub_types if isinstance(t, str) and t.strip()]
-    # Classification is computed for every record here; the caller strips it
-    # for topics other than gce-core, so only gce-core papers keep it.
-    record['categories'] = classify.classify_record(record)
+    # Classification uses the topic's own dimension set, so each topic copy
+    # of a cross-topic paper keeps the categories of its own topic.
+    record['categories'] = classify.classify_record(record, topic=topic_id)
     return record
 
-def search(query, cursor='*', size=36):
+def search(query, topic_id='gce-core', cursor='*', size=36):
     data = json.loads(fetch(API + 'search?' + urllib.parse.urlencode(dict(
         query=query + ' sort_date:y', cursorMark=cursor, pageSize=size, resultType='core', format='json'))))
-    papers = [normalize(p) for p in data.get('resultList', {}).get('result', [])]
+    papers = [normalize(p, topic_id) for p in data.get('resultList', {}).get('result', [])]
     nxt = data.get('nextCursorMark')
     return dict(papers=papers, total=data.get('hitCount', 0), cursor=nxt if papers and nxt != cursor else None)
 
@@ -203,10 +203,10 @@ def main():
     def one(t):
         try:
             query = topic_query(t, from_date, to_date)
-            entry = search(query)
+            entry = search(query, t['id'])
             seen = {p['id'] for p in entry['papers']}
             while entry['cursor']:
-                page = search(query, entry['cursor'])
+                page = search(query, t['id'], entry['cursor'])
                 entry['papers'].extend(p for p in page['papers'] if p['id'] not in seen)
                 seen.update(p['id'] for p in page['papers'])
                 entry['cursor'] = page['cursor']
@@ -219,10 +219,6 @@ def main():
             budget = args.figures
             for p in entry['papers']:
                 p['topics'] = [t['id']]
-                # Categories are scoped to gce-core only; other topics keep
-                # the plain record (pubTypes stays: it is source metadata).
-                if t['id'] != classify.TOPIC:
-                    p.pop('categories', None)
                 prior = preserved.get(p['id'], {})
                 for key in ('figure', 'fallbackFigure'):
                     if prior.get(key):

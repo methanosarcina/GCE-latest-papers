@@ -1,13 +1,14 @@
-"""Backfill categories for the gce-core papers already in the catalog.
+"""Backfill categories for the papers already in the catalog, all topics.
 
 For Europe PMC records, pubTypeList is fetched from the Europe PMC search
 API (one DOI query per paper without pubTypes) so 文献类型 uses the real
 publication type instead of keyword guessing. Crossref records have no
 pubType list and fall back to title/abstract keywords.
 
-Other topics are untouched: their paper records are not modified at all.
-Safe to re-run: pubTypes are only fetched when missing, and classification
-is recomputed from the current categories.json rules.
+Each topic is classified with its own dimension set (categories.json
+``topics`` map); a cross-topic paper carries the categories of the topic
+entry it sits in. Safe to re-run: pubTypes are only fetched when missing,
+and classification is recomputed from the current categories.json rules.
 
 Usage:
     python classify_catalog.py [--dry-run]
@@ -98,11 +99,14 @@ def save_json(path, value):
     temporary.replace(path)
 
 
-def coverage(papers):
-    """Count papers per dimension/category (and unknowns / empties)."""
+def coverage(papers, topic):
+    """Count papers per dimension/category (and unknowns / empties).
+
+    Only the topic's own dimensions are counted.
+    """
     config = classify.load_config()
     counts = {}
-    for dimension in config['dimensions']:
+    for dimension in classify.topic_dimensions(config, topic):
         dim_id = dimension['id']
         per_category = {c['id']: 0 for c in dimension['categories']}
         unknown = 0
@@ -127,46 +131,49 @@ def main():
     args = parser.parse_args()
 
     catalog = json.loads(CATALOG_PATH.read_text(encoding='utf8'))
-    papers = catalog['topics']['gce-core']['papers']
     crossref_cache = json.loads(CROSSREF_PATH.read_text(encoding='utf8')) if CROSSREF_PATH.exists() else {}
 
     fetched = 0
     failed_fetch = 0
     classified = 0
-    # Batch the pubType lookup: one Europe PMC query (fallback: one PubMed
-    # E-utilities request) for all MED records instead of one call per paper.
-    med_pmids = [p['id'][4:] for p in papers
-                 if p.get('metadataSource') != 'crossref' and p['id'].startswith('MED:')
-                 and not p.get('pubTypes')]
-    pub_types_by_pmid = fetch_pub_types(med_pmids) if med_pmids else {}
-    for paper in papers:
-        is_crossref = paper.get('metadataSource') == 'crossref'
-        if not is_crossref and not paper.get('pubTypes'):
-            if paper['id'].startswith('MED:'):
-                pub_types = pub_types_by_pmid.get(paper['id'][4:], [])
-                if pub_types:
-                    paper['pubTypes'] = pub_types
-                    fetched += 1
-                else:
-                    failed_fetch += 1
-            # PPR (preprint) records have no PubMed entry; keyword fallback.
-        paper['categories'] = classify.classify_record(paper)
-        classified += 1
+    per_topic = {}
+    for tid, entry in catalog.get('topics', {}).items():
+        papers = entry.get('papers', [])
+        # Batch the pubType lookup: one Europe PMC query (fallback: one PubMed
+        # E-utilities request) for all MED records instead of one call per paper.
+        med_pmids = [p['id'][4:] for p in papers
+                     if p.get('metadataSource') != 'crossref' and p['id'].startswith('MED:')
+                     and not p.get('pubTypes')]
+        pub_types_by_pmid = fetch_pub_types(med_pmids) if med_pmids else {}
+        for paper in papers:
+            is_crossref = paper.get('metadataSource') == 'crossref'
+            if not is_crossref and not paper.get('pubTypes'):
+                if paper['id'].startswith('MED:'):
+                    pub_types = pub_types_by_pmid.get(paper['id'][4:], [])
+                    if pub_types:
+                        paper['pubTypes'] = pub_types
+                        fetched += 1
+                    else:
+                        failed_fetch += 1
+                # PPR (preprint) records have no PubMed entry; keyword fallback.
+            paper['categories'] = classify.classify_record(paper, topic=tid)
+            classified += 1
+        per_topic[tid] = {'papers': len(papers), 'coverage': coverage(papers, tid)}
 
-    # The Crossref cache holds the same gce-core papers; classify copies that
-    # still lack categories so a later supplement run does not re-add them
-    # unclassified. Other topics in the cache are untouched.
-    cache_papers = crossref_cache.get('topics', {}).get('gce-core', {}).get('papers', [])
+    # The Crossref cache holds the same papers; classify copies that still
+    # lack categories so a later supplement run does not re-add them
+    # unclassified.
     cache_classified = 0
-    for paper in cache_papers:
-        if 'categories' not in paper:
-            paper['categories'] = classify.classify_record(paper)
-            cache_classified += 1
+    for tid, cache_entry in (crossref_cache.get('topics') or {}).items():
+        for paper in cache_entry.get('papers', []):
+            if 'categories' not in paper:
+                paper['categories'] = classify.classify_record(paper, topic=tid)
+                cache_classified += 1
 
-    summary = {'gceCorePapers': len(papers), 'classified': classified,
+    summary = {'classified': classified,
                'pubTypesFetched': fetched, 'pubTypesNotFound': failed_fetch,
                'crossrefCacheClassified': cache_classified,
-               'coverage': coverage(papers)}
+               'topics': per_topic}
     print(json.dumps(summary, ensure_ascii=False, indent=2))
     if args.dry_run:
         print('Dry run: nothing was written.')

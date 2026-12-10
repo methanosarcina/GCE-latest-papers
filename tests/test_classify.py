@@ -121,6 +121,67 @@ class ClassifierTests(unittest.TestCase):
         self.assertEqual(labels['host'], ['未明确'])
         self.assertEqual(labels['nature'], [])
 
+    def test_default_topic_is_gce_core_with_six_dimensions(self):
+        result = classify.classify_paper(TITLE, ABSTRACT, ['Research Article'])
+        self.assertEqual(sorted(result), ['application', 'host', 'innovation', 'nature',
+                                         'synthetase', 'type'])
+
+    def test_directed_evolution_uses_its_own_dimensions(self):
+        result = classify.classify_paper(
+            'Continuous evolution of a thermostable enzyme with machine learning',
+            'We used phage-assisted continuous evolution and droplet microfluidics.',
+            None, topic='directed-evolution')
+        self.assertEqual(sorted(result), ['application', 'evolution-method', 'host',
+                                         'innovation-de', 'nature', 'type'])
+        self.assertIn('continuous', result['evolution-method'])
+        self.assertIn('ml-computational', result['evolution-method'])
+        self.assertNotIn('synthetase', result)
+        self.assertNotIn('innovation', result)
+
+    def test_enzyme_engineering_strategy_and_innovation(self):
+        result = classify.classify_paper(
+            'Rational design of an enzyme active site improves catalytic efficiency',
+            'Computational design and directed evolution.', None, topic='enzyme-engineering')
+        self.assertIn('rational', result['strategy'])
+        self.assertIn('computational', result['strategy'])
+        self.assertIn('directed-evolution', result['strategy'])
+        self.assertIn('active-site', result['strategy'])
+        self.assertIn('catalytic-efficiency', result['innovation-ee'])
+        self.assertNotIn('synthetase', result)
+
+    def test_ultrasound_prodrug_has_no_host_or_synthetase(self):
+        result = classify.classify_paper(
+            'Ultrasound-activated doxorubicin prodrug in liposomes for cancer immunotherapy',
+            'Cavitation generates reactive oxygen species; targeted delivery to tumors.',
+            None, topic='ultrasound-prodrug')
+        self.assertEqual(sorted(result), ['application', 'mechanism', 'nature', 'payload', 'type'])
+        self.assertIn('chemo', result['payload'])
+        self.assertIn('immuno', result['payload'])
+        self.assertIn('nanocarrier', result['mechanism'])
+        self.assertIn('cavitation-ros', result['mechanism'])
+        self.assertIn('targeted', result['mechanism'])
+
+    def test_bare_pace_does_not_count_as_continuous_evolution(self):
+        # 'pace' as a common word must not trigger the continuous-evolution
+        # category; only the phage-assisted phrase does.
+        result = classify.classify_paper(
+            'The pace of enzyme evolution', '', None, topic='directed-evolution')
+        self.assertEqual(result['evolution-method'], [])
+        result = classify.classify_paper(
+            'Phage-assisted continuous evolution', '', None, topic='directed-evolution')
+        self.assertEqual(result['evolution-method'], ['continuous'])
+
+    def test_unknown_topic_is_rejected(self):
+        with self.assertRaises(ValueError):
+            classify.classify_paper('T', 'A', None, topic='no-such-topic')
+
+    def test_classify_record_uses_first_topic_tag(self):
+        paper = {'title': 'Ultrasound-activated prodrug', 'abstract': 'Doxorubicin liposomes.',
+                 'topics': ['ultrasound-prodrug']}
+        result = classify.classify_record(paper)
+        self.assertIn('payload', result)
+        self.assertNotIn('host', result)
+
 
 if __name__ == '__main__':
     unittest.main()

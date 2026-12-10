@@ -57,12 +57,21 @@ function categoryTags(p) {
   });
   return parts.length ? '<div class="category-tags">' + parts.map(function(n) { return '<span class="category-tag">' + esc(n) + '</span>'; }).join('') + '</div>' : '';
 }
+function topicDimensions() {
+  if (!categoryConfig || !Array.isArray(categoryConfig.dimensions)) return [];
+  if (!current || current.id === 'all') return [];
+  var byId = {};
+  categoryConfig.dimensions.forEach(function(dim) { byId[dim.id] = dim; });
+  var ids = categoryConfig.topics && categoryConfig.topics[current.id];
+  if (!Array.isArray(ids)) return categoryConfig.dimensions;
+  return ids.map(function(id) { return byId[id]; }).filter(Boolean);
+}
 function buildCategoryFilters() {
   var box = $('cat-filters');
   if (!box || !categoryConfig || !Array.isArray(categoryConfig.dimensions)) return;
   box.innerHTML = '';
   categorySelects = [];
-  categoryConfig.dimensions.forEach(function(dim) {
+  topicDimensions().forEach(function(dim) {
     var select = document.createElement('select');
     select.id = 'cat-' + dim.id;
     select.setAttribute('aria-label', dim.label);
@@ -78,10 +87,11 @@ function buildCategoryFilters() {
   });
 }
 function categoryMatch(p) {
-  if (!categoryConfig || !current || current.id !== 'gce-core') return true;
+  if (!categoryConfig || !current || current.id === 'all') return true;
   var cats = p.categories || {};
-  for (var i = 0; i < categoryConfig.dimensions.length; i++) {
-    var dim = categoryConfig.dimensions[i];
+  var dims = topicDimensions();
+  for (var i = 0; i < dims.length; i++) {
+    var dim = dims[i];
     var select = $('cat-' + dim.id);
     var value = select ? select.value : '';
     if (value && (cats[dim.id] || []).indexOf(value) === -1) return false;
@@ -155,14 +165,10 @@ async function select(id) {
   topicHeading(); nav(); clearLoadError(); setControlsDisabled(true);
   $('paper-search').value = ''; $('year').value = ''; $('only-images').checked = false;
   $('only-abstracts').checked = false;
-  if (categoryConfig) {
-    categoryConfig.dimensions.forEach(function(dim) {
-      var select = $('cat-' + dim.id);
-      if (select) select.value = '';
-    });
-  }
+  if (categoryConfig) buildCategoryFilters();
+  setControlsDisabled(true);
   var catBox = $('cat-filters');
-  if (catBox) catBox.hidden = !(current.id === 'gce-core' && categoryConfig);
+  if (catBox) catBox.hidden = !(categoryConfig && current.id !== 'all' && topicDimensions().length);
   $('loaded').textContent = '—'; $('total').textContent = '—'; $('figures').textContent = '—';
   $('updated').textContent = '';
   $('papers').innerHTML = '';
@@ -204,7 +210,7 @@ async function boot() {
       if (config && Array.isArray(config.dimensions)) {
         categoryConfig = config;
         buildCategoryFilters();
-        if (current && current.id === 'gce-core') $('cat-filters').hidden = false;
+        if (current && current.id !== 'all') $('cat-filters').hidden = false;
       }
     }, function() {});
     const index = await requestJSON('data/catalog-index.json');

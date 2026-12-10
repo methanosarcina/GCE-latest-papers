@@ -65,6 +65,15 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(p['pubTypes'], [])
         self.assertEqual(p['categories']['type'], ['research'])
 
+    def test_normalize_classifies_with_the_given_topic_dimensions(self):
+        p = collect.normalize({'source': 'MED', 'id': '1', 'pubYear': '2026',
+            'title': 'Directed evolution of an enzyme by continuous evolution',
+            'abstractText': 'Machine learning guides droplet screening.'},
+            'directed-evolution')
+        self.assertIn('evolution-method', p['categories'])
+        self.assertIn('continuous', p['categories']['evolution-method'])
+        self.assertNotIn('synthetase', p['categories'])
+
     def test_online_date_takes_precedence_over_imputed_issue_day(self):
         p = collect.normalize({'source':'MED', 'id':'1', 'pubYear':'2026',
             'electronicPublicationDate':'2026-09-07', 'firstPublicationDate':'2026-09-01',
@@ -117,7 +126,7 @@ class CollectorTests(unittest.TestCase):
     def test_pagination_terminates_on_repeated_cursor(self):
         response = json.dumps({'hitCount':1,'nextCursorMark':'same','resultList':{'result':[{'source':'MED','id':'1'}]}})
         with patch('collect.fetch', return_value=response):
-            self.assertIsNone(collect.search('AUTH:test','same')['cursor'])
+            self.assertIsNone(collect.search('AUTH:test', cursor='same')['cursor'])
 
     def test_graphical_abstract_preferred_over_body_figure(self):
         xml = '<article xmlns:xlink="http://www.w3.org/1999/xlink"><fig><caption>Figure one</caption><graphic xlink:href="body.jpg"/></fig><abstract abstract-type="graphical"><graphic xlink:href="abstract.jpg"/></abstract></article>'

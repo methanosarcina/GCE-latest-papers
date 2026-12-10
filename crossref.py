@@ -113,9 +113,8 @@ def normalize(work, topic):
                   metadataSource='crossref', metadataURL=API + '/' + urllib.parse.quote(doi, safe='/'),
                   source='Crossref', type='journal-article', topics=[topic['id']], **publication)
     # Crossref has no pubType list, so classification falls back to title and
-    # abstract keywords. Categories are scoped to gce-core only.
-    if topic['id'] == classify.TOPIC:
-        record['categories'] = classify.classify_record(record)
+    # abstract keywords, using the topic's own dimension set.
+    record['categories'] = classify.classify_record(record, topic=topic['id'])
     return record
 
 
@@ -235,20 +234,17 @@ def supplement(catalog, topics, cache, *, selected=None, days=365, apply_only=Fa
                 record.update(status=status, error=error)
         # Revalidate after merging; cached identities cannot grant name matches.
         cached = safe_cached(list(cached.values()), topic)
-        # Cached gce-core papers predate classification; classify any that
-        # still lack categories (keyword fallback: no pubType in Crossref).
-        if tid == classify.TOPIC:
-            for paper in cached.values():
-                if 'categories' not in paper:
-                    paper['categories'] = classify.classify_record(paper)
+        # Cached papers predate classification; classify any that still lack
+        # categories (keyword fallback: no pubType in Crossref).
+        for paper in cached.values():
+            if 'categories' not in paper:
+                paper['categories'] = classify.classify_record(paper, topic=tid)
         record['papers'] = list(cached.values())
         refreshed['topics'][tid] = record
         existing_dois = {canonical_doi(paper.get('doi')) for paper in entry.get('papers', [])}
         added = 0
         for doi, paper in cached.items():
             if doi not in existing_dois:
-                if tid != classify.TOPIC:
-                    paper.pop('categories', None)
                 entry.setdefault('papers', []).append(copy.deepcopy(paper))
                 existing_dois.add(doi)
                 added += 1
