@@ -17,18 +17,20 @@ const index = { updated: '2026-11-02', topics: {
   'directed-evolution': { file: 'data/topics/directed-evolution.json', total: 1, paperCount: 1 },
   all: { file: 'data/topics/all.json', paperCount: 2 },
 } };
-const categories = { version: 1, topic: 'gce-core', unknownId: 'unknown', unknownLabel: '未明确',
+const categories = { version: 2, unknownId: 'unknown', unknownLabel: '未明确',
   dimensions: [
     { id: 'type', label: '文献类型', categories: [
       { id: 'review', label: '综述' }, { id: 'research', label: '研究论文' }, { id: 'method', label: '方法' }] },
     { id: 'host', label: '宿主', categories: [
       { id: 'ecoli', label: '大肠杆菌' }, { id: 'yeast', label: '酵母' }] },
-  ] };
+  ],
+  topics: { 'gce-core': ['type', 'host'], 'directed-evolution': ['type', 'host'] } };
 function paper(topic, title) {
   return { id: 'DOI:10.1234/' + topic.id, doi: '10.1234/' + topic.id,
     title, year: '2026', publicationDate: '2026-10-28', authors: 'Some Author',
     topics: [topic.id],
-    categories: topic.id === 'gce-core' ? { type: ['review'], host: ['ecoli'] } : undefined,
+    categories: { type: [topic.id === 'gce-core' ? 'review' : 'research'],
+      host: [topic.id === 'gce-core' ? 'ecoli' : 'yeast'] },
     citations: 0, journal: 'Test journal', url: 'https://doi.org/10.1234/' + topic.id };
 }
 const shards = {
@@ -201,7 +203,7 @@ test('late responses from a previous topic cannot overwrite a newer selection', 
   assert.equal(instance.run('entry.papers[0].title'), 'Evolution paper');
 });
 
-test('category filters show only for gce-core and filter its papers', async () => {
+test('category filters show for each single topic and filter its papers', async () => {
   const instance = app({ hash: '#gce-core' });
   await instance.ready;
   await flush();
@@ -215,6 +217,14 @@ test('category filters show only for gce-core and filter its papers', async () =
   instance.run('render()');
   assert.equal(instance.node('result-count').textContent, '0 篇当前可见 · 筛选仅作用于已载入论文');
   await instance.run("select('directed-evolution')");
+  assert.equal(instance.node('cat-filters').hidden, false);
+  instance.node('cat-type').value = 'research';
+  instance.run('render()');
+  assert.equal(instance.node('result-count').textContent, '1 篇当前可见 · 筛选仅作用于已载入论文');
+  instance.node('cat-type').value = 'review';
+  instance.run('render()');
+  assert.equal(instance.node('result-count').textContent, '0 篇当前可见 · 筛选仅作用于已载入论文');
+  await instance.run("select('all')");
   assert.equal(instance.node('cat-filters').hidden, true);
 });
 

@@ -69,6 +69,17 @@ class CrossrefTests(unittest.TestCase):
         self.assertIsNone(crossref.normalize(
             self.work(title='Rational design of a protein kinase'), topic))
 
+    def test_normalize_classifies_with_the_topic_dimensions(self):
+        topic = self.topics()[1]
+        paper = crossref.normalize(
+            self.work(title='Directed evolution of a protein kinase',
+                      abstract='Continuous evolution with machine learning.'),
+            topic)
+        self.assertIsNotNone(paper)
+        self.assertIn('evolution-method', paper['categories'])
+        self.assertIn('continuous', paper['categories']['evolution-method'])
+        self.assertNotIn('synthetase', paper['categories'])
+
     def test_normalized_metadata_uses_safe_doi_and_cleans_inline_markup(self):
         paper = crossref.normalize(self.work(), self.topic())
         self.assertEqual(paper['id'], 'DOI:10.1021/jacs.6c15079')
