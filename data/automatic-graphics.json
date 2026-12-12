@@ -13,7 +13,7 @@
       "storage": "local",
       "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/accacs/16/23/10.1021_acscatal.6c06176/1/cs-2026-06176m_0004.png",
       "sha256": "bd6ffb95d3d8813c13d11890d411a32bcc34735b8de8c73c91512d35002c5192",
-      "checkedAt": "2026-12-07T15:06:22.447717+00:00"
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
     },
     "10.1021/acs.accounts.6c00703": {
       "url": "assets/publisher/521299c13342fe29a314aae7d4c576bf.png",
@@ -28,7 +28,7 @@
       "storage": "local",
       "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/achre4/59/23/10.1021_acs.accounts.6c00703/1/ar6c00703_0008.png",
       "sha256": "521299c13342fe29a314aae7d4c576bfcd737d5df535cb2c23a8b83da23be2a4",
-      "checkedAt": "2026-12-07T15:06:22.447717+00:00"
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
     },
     "10.1021/acs.biochem.6c00562": {
       "url": "assets/publisher/a4460aefae4584831a2b4284246a17c6.png",
@@ -43,7 +43,7 @@
       "storage": "local",
       "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/bichaw/65/23/10.1021_acs.biochem.6c00562/1/bi6c00562_0006.png",
       "sha256": "a4460aefae4584831a2b4284246a17c641162130449984151d5907f4df3dcbc8",
-      "checkedAt": "2026-12-07T15:06:22.447717+00:00"
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
     },
     "10.1021/acs.jafc.6c12812": {
       "url": "assets/publisher/af3795d005fd8e72092bdb1e55ed68c5.png",
@@ -90,7 +90,7 @@
       "storage": "local",
       "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/asbcd6/15/11/10.1021_acssynbio.6c00630/1/sb6c00630_abs.png",
       "sha256": "0e2dd875b545d228d6afa16ff65c5c32620b5abaebc5f7446ac73465b06cd342",
-      "checkedAt": "2026-12-08T01:53:48.370526+00:00"
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
     },
     "10.1021/jacsau.6c01395": {
       "url": "assets/publisher/32506b45fd2155ef1ec550bea52bece9.png",
@@ -105,7 +105,7 @@
       "storage": "local",
       "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/jaaucr/6/11/10.1021_jacsau.6c01395/1/au6c01395_0007.png",
       "sha256": "32506b45fd2155ef1ec550bea52bece98cfb77202faec124d5db824201d1db4b",
-      "checkedAt": "2026-12-08T01:53:48.370526+00:00"
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
     },
     "10.1039/d6sc06723a": {
       "url": "assets/publisher/62f7214e96d1ab8997ebdc7f177e9368.webp",
@@ -154,7 +154,426 @@
       "storage": "local",
       "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/acbcct/21/11/10.1021_acschembio.6c00573/2/cb-2026-005735_0006.png",
       "sha256": "e8fbc0299bc09156712a20f9e89fca3adfbc11b816786d10ba9094b6ca38dd2e",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00"
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1021/acsami.6c17097": {
+      "url": "assets/publisher/5e76dd07197db8efdf04d6b4f0363132.png",
+      "kind": "期刊目录图",
+      "provider": "publisher-rss",
+      "source": "https://pubs.acs.org/aamick/article/18/48/65744/5475222/A-Metabolically-Coupled-Photochromic-Protein-AND",
+      "feedSource": "https://pubs.acs.org/rss/aamick/currentIssue.xml",
+      "doi": "10.1021/acsami.6c17097",
+      "match": "exact-doi",
+      "evidence": "Publisher-designated RSS article image",
+      "caption": "出版社官方 RSS 为该 DOI 提供的期刊配图。",
+      "storage": "local",
+      "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/aamick/18/48/10.1021_acsami.6c17097/1/am-2026-17097u_0006.png",
+      "sha256": "5e76dd07197db8efdf04d6b4f0363132f541d17a374fff097f3bebd42f7d682d",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1021/acs.chemrev.6c00290": {
+      "url": "assets/publisher/81f9b40454757b659e56fb74617a4989.png",
+      "kind": "期刊目录图",
+      "provider": "publisher-rss",
+      "source": "https://pubs.acs.org/chreay/article/126/23/13083/5473648/Incorporating-Noncanonical-Amino-Acids-for-Protein",
+      "feedSource": "https://pubs.acs.org/rss/chreay/currentIssue.xml",
+      "doi": "10.1021/acs.chemrev.6c00290",
+      "match": "exact-doi",
+      "evidence": "Publisher-designated RSS article image",
+      "caption": "出版社官方 RSS 为该 DOI 提供的期刊配图。",
+      "storage": "local",
+      "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/chreay/126/23/10.1021_acs.chemrev.6c00290/1/cr6c00290_0046.png",
+      "sha256": "81f9b40454757b659e56fb74617a4989a3380fd20e1565337c66bba6178272de",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1021/jacs.6c15087": {
+      "url": "assets/publisher/bf2d04f49b4513b0d8ab75326326bb7f.png",
+      "kind": "期刊目录图",
+      "provider": "publisher-rss",
+      "source": "https://pubs.acs.org/jacsat/article/148/48/52235/5473830/Electrothermal-Mapping-A-Methodology-for",
+      "feedSource": "https://pubs.acs.org/rss/jacsat/currentIssue.xml",
+      "doi": "10.1021/jacs.6c15087",
+      "match": "exact-doi",
+      "evidence": "Publisher-designated RSS article image",
+      "caption": "出版社官方 RSS 为该 DOI 提供的期刊配图。",
+      "storage": "local",
+      "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/148/48/10.1021_jacs.6c15087/1/ja6c15087_0006.png",
+      "sha256": "bf2d04f49b4513b0d8ab75326326bb7f0ef02d3f382b6233cf1987cd9be5cd61",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1016/j.synbio.2026.05.010": {
+      "url": "assets/publisher/6b045772e243f80a1d91c0fae4695855.jpg",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13311991/",
+      "doi": "10.1016/j.synbio.2026.05.010",
+      "pmcid": "PMC13311991",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY-NC-ND",
+      "datasetVersion": 1,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13311991.1/ga1.jpg",
+      "sha256": "6b045772e243f80a1d91c0fae46958555dcd533b2993936c0fbbfa6a48f25d97",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1093/nar/gkag517": {
+      "url": "assets/publisher/219de194bd35ec4625bc1757873789de.jpg",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13231165/",
+      "doi": "10.1093/nar/gkag517",
+      "pmcid": "PMC13231165",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY",
+      "datasetVersion": 1,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13231165.1/gkag517figgra1.jpg",
+      "sha256": "219de194bd35ec4625bc1757873789de25e017afecfb77aa3804d9fb0e441ec3",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1021/acspolymersau.6c00020": {
+      "url": "assets/publisher/48cdc87b6cb3645a82d9e3c02d1c0515.jpg",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13261726/",
+      "doi": "10.1021/acspolymersau.6c00020",
+      "pmcid": "PMC13261726",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY",
+      "datasetVersion": 1,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13261726.1/lg6c00020_0008.jpg",
+      "sha256": "48cdc87b6cb3645a82d9e3c02d1c0515afdcf2aa913d2cff204ac4c36efea822",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1002/cbic.70351": {
+      "url": "assets/publisher/e78724f6d8616399ae93b4790bf8398c.jpg",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13108544/",
+      "doi": "10.1002/cbic.70351",
+      "pmcid": "PMC13108544",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY-NC-ND",
+      "datasetVersion": 1,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13108544.1/CBIC-27-e70351-g010.jpg",
+      "sha256": "e78724f6d8616399ae93b4790bf8398c5aa56fb18521ea8d916959e47eeaed35",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1002/anie.202514065": {
+      "url": "assets/publisher/7b8d0de8add1d19f6eb0c7fa90be565d.jpg",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13110774/",
+      "doi": "10.1002/anie.202514065",
+      "pmcid": "PMC13110774",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY",
+      "datasetVersion": 1,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13110774.1/ANIE-65-e14065-g002.jpg",
+      "sha256": "7b8d0de8add1d19f6eb0c7fa90be565d5bb99ffffcc23f91f644dc8b2fe181e7",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1021/acsomega.5c12008": {
+      "url": "assets/publisher/bc759c6f9e8262bdc8900b40869f3e48.jpg",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13044639/",
+      "doi": "10.1021/acsomega.5c12008",
+      "pmcid": "PMC13044639",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY-NC-ND",
+      "datasetVersion": 1,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13044639.1/ao5c12008_0008.jpg",
+      "sha256": "bc759c6f9e8262bdc8900b40869f3e482200cfe2bc1b3b85a5af2ac90d8706bb",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1021/acs.biochem.5c00768": {
+      "url": "assets/publisher/4c9e9844f1a885f7440e1d2ec4176e71.jpg",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12961738/",
+      "doi": "10.1021/acs.biochem.5c00768",
+      "pmcid": "PMC12961738",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY",
+      "datasetVersion": 1,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12961738.1/bi5c00768_0009.jpg",
+      "sha256": "4c9e9844f1a885f7440e1d2ec4176e71fdac083632a8e4771a6d26be8e30ff7b",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1111/febs.70430": {
+      "url": "assets/publisher/b8e33983cb9286b826d25822f59e13bc.jpg",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13278358/",
+      "doi": "10.1111/febs.70430",
+      "pmcid": "PMC13278358",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY",
+      "datasetVersion": 1,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13278358.1/FEBS-293-3528-g001.jpg",
+      "sha256": "b8e33983cb9286b826d25822f59e13bc2d9605c75b41c673518fd246e6c2f03f",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1039/d6sc04510c": {
+      "url": "assets/publisher/ce8e06ca0ed4419ab031e2b6091876df.webp",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13531289/",
+      "doi": "10.1039/d6sc04510c",
+      "pmcid": "PMC13531289",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY-NC",
+      "datasetVersion": 2,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13531289.2/d6sc04510c-ga.webp",
+      "sha256": "ce8e06ca0ed4419ab031e2b6091876df1fe04ba6be5e7897bbc89c701a73c313",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1039/d6ra06215f": {
+      "url": "assets/publisher/cd35a56f87b10f7b3174f74c4069dac6.webp",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13504544/",
+      "doi": "10.1039/d6ra06215f",
+      "pmcid": "PMC13504544",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY-NC",
+      "datasetVersion": 2,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13504544.2/d6ra06215f-ga.webp",
+      "sha256": "cd35a56f87b10f7b3174f74c4069dac6610fb5f30bf9861e0269823edb7cd385",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1039/d6cb00180g": {
+      "url": "assets/publisher/1506c1af19be828b6feba1794acc6f50.webp",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13491446/",
+      "doi": "10.1039/d6cb00180g",
+      "pmcid": "PMC13491446",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY",
+      "datasetVersion": 2,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13491446.2/d6cb00180g-ga.webp",
+      "sha256": "1506c1af19be828b6feba1794acc6f50cfdf764e12d7f41a18cef45c33925adb",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1039/d6sc04499a": {
+      "url": "assets/publisher/3df99a96a60b6008678d6fd5ee7e40d3.webp",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13494951/",
+      "doi": "10.1039/d6sc04499a",
+      "pmcid": "PMC13494951",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY-NC",
+      "datasetVersion": 2,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13494951.2/d6sc04499a-ga.webp",
+      "sha256": "3df99a96a60b6008678d6fd5ee7e40d38df2e0870225cc53848378e1a0dac792",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1039/d5pm00186b": {
+      "url": "assets/publisher/e8a83c379c7c478330a129d96c771e29.webp",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13544251/",
+      "doi": "10.1039/d5pm00186b",
+      "pmcid": "PMC13544251",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY",
+      "datasetVersion": 1,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13544251.1/d5pm00186b-ga.webp",
+      "sha256": "e8a83c379c7c478330a129d96c771e2939cada617931603a03c55b86ce41cc2f",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1039/d6ra03129c": {
+      "url": "assets/publisher/58175b00252fe76600dbac2954226dc0.jpg",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13329868/",
+      "doi": "10.1039/d6ra03129c",
+      "pmcid": "PMC13329868",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY",
+      "datasetVersion": 2,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13329868.2/d6ra03129c-ga.jpg",
+      "sha256": "58175b00252fe76600dbac2954226dc0a38a53b37526acbcb6c5da098eceb957",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1039/d6cb00083e": {
+      "url": "assets/publisher/5dc10572bb29f74097023d748d78a897.jpg",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13306567/",
+      "doi": "10.1039/d6cb00083e",
+      "pmcid": "PMC13306567",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY",
+      "datasetVersion": 2,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13306567.2/d6cb00083e-ga.jpg",
+      "sha256": "5dc10572bb29f74097023d748d78a897d45da47fb83f988b74139130c0c75ef2",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1039/d5cs01387a": {
+      "url": "assets/publisher/a116b09bb7d85746ce901b3eede3ef3e.jpg",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13170745/",
+      "doi": "10.1039/d5cs01387a",
+      "pmcid": "PMC13170745",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY",
+      "datasetVersion": 1,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13170745.1/d5cs01387a-ga.jpg",
+      "sha256": "a116b09bb7d85746ce901b3eede3ef3ed7847edb2984301e7adf73bf61728b74",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1039/d5sc08010j": {
+      "url": "assets/publisher/ca52f2dfa3d8e1b5163a45da389bda73.jpg",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13010360/",
+      "doi": "10.1039/d5sc08010j",
+      "pmcid": "PMC13010360",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY",
+      "datasetVersion": 2,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13010360.2/d5sc08010j-ga.jpg",
+      "sha256": "ca52f2dfa3d8e1b5163a45da389bda739027d3275d61b846f23caf13d7308078",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1039/d5cc06861d": {
+      "url": "assets/publisher/2ca6e8d13075efa9215d7b2832ad0526.jpg",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12954488/",
+      "doi": "10.1039/d5cc06861d",
+      "pmcid": "PMC12954488",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY",
+      "datasetVersion": 1,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12954488.1/d5cc06861d-ga.jpg",
+      "sha256": "2ca6e8d13075efa9215d7b2832ad0526c0a175031d6e4fcf75886fa8fc19c8cd",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1039/d5ra05259a": {
+      "url": "assets/publisher/38cd4e166911bb8d3215c53b00ceb631.jpg",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12934560/",
+      "doi": "10.1039/d5ra05259a",
+      "pmcid": "PMC12934560",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY-NC",
+      "datasetVersion": 1,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12934560.1/d5ra05259a-ga.jpg",
+      "sha256": "38cd4e166911bb8d3215c53b00ceb631750e1f24a998f352a281af9312138e06",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1021/jacs.5c18349": {
+      "url": "assets/publisher/9cbbdf73ff911612fb83502368d3082e.jpg",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12951447/",
+      "doi": "10.1021/jacs.5c18349",
+      "pmcid": "PMC12951447",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY",
+      "datasetVersion": 1,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12951447.1/ja5c18349_0004.jpg",
+      "sha256": "9cbbdf73ff911612fb83502368d3082e25ae5ac0496bc695bd6fcb594cc26e08",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1039/d5ra09347c": {
+      "url": "assets/publisher/e063827f909721d6b9a40750985d4b64.jpg",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12766267/",
+      "doi": "10.1039/d5ra09347c",
+      "pmcid": "PMC12766267",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY-NC",
+      "datasetVersion": 1,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12766267.1/d5ra09347c-ga.jpg",
+      "sha256": "e063827f909721d6b9a40750985d4b647d27f13b0973ec69f720d1c4825ca758",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+    },
+    "10.1039/d5nh00297d": {
+      "url": "assets/publisher/83f2e342dce4bf71b4d06f73494f546b.jpg",
+      "kind": "摘要图",
+      "provider": "pmc-cloud",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12599296/",
+      "doi": "10.1039/d5nh00297d",
+      "pmcid": "PMC12599296",
+      "match": "exact-doi-and-pmcid",
+      "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+      "license": "CC BY",
+      "datasetVersion": 1,
+      "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+      "storage": "local",
+      "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12599296.1/d5nh00297d-ga.jpg",
+      "sha256": "83f2e342dce4bf71b4d06f73494f546bd51fe8ef761fa6f2ad6c3bad0bb004fa",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00"
     }
   },
   "attempts": {
@@ -277,6 +696,756 @@
       "status": "no_repository_media",
       "checkedAt": "2026-12-09T03:03:56.137932+00:00",
       "retryAfter": "2027-01-08T03:04:27.968393+00:00"
+    },
+    "10.3390/ijms27167184": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:34:59.638467+00:00"
+    },
+    "10.1038/s41598-026-65091-6": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:34:59.967845+00:00"
+    },
+    "10.3724/sp.j.1123.2025.08021": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:00.238888+00:00"
+    },
+    "10.1038/s41467-026-75141-2": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:02.313605+00:00"
+    },
+    "10.1038/s41467-026-75445-3": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:02.691658+00:00"
+    },
+    "10.1038/s41467-026-75135-0": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:03.020801+00:00"
+    },
+    "10.1038/s41467-026-74796-1": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:05.029950+00:00"
+    },
+    "10.1016/j.synbio.2026.05.010": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:35:05.519952+00:00"
+    },
+    "10.1186/s13321-026-01225-2": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:05.652327+00:00"
+    },
+    "10.3389/fbioe.2026.1827071": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:07.782018+00:00"
+    },
+    "10.1302/2046-3758.155.bjr-2025-0459.r2": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:08.098603+00:00"
+    },
+    "10.1093/bib/bbag279": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:08.343041+00:00"
+    },
+    "10.1093/nar/gkag517": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:35:10.537653+00:00"
+    },
+    "10.1021/acspolymersau.6c00020": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:35:10.881198+00:00"
+    },
+    "10.1002/pro.70520": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:11.098840+00:00"
+    },
+    "10.1002/cbic.70351": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:35:13.270392+00:00"
+    },
+    "10.1002/anie.202514065": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:35:13.562747+00:00"
+    },
+    "10.1021/acsomega.5c12008": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:35:14.030538+00:00"
+    },
+    "10.1126/sciadv.aeb5106": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:15.516350+00:00"
+    },
+    "10.1021/acs.biochem.5c00768": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:35:16.384953+00:00"
+    },
+    "10.1038/s41398-026-03905-x": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:16.723495+00:00"
+    },
+    "10.1111/febs.70430": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:35:18.035596+00:00"
+    },
+    "10.1073/pnas.2610074123": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:19.156502+00:00"
+    },
+    "10.3389/fbioe.2026.2013853": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:19.487328+00:00"
+    },
+    "10.1016/j.bidere.2026.100124": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:20.665616+00:00"
+    },
+    "10.3390/ijms27198788": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:21.895313+00:00"
+    },
+    "10.1128/mbio.01273-26": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:22.177744+00:00"
+    },
+    "10.1016/j.jbc.2026.113558": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:23.400221+00:00"
+    },
+    "10.1073/pnas.2614167123": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:24.590720+00:00"
+    },
+    "10.1038/s43588-026-01049-y": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:24.876402+00:00"
+    },
+    "10.3390/cells15171623": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:26.035558+00:00"
+    },
+    "10.1007/s00726-026-03555-9": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:27.247467+00:00"
+    },
+    "10.1038/s41467-026-77439-7": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:27.549814+00:00"
+    },
+    "10.1371/journal.pcbi.1014713": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:28.808586+00:00"
+    },
+    "10.1186/s11671-026-04812-2": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:30.004652+00:00"
+    },
+    "10.1093/plphys/kiag669": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:30.247208+00:00"
+    },
+    "10.3390/ijms27177755": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:31.447619+00:00"
+    },
+    "10.1039/d6sc04510c": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:35:32.733045+00:00"
+    },
+    "10.1039/d6ra06215f": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:35:33.168426+00:00"
+    },
+    "10.1038/s41467-026-76922-5": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:34.147471+00:00"
+    },
+    "10.1039/d6cb00180g": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:35:35.478369+00:00"
+    },
+    "10.1039/d6sc04499a": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:35:35.773950+00:00"
+    },
+    "10.3390/biomedicines14081831": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:36.854518+00:00"
+    },
+    "10.1038/s41467-026-76435-1": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:38.088231+00:00"
+    },
+    "10.3390/ijms27167188": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:38.432179+00:00"
+    },
+    "10.1016/j.jbc.2026.113393": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:39.559931+00:00"
+    },
+    "10.1002/cpz1.70443": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:40.772370+00:00"
+    },
+    "10.1002/pro.70698": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:41.028537+00:00"
+    },
+    "10.1371/journal.pone.0351418": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:42.271996+00:00"
+    },
+    "10.1038/s41592-026-03176-w": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:43.440996+00:00"
+    },
+    "10.1186/s13036-026-00735-9": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:43.755332+00:00"
+    },
+    "10.1016/j.ultsonch.2026.107967": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:45.051609+00:00"
+    },
+    "10.1038/s41467-026-75484-w": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:46.219654+00:00"
+    },
+    "10.3389/fbioe.2026.1866928": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:46.445135+00:00"
+    },
+    "10.1038/s41467-026-75283-3": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:47.624787+00:00"
+    },
+    "10.1080/21541264.2026.2698170": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:48.843046+00:00"
+    },
+    "10.3390/ijms27146278": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:49.157792+00:00"
+    },
+    "10.3390/pharmaceutics18070855": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:50.380255+00:00"
+    },
+    "10.1016/j.jbc.2026.113331": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:51.540934+00:00"
+    },
+    "10.1039/d5pm00186b": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:35:51.949423+00:00"
+    },
+    "10.1186/s40643-026-01096-3": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:53.096847+00:00"
+    },
+    "10.1186/s12934-026-03057-z": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:54.277989+00:00"
+    },
+    "10.3390/molecules31132359": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:54.541717+00:00"
+    },
+    "10.7554/elife.109452": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:55.759217+00:00"
+    },
+    "10.1039/d6ra03129c": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:35:57.080926+00:00"
+    },
+    "10.1042/bcj20260152": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:57.271727+00:00"
+    },
+    "10.3390/bioengineering13070767": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:58.469651+00:00"
+    },
+    "10.1073/pnas.2601775123": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:59.622768+00:00"
+    },
+    "10.1186/s12896-026-01173-7": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:35:59.945553+00:00"
+    },
+    "10.3390/ijms27135695": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:01.146134+00:00"
+    },
+    "10.1038/s41467-026-74561-4": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:02.343749+00:00"
+    },
+    "10.1039/d6cb00083e": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:36:02.763025+00:00"
+    },
+    "10.1038/s41467-026-73579-y": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:03.876749+00:00"
+    },
+    "10.1038/s41598-026-54101-2": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:05.047188+00:00"
+    },
+    "10.1039/d5cs01387a": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:36:05.672029+00:00"
+    },
+    "10.1007/s00253-026-13888-w": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:08.072549+00:00"
+    },
+    "10.1111/1750-3841.71175": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:08.072589+00:00"
+    },
+    "10.1016/bs.mie.2026.05.005": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:08.332893+00:00"
+    },
+    "10.1073/pnas.2520561123": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:10.474915+00:00"
+    },
+    "10.1016/j.synbio.2026.04.040": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:10.735012+00:00"
+    },
+    "10.1038/s41467-026-73618-8": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:11.072648+00:00"
+    },
+    "10.1007/s00253-026-13860-8": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:14.948819+00:00"
+    },
+    "10.1126/sciadv.aed0154": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:14.948856+00:00"
+    },
+    "10.1371/journal.pbio.3003786": {
+      "status": "abstract_media_unavailable",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:36:14.948869+00:00"
+    },
+    "10.1186/s12866-026-05154-w": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:16.142615+00:00"
+    },
+    "10.3390/ijms27104261": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:16.434743+00:00"
+    },
+    "10.3389/fmolb.2026.1656006": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:17.638842+00:00"
+    },
+    "10.1016/j.jbc.2026.113135": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:18.836465+00:00"
+    },
+    "10.1093/plphys/kiaf573": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:19.129133+00:00"
+    },
+    "10.3390/foods15091555": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:20.351452+00:00"
+    },
+    "10.7554/elife.110161": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:21.560831+00:00"
+    },
+    "10.1016/j.jbc.2026.111481": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:21.868285+00:00"
+    },
+    "10.1093/ismeco/ycag111": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:23.077932+00:00"
+    },
+    "10.21769/bioprotoc.5674": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:24.240213+00:00"
+    },
+    "10.1128/aem.02391-25": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:24.526921+00:00"
+    },
+    "10.34133/bmr.0354": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:25.744857+00:00"
+    },
+    "10.1038/s41467-026-71717-0": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:26.961027+00:00"
+    },
+    "10.1038/s42003-026-10010-8": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:27.258604+00:00"
+    },
+    "10.1007/s00253-026-13816-y": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:30.292131+00:00"
+    },
+    "10.1186/s13068-026-02755-5": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:30.292166+00:00"
+    },
+    "10.1038/s41598-026-47383-z": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:30.294101+00:00"
+    },
+    "10.30498/ijb.2025.553501.4263": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:32.345469+00:00"
+    },
+    "10.1002/advs.75012": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:32.664002+00:00"
+    },
+    "10.3390/ijms27073097": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:32.959448+00:00"
+    },
+    "10.3389/fpls.2026.1800149": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:35.081618+00:00"
+    },
+    "10.1007/s00210-026-05249-1": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:35.358324+00:00"
+    },
+    "10.3389/fchem.2026.1804709": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:35.619604+00:00"
+    },
+    "10.1371/journal.pone.0345161": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:37.755432+00:00"
+    },
+    "10.1186/s13036-026-00665-6": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:38.008162+00:00"
+    },
+    "10.1038/s41598-026-45190-0": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:38.429586+00:00"
+    },
+    "10.1039/d5sc08010j": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:36:40.598279+00:00"
+    },
+    "10.1039/d5cc06861d": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:36:40.879307+00:00"
+    },
+    "10.1128/jvi.00168-26": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:41.033974+00:00"
+    },
+    "10.4014/jmb.2512.12038": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:43.139901+00:00"
+    },
+    "10.3390/plants15060909": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:43.452811+00:00"
+    },
+    "10.1016/j.psj.2026.106791": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:43.732836+00:00"
+    },
+    "10.1186/s12934-026-02978-z": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:45.837504+00:00"
+    },
+    "10.3389/fmolb.2026.1767821": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:46.155850+00:00"
+    },
+    "10.1093/ismeco/ycag048": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:46.469637+00:00"
+    },
+    "10.1038/s41467-026-70265-x": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:48.533802+00:00"
+    },
+    "10.1128/aac.01635-25": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:48.865936+00:00"
+    },
+    "10.1042/bst20250137": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:49.148430+00:00"
+    },
+    "10.1093/ismeco/ycag038": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:51.227430+00:00"
+    },
+    "10.1038/s41467-026-69913-z": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:51.581168+00:00"
+    },
+    "10.1039/d5ra05259a": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:36:52.064894+00:00"
+    },
+    "10.34133/research.1172": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:53.961426+00:00"
+    },
+    "10.1073/pnas.2517957123": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:54.248187+00:00"
+    },
+    "10.1016/j.ultsonch.2026.107792": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:54.549210+00:00"
+    },
+    "10.1038/s41467-026-69782-6": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:56.679991+00:00"
+    },
+    "10.3390/ijms27042016": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:56.936147+00:00"
+    },
+    "10.1038/s41467-026-69706-4": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:57.246131+00:00"
+    },
+    "10.1021/jacs.5c18349": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:36:59.481217+00:00"
+    },
+    "10.1186/s13059-026-03986-3": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:59.731342+00:00"
+    },
+    "10.1038/s41467-026-69381-5": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:36:59.967817+00:00"
+    },
+    "10.1080/19336950.2026.2624276": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:37:02.120066+00:00"
+    },
+    "10.1186/s12951-026-04113-x": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:37:02.338901+00:00"
+    },
+    "10.1002/jbma.70046": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:37:02.634793+00:00"
+    },
+    "10.3390/biom16020206": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:37:04.763108+00:00"
+    },
+    "10.1186/s40643-025-00984-4": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:37:05.124483+00:00"
+    },
+    "10.1038/s41586-025-09971-3": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:37:05.369189+00:00"
+    },
+    "10.1038/s41598-025-33422-8": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:37:07.495005+00:00"
+    },
+    "10.1038/s41467-026-68619-6": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:37:07.743490+00:00"
+    },
+    "10.1128/msystems.01009-25": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:37:08.028855+00:00"
+    },
+    "10.1128/aem.02333-25": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:37:10.131334+00:00"
+    },
+    "10.1038/s41586-025-09963-3": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:37:10.451396+00:00"
+    },
+    "10.1371/journal.pcbi.1013885": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:37:10.749154+00:00"
+    },
+    "10.1039/d5ra09347c": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:37:13.043111+00:00"
+    },
+    "10.1039/d5nh00297d": {
+      "status": "found",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:37:13.378998+00:00"
+    },
+    "10.1093/protein/gzag026": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:37:13.474957+00:00"
+    },
+    "10.1093/ismejo/wrag231": {
+      "status": "no_graphic_detected",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2027-01-11T17:37:14.335358+00:00"
     }
   },
   "rssAttempts": {},
@@ -286,7 +1455,7 @@
       "code": "achre4",
       "journal": "Accounts of chemical research",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/achre4/asap.xml",
         "https://pubs.acs.org/rss/achre4/currentIssue.xml"
@@ -297,7 +1466,7 @@
       "code": "aamick",
       "journal": "ACS applied materials & interfaces",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/aamick/asap.xml",
         "https://pubs.acs.org/rss/aamick/currentIssue.xml"
@@ -308,7 +1477,7 @@
       "code": "accacs",
       "journal": "ACS catalysis",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/accacs/asap.xml",
         "https://pubs.acs.org/rss/accacs/currentIssue.xml"
@@ -319,7 +1488,7 @@
       "code": "acscii",
       "journal": "ACS central science",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/acscii/asap.xml",
         "https://pubs.acs.org/rss/acscii/currentIssue.xml"
@@ -330,7 +1499,7 @@
       "code": "asbcd6",
       "journal": "ACS synthetic biology",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/asbcd6/asap.xml",
         "https://pubs.acs.org/rss/asbcd6/currentIssue.xml"
@@ -341,7 +1510,7 @@
       "code": "bichaw",
       "journal": "Biochemistry",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/bichaw/asap.xml",
         "https://pubs.acs.org/rss/bichaw/currentIssue.xml"
@@ -352,7 +1521,7 @@
       "code": "bcches",
       "journal": "Bioconjugate chemistry",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/bcches/asap.xml",
         "https://pubs.acs.org/rss/bcches/currentIssue.xml"
@@ -363,7 +1532,7 @@
       "code": "chreay",
       "journal": "Chemical reviews",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/chreay/asap.xml",
         "https://pubs.acs.org/rss/chreay/currentIssue.xml"
@@ -374,7 +1543,7 @@
       "code": "inocaj",
       "journal": "Inorganic chemistry",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/inocaj/asap.xml",
         "https://pubs.acs.org/rss/inocaj/currentIssue.xml"
@@ -385,7 +1554,7 @@
       "code": "jafcau",
       "journal": "Journal of agricultural and food chemistry",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/jafcau/asap.xml",
         "https://pubs.acs.org/rss/jafcau/currentIssue.xml"
@@ -396,7 +1565,7 @@
       "code": "jmcmar",
       "journal": "Journal of medicinal chemistry",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/jmcmar/asap.xml",
         "https://pubs.acs.org/rss/jmcmar/currentIssue.xml"
@@ -407,7 +1576,7 @@
       "code": "jacsat",
       "journal": "Journal of the American Chemical Society",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/jacsat/asap.xml",
         "https://pubs.acs.org/rss/jacsat/currentIssue.xml"
@@ -418,7 +1587,7 @@
       "code": "orlef7",
       "journal": "Organic letters",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/orlef7/asap.xml",
         "https://pubs.acs.org/rss/orlef7/currentIssue.xml"
@@ -455,7 +1624,7 @@
       "code": "ancac3",
       "journal": "ACS nano",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/ancac3/asap.xml",
         "https://pubs.acs.org/rss/ancac3/currentIssue.xml"
@@ -466,7 +1635,7 @@
       "code": "ancham",
       "journal": "Analytical chemistry",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/ancham/asap.xml",
         "https://pubs.acs.org/rss/ancham/currentIssue.xml"
@@ -477,7 +1646,7 @@
       "code": "jaaucr",
       "journal": "JACS Au",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/jaaucr/asap.xml",
         "https://pubs.acs.org/rss/jaaucr/currentIssue.xml"
@@ -488,7 +1657,7 @@
       "code": "jcisd8",
       "journal": "Journal of chemical information and modeling",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/jcisd8/asap.xml",
         "https://pubs.acs.org/rss/jcisd8/currentIssue.xml"
@@ -499,7 +1668,7 @@
       "code": "jprobs",
       "journal": "Journal of proteome research",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/jprobs/asap.xml",
         "https://pubs.acs.org/rss/jprobs/currentIssue.xml"
@@ -523,7 +1692,7 @@
       "code": "acbcct",
       "journal": "ACS chemical biology",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/acbcct/asap.xml",
         "https://pubs.acs.org/rss/acbcct/currentIssue.xml"
@@ -534,7 +1703,7 @@
       "code": "acsodf",
       "journal": "ACS omega",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/acsodf/asap.xml",
         "https://pubs.acs.org/rss/acsodf/currentIssue.xml"
@@ -545,7 +1714,7 @@
       "code": "jctcce",
       "journal": "Journal of chemical theory and computation",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/jctcce/asap.xml",
         "https://pubs.acs.org/rss/jctcce/currentIssue.xml"
@@ -576,286 +1745,527 @@
       ],
       "checkedAt": "2026-12-09T03:03:56.137932+00:00",
       "retryAfter": "2026-12-12T03:03:57.686911+00:00"
+    },
+    "acssensors": {
+      "status": "ok",
+      "code": "ascefj",
+      "journal": "ACS sensors",
+      "registrySource": "https://pubs.acs.org/pages/rss",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "feeds": [
+        "https://pubs.acs.org/rss/ascefj/asap.xml",
+        "https://pubs.acs.org/rss/ascefj/currentIssue.xml"
+      ]
+    },
+    "biomacromolecules": {
+      "status": "ok",
+      "code": "bomaf6",
+      "journal": "Biomacromolecules",
+      "registrySource": "https://pubs.acs.org/pages/rss",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "feeds": [
+        "https://pubs.acs.org/rss/bomaf6/asap.xml",
+        "https://pubs.acs.org/rss/bomaf6/currentIssue.xml"
+      ]
+    },
+    "journalofphysicalchemistryletters": {
+      "status": "ok",
+      "code": "jpclcd",
+      "journal": "The journal of physical chemistry letters",
+      "registrySource": "https://pubs.acs.org/pages/rss",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "feeds": [
+        "https://pubs.acs.org/rss/jpclcd/asap.xml",
+        "https://pubs.acs.org/rss/jpclcd/currentIssue.xml"
+      ]
+    },
+    "nanoletters": {
+      "status": "ok",
+      "code": "nalefd",
+      "journal": "Nano letters",
+      "registrySource": "https://pubs.acs.org/pages/rss",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "feeds": [
+        "https://pubs.acs.org/rss/nalefd/asap.xml",
+        "https://pubs.acs.org/rss/nalefd/currentIssue.xml"
+      ]
+    },
+    "molecularpharmaceutics": {
+      "status": "ok",
+      "code": "mpohbp",
+      "journal": "Molecular pharmaceutics",
+      "metadataSource": "https://api.crossref.org/works/10.1021%2Facs.molpharmaceut.6c00854",
+      "primaryURL": "https://pubs.acs.org/mpohbp/article/23/9/4770/5249765/Unnatural-Amino-Acid-Substitutions-to-Improve-In",
+      "feeds": [
+        "https://pubs.acs.org/rss/mpohbp/asap.xml",
+        "https://pubs.acs.org/rss/mpohbp/currentIssue.xml"
+      ],
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:34:24.863245+00:00"
+    },
+    "acspolymersau": {
+      "status": "no_current_journal_path",
+      "metadataSource": "https://api.crossref.org/works/10.1021%2Facspolymersau.6c00020",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:34:25.884204+00:00"
+    },
+    "organicprocessresearchdevelopment": {
+      "status": "no_current_journal_path",
+      "metadataSource": "https://api.crossref.org/works/10.1021%2Facs.oprd.5c00488",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:34:27.144154+00:00"
+    },
+    "chemicalbiomedicalimaging": {
+      "status": "ok",
+      "code": "cbihbp",
+      "journal": "Chemical & biomedical imaging",
+      "metadataSource": "https://api.crossref.org/works/10.1021%2Fcbmi.6c00017",
+      "primaryURL": "https://pubs.acs.org/cbihbp/article/4/8/1665/5232846/Design-Synthesis-and-Applications-of-Fluorescent",
+      "feeds": [
+        "https://pubs.acs.org/rss/cbihbp/asap.xml",
+        "https://pubs.acs.org/rss/cbihbp/currentIssue.xml"
+      ],
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:34:28.382958+00:00"
+    },
+    "acsmeasurementscienceau": {
+      "status": "ok",
+      "code": "amachv",
+      "journal": "ACS measurement science au",
+      "metadataSource": "https://api.crossref.org/works/10.1021%2Facsmeasuresciau.6c00018",
+      "primaryURL": "https://pubs.acs.org/amachv/article/6/3/567/5232657/High-throughput-Optical-Analysis-to-Inform-Design",
+      "feeds": [
+        "https://pubs.acs.org/rss/amachv/asap.xml",
+        "https://pubs.acs.org/rss/amachv/currentIssue.xml"
+      ],
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:34:29.701616+00:00"
+    },
+    "langmuirtheacsjournalofsurfacesandcolloids": {
+      "status": "ok",
+      "code": "langd5",
+      "journal": "Langmuir : the ACS journal of surfaces and colloids",
+      "metadataSource": "https://api.crossref.org/works/10.1021%2Facs.langmuir.6c03550",
+      "primaryURL": "https://pubs.acs.org/langd5/article/42/36/26595/5413434/Unraveling-the-Mechanism-of-PEG-Enhanced",
+      "feeds": [
+        "https://pubs.acs.org/rss/langd5/asap.xml",
+        "https://pubs.acs.org/rss/langd5/currentIssue.xml"
+      ],
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:34:30.868161+00:00"
+    },
+    "acsmacroletters": {
+      "status": "no_current_journal_path",
+      "metadataSource": "https://api.crossref.org/works/10.1021%2Facsmacrolett.5c00650",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:34:32.084707+00:00"
+    },
+    "macromolecules": {
+      "status": "ok",
+      "code": "mamobx",
+      "journal": "Macromolecules",
+      "metadataSource": "https://api.crossref.org/works/10.1021%2Facs.macromol.6c00684",
+      "primaryURL": "https://pubs.acs.org/mamobx/article/59/16/9048/5207946/Ultrasound-Triggered-Self-Immolation-within-Poly",
+      "feeds": [
+        "https://pubs.acs.org/rss/mamobx/asap.xml",
+        "https://pubs.acs.org/rss/mamobx/currentIssue.xml"
+      ],
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:34:33.421817+00:00"
+    },
+    "polymersciencetechnology": {
+      "status": "ok",
+      "code": "pstoco",
+      "journal": "Polymer Science & Technology",
+      "metadataSource": "https://api.crossref.org/works/10.1021%2Fpolymscitech.6c00050",
+      "primaryURL": "https://pubs.acs.org/pstoco/article/doi/10.1021/polymscitech.6c00050/5238568/Ultrasound-Responsive-Polymers-From-Controlled",
+      "feeds": [
+        "https://pubs.acs.org/rss/pstoco/asap.xml",
+        "https://pubs.acs.org/rss/pstoco/currentIssue.xml"
+      ],
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "retryAfter": "2026-12-15T17:34:34.711320+00:00"
     }
   },
   "feeds": {
     "https://pubs.acs.org/rss/aamick/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 40
+      "entries": 15
     },
     "https://pubs.acs.org/rss/aamick/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 43
+      "entries": 150
     },
     "https://pubs.acs.org/rss/accacs/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 8
+      "entries": 10
     },
     "https://pubs.acs.org/rss/accacs/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 62
     },
     "https://pubs.acs.org/rss/achre4/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 3
     },
     "https://pubs.acs.org/rss/achre4/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 11
     },
     "https://pubs.acs.org/rss/acscii/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 4
+      "entries": 2
     },
     "https://pubs.acs.org/rss/acscii/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 29
     },
     "https://pubs.acs.org/rss/asbcd6/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 2
     },
     "https://pubs.acs.org/rss/asbcd6/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 39
     },
     "https://pubs.acs.org/rss/ascecg/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 14
+      "entries": 6
     },
     "https://pubs.acs.org/rss/ascecg/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 27
     },
     "https://pubs.acs.org/rss/bcches/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 2
     },
     "https://pubs.acs.org/rss/bcches/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 20
     },
     "https://pubs.acs.org/rss/bichaw/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 2
     },
     "https://pubs.acs.org/rss/bichaw/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 8
     },
     "https://pubs.acs.org/rss/cbehb5/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 2
     },
     "https://pubs.acs.org/rss/cbehb5/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 6
     },
     "https://pubs.acs.org/rss/chreay/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 2
+      "entries": 5
     },
     "https://pubs.acs.org/rss/chreay/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 6
+      "entries": 13
     },
     "https://pubs.acs.org/rss/inocaj/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 10
+      "entries": 7
     },
     "https://pubs.acs.org/rss/inocaj/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 60
     },
     "https://pubs.acs.org/rss/jacsat/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 27
+      "entries": 23
     },
     "https://pubs.acs.org/rss/jacsat/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 68
+      "entries": 109
     },
     "https://pubs.acs.org/rss/jafcau/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 18
+      "entries": 16
     },
     "https://pubs.acs.org/rss/jafcau/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 25
+      "entries": 76
     },
     "https://pubs.acs.org/rss/jmcmar/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 5
+      "entries": 6
     },
     "https://pubs.acs.org/rss/jmcmar/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 68
+      "entries": 50
     },
     "https://pubs.acs.org/rss/orlef7/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 11
     },
     "https://pubs.acs.org/rss/orlef7/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 0
     },
     "https://pubs.acs.org/rss/abmcb8/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 2
     },
     "https://pubs.acs.org/rss/abmcb8/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 20
     },
     "https://pubs.acs.org/rss/ancac3/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 8
+      "entries": 11
     },
     "https://pubs.acs.org/rss/ancac3/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 27
+      "entries": 58
     },
     "https://pubs.acs.org/rss/ancham/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 5
+      "entries": 12
     },
     "https://pubs.acs.org/rss/ancham/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 44
+      "entries": 54
     },
     "https://pubs.acs.org/rss/jaaucr/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 3
     },
     "https://pubs.acs.org/rss/jaaucr/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 38
     },
     "https://pubs.acs.org/rss/jcisd8/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 3
+      "entries": 5
     },
     "https://pubs.acs.org/rss/jcisd8/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 45
     },
     "https://pubs.acs.org/rss/jprobs/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 3
     },
     "https://pubs.acs.org/rss/jprobs/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 35
     },
     "https://pubs.acs.org/rss/abseba/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 4
+      "entries": 3
     },
     "https://pubs.acs.org/rss/abseba/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 46
     },
     "https://pubs.acs.org/rss/acbcct/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 2
+      "entries": 3
     },
     "https://pubs.acs.org/rss/acbcct/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
       "entries": 34
     },
     "https://pubs.acs.org/rss/acsodf/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 19
+      "entries": 15
     },
     "https://pubs.acs.org/rss/acsodf/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 123
+      "entries": 75
     },
     "https://pubs.acs.org/rss/jctcce/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 3
+      "entries": 4
     },
     "https://pubs.acs.org/rss/jctcce/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 48
+      "entries": 44
     },
     "https://pubs.acs.org/rss/joceah/asap.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 11
+      "entries": 10
     },
     "https://pubs.acs.org/rss/joceah/currentIssue.xml": {
-      "checkedAt": "2026-12-09T03:03:56.137932+00:00",
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
       "status": "ok",
-      "entries": 36
+      "entries": 39
+    },
+    "https://pubs.acs.org/rss/amachv/asap.xml": {
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "status": "ok",
+      "entries": 4
+    },
+    "https://pubs.acs.org/rss/amachv/currentIssue.xml": {
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "status": "ok",
+      "entries": 49
+    },
+    "https://pubs.acs.org/rss/ascefj/asap.xml": {
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "status": "ok",
+      "entries": 5
+    },
+    "https://pubs.acs.org/rss/ascefj/currentIssue.xml": {
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "status": "ok",
+      "entries": 136
+    },
+    "https://pubs.acs.org/rss/bomaf6/asap.xml": {
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "status": "ok",
+      "entries": 5
+    },
+    "https://pubs.acs.org/rss/bomaf6/currentIssue.xml": {
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "status": "ok",
+      "entries": 61
+    },
+    "https://pubs.acs.org/rss/cbihbp/asap.xml": {
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "status": "ok",
+      "entries": 2
+    },
+    "https://pubs.acs.org/rss/cbihbp/currentIssue.xml": {
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "status": "ok",
+      "entries": 17
+    },
+    "https://pubs.acs.org/rss/jpclcd/asap.xml": {
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "status": "ok",
+      "entries": 9
+    },
+    "https://pubs.acs.org/rss/jpclcd/currentIssue.xml": {
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "status": "ok",
+      "entries": 22
+    },
+    "https://pubs.acs.org/rss/langd5/asap.xml": {
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "status": "ok",
+      "entries": 8
+    },
+    "https://pubs.acs.org/rss/langd5/currentIssue.xml": {
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "status": "ok",
+      "entries": 77
+    },
+    "https://pubs.acs.org/rss/mamobx/asap.xml": {
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "status": "ok",
+      "entries": 4
+    },
+    "https://pubs.acs.org/rss/mamobx/currentIssue.xml": {
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "status": "ok",
+      "entries": 35
+    },
+    "https://pubs.acs.org/rss/mpohbp/asap.xml": {
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "status": "ok",
+      "entries": 5
+    },
+    "https://pubs.acs.org/rss/mpohbp/currentIssue.xml": {
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "status": "ok",
+      "entries": 42
+    },
+    "https://pubs.acs.org/rss/nalefd/asap.xml": {
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "status": "ok",
+      "entries": 7
+    },
+    "https://pubs.acs.org/rss/nalefd/currentIssue.xml": {
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "status": "ok",
+      "entries": 50
+    },
+    "https://pubs.acs.org/rss/pstoco/asap.xml": {
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "status": "ok",
+      "entries": 2
+    },
+    "https://pubs.acs.org/rss/pstoco/currentIssue.xml": {
+      "checkedAt": "2026-12-12T17:34:24.507137+00:00",
+      "status": "ok",
+      "entries": 7
     }
   },
   "summary": {
-    "updated": "2026-12-09T03:03:56.137932+00:00",
-    "cachedFigures": 10,
+    "updated": "2026-12-12T17:34:24.507137+00:00",
+    "cachedFigures": 35,
     "run": {
-      "feedsRead": 52,
-      "rssMatches": 7,
-      "rssImages": 1,
-      "cachedImages": 6,
-      "no_graphic_detected": 13,
-      "no_repository_media": 1
+      "feedsRead": 72,
+      "rssMatches": 9,
+      "rssImages": 9,
+      "no_graphic_detected": 127,
+      "found": 22,
+      "repositoryImages": 22,
+      "abstract_media_unavailable": 1
     },
-    "addedImages": 1,
-    "upgradedToAbstract": 0,
+    "addedImages": 11,
+    "upgradedToAbstract": 22,
     "providers": {
-      "publisher-rss": 7,
-      "pmc-cloud": 3
+      "publisher-rss": 10,
+      "pmc-cloud": 25
     },
     "policy": "Only exact DOI matches in the topic catalog; no UI or browser sessions"
   }

@@ -98,6 +98,1761 @@
       "provider": "pmc",
       "match": "pmcid",
       "checkedAt": "2026-12-09T02:59:55.786903+00:00"
+    },
+    "10.1039/d6sc04499a": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c629/13671193/42179cfdf84e/d6sc04499a-ga.webp",
+      "kind": "正文插图",
+      "caption": "Direct phospho-proteoform delivery enables analysis of proteoform-specific outcomes of individual phosphorylation events. This approach reveals that phosphorylation-induced monomerization of 14-3-3 proteins creates a proteasome-sensitive state.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13494951/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/cpz1.70443": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3f6e/13496354/38b9116bcb7c/CPZ1-6-0-g006.webp",
+      "kind": "正文插图",
+      "caption": "Figure 1 Split inteins as adaptable tools for modifying a protein of interest (POI) in mammalian cells.  (A)  Split inteins possess flanking extein residues (abbreviated extN and extC) that impact splicing efficiency. The native extein residues for Gp41‐1 and AvaN:NpuC are shown.  (B)  Single split intein pair–mediated splicing can be used to modify N‐ or C‐termini of a POI.  (C)  The resulting spliced POI from  (B)  contains the extein residues following splicing.  (D)  Protein editing, using 2 pairs of split inteins, uses a POI tagged with “intein acceptor” in mammalian cells and the corresponding “intein donor” produced in  E. coli . Delivery of the intein donor to the mammalian cells yields an edited POI.  (E)  The edited POI from  (D)  contains the extein residues from both split inteins, situated around the “cargo” edited into the POI.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13496354/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/j.synbio.2026.06.011": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/88aa/13449415/1176056b0002/ga1.jpg",
+      "kind": "摘要图",
+      "caption": "Graphical abstract",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13449415/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/j.apsb.2026.07.002": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/73bc/13729543/893706937cb7/ga1.webp",
+      "kind": "摘要图",
+      "caption": "Graphical abstract Lysine salicylation is identified as a novel post-translational modification by which aspirin regulates both ALDOA activity and glycolysis in colorectal cancer.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13729543/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1186/s12934-026-03057-z": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4745/13340272/a7e44bc509c6/12934_2026_3057_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Bio-orthogonal labeling of the HoxB subunit of the  C. necator  RH via in-frame amber stop codon suppression.  A  Boltz-2-predicted structural model of HoxB (green), which carries three [4Fe-4 S] clusters. The selected ncAA incorporation sites T250 and N223, as well as their distances from the distal [4Fe-4 S] cluster, are highlighted.  B  Plasmids and strains used for production of RH variants via amber suppression. Key genetic elements such as psychrophilic PylRS/tRNA system components and incorporation sites are annotated.  C  Amino acid sequences of the C-termini of the native and modified HoxB variants, with the positions for amber codon introduction and ncAA incorporation highlighted. The C-terminal Strep-tag II sequence is shown in green letters",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13340272/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.7554/elife.109452": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b9f2/13331479/3c523d771599/elife-109452-fig1.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1. Anap-based labeling enables visualization of TDP-43 and G3BP1. ( A, B ) HeLa cells expressing G3BP1-Anap and TDP-43-Anap under basal conditions or 250 μM sodium arsenite treatment. Anap and antibody signals are shown in blue and green, respectively; for merged channels, Anap was pseudo-colored red. Scale bars: 10 µm (overview), 3 µm (zoom). ( C, D ) Fluorescence recovery after photobleaching (FRAP) of G3BP1-Anap, G3BP1-GFP, and TDP-43-Anap, following 250 μM sodium arsenite treatment. One granule from each of three independent cells was selected and photobleached for FRAP analysis. Regions of interest (ROI) signal intensities are displayed in rainbow RGB (red-high, blue-low). Scale bars: 5 µm (cells), 1 µm (ROI). ( E ) Comparison of HeLa cells expressing TDP-43-Anap and TDP-43-YFP under basal conditions or 250 μM sodium arsenite treatment. Here, Anap labeling and YFP labeling yield a blue signal and a yellow to green signal, respectively. ( F, G ) Relative fluorescence recovery at each time point after photobleaching for G3BP1-Anap, G3BP1-GFP, TDP-43-Anap and TDP-43  ΔNLS -YFP. Here, error bars with filled area are used for data presentation. FRAP recovery curves were comp",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13331479/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1093/nar/gkag703": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e7cb/13389312/a843aef5a8bf/gkag703figgra1.jpg",
+      "kind": "摘要图",
+      "caption": "Graphical Abstract \n Graphical Abstract For image description, please refer to the figure legend and surrounding text.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13389312/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.3390/bioengineering13070767": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/eac5/13406010/c065f963f704/bioengineering-13-00767-g001.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 Classification and functional attributes of non-canonical amino acids (ncAAs). Schematic overview of the major classes of ncAAs employed in protein engineering and chemical biology. The classification is divided into five primary categories based on chemical structure and side-chain properties: fluorinated amino acids, bio-orthogonal amino acids, α-methylated amino acids, hydrophobic ncAAs, and D-/β-amino acids. For each category, representative examples are listed (middle tier), and the resulting physicochemical or biological advantages conferred upon the peptide or protein scaffold are highlighted (bottom tier). These modifications enable the fine-tuning of properties such as thermal stability, metabolic half-life, and site-specific reactivity, which are often unattainable using the 20 standard canonical amino acids. Abbreviations: 4-F-Trp, 4-fluorotryptophan; 5-F-Trp, 5-fluorotryptophan; pFF, para-fluorophenylalanine; oFF, ortho-fluorophenylalanine; β-Nal, β-naphthylalanine; α-Me, α-methylated.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13406010/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1073/pnas.2601775123": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a15b/13343003/8a741a39b21f/pnas.2601775123fig01.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1. Selective dye labeling of incorporated azido-UAA by capping native cysteines in Pol III. ( A )  Left : Schematic representation of UAA incorporation into Rpc34 WH2 in Pol III. The Rpc34/pRS425 plasmid was transformed into a yeast strain lacking chromosomal Rpc34, where a specific codon was mutated to an amber codon for the incorporation of azido-UAA at a designated position.  Middle:  Chemical structures of DIBO (dibenzocyclooctyne, a strained alkyne) and azido-phenylalanine UAA on a protein ready for labeling via strain-promoted azide-alkyne [3 + 2] cycloaddition (SPAAC).  Right : The reaction of thiol-yne addition, where free thiol groups on cysteines react with the alkyne-dye, leading to nonspecific DIBO dye labeling on Pol III. ( B ) Cysteine Blocking Schematic: this illustration shows that exposed cysteines (magenta spheres) on Pol III can be capped by thiol-reactive molecules (black spheres), inhibiting nonspecific DIBO dye labeling. ( C ) Screening of Thiol Blockers: Thiol-reactive molecules—iodoacetamide (IAM), N-ethylmaleimide (NEM), and S-methyl methanethiosulfonate (MMTS)—were tested at a concentration of 20 mM. The Alexa647 fluorescence image of an SDS-PAGE gel ",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343003/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/jacs.6c02967": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7ff5/13352616/ee03e9f64ead/ja6c02967_0008.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13352616/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1039/d6cb00083e": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8786/13440264/23a27158cf9c/d6cb00083e-ga.jpg",
+      "kind": "正文插图",
+      "caption": "A boronate-containing photoswitchable fluorescent protein enables selective peroxynitrite detection while maintaining photoconversion functionality.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13306567/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41467-026-73579-y": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0d42/13272816/ca0c20853791/41467_2026_73579_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 The indole N–H moiety of the protein-derived MYW cofactor in KatG is the critical oxidation hub for KatG reactivity. A  The indole N-H moiety is proposed to be essential for hydrogen atom transfer (HAT) that elevates the MYW oxidation state and drives the catalase cycle.  B  The protein-derived cofactor in KatG is also naturally present in an oxygenated form with oxygen inserted into the indole N–H moiety, MYW-OOH, allowing the cofactor to enter a reversible, catalase-dormant yet primed state.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13272816/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/bs.mie.2026.05.005": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/aa9c/13305208/0a95945d79bc/nihms-2184504-f0001.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Production and purification of HIV-1 particles carrying dual ncAA-incorporated Env trimers. (A) Virus production. HEK293T cells are co-transfected using PEI with a plasmid mixture encoding (i) an amber-free HIV-1 backbone bearing an amber-tagged Env, (ii) an amber-free HIV-1 backbone bearing wild-type Env (optional), and (iii) an amber suppression system. The non-canonical amino acid trans-cyclooct-2-en-L-lysine (TCO*A) is added to the culture medium at a final concentration of 250 µM. (B) ncAA re-supplementation. 24 hours post-transfection, additional TCO*A is added to the culture medium to maintain ncAA availability for efficient incorporation. (C) Virus purification. 48 hours post-transfection, culture supernatants are harvested, filtered, and concentrated by ultracentrifugation through a 15% sucrose cushion. Pelleted virions are resuspended in labeling buffer (50 mM HEPES, pH 7.5 with ions) for downstream applications.  Created in BioRender. Lu, M. (2026) \n https://BioRender.com/m0e0lum .",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13305208/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41467-026-73618-8": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/dbba/13385405/85a77d1f31f4/41467_2026_73618_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Overview of the engineered biosynthesis and incorporation platform. A single strain is designed to express two to four enzymes for the biosynthesis of phenylalanine derivates from supplemented aryl carboxylic acid or aryl aldehyde precursors, as depicted in the top row of the cell. The biosynthesized nsAA is then incorporated into a target protein using amber stop codon suppression mediated by an orthogonal translation system, as depicted in the bottom row of the cell. The strain background is engineered to lack aldo-keto reductases (AKRs) and alcohol dehydrogenases (ADHs) for greater aldehyde stability. Figure elements were created with Biorender.com/.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13385405/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/jacs.6c03303": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/db8c/13679966/01a893bdb5dd/nihms-2211252-f0001.webp",
+      "kind": "摘要图",
+      "caption": "Graphical Abstract",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13679966/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1126/sciadv.aed0154": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5932/13170649/6efbd8c631ef/sciadv.aed0154-f1.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1. Schematic illustration of the precise spatiotemporal ROS depletion for high-efficiency synergistic RP gene therapy. ( A ) Design of dual-function gene therapy AAV-CoG4 that enables codelivery of therapeutic transgene and oxidative stress modulators CoG4 DNAzyme via click reaction. ( B ) Rapid photoreceptor loss with concomitant ROS buildup is a defining feature of Pde6b^rd10/rd10^ mice. Within this context, CoG4 functions as the “soil conditioner”: Spatially, it leverages the natural tropism of AAV for photoreceptors to concentrate antioxidant activity precisely where degeneration occurs, thereby detoxifying the local microenvironment. Temporally, this restoration of oxidative balance prepares the “soil” for the therapeutic “seed,” the reintroduced Pde6b gene, to establish robust expression and function. Through this coordinated spatial and temporal synergy, AAV-CoG4 enables structural preservation of the retina and supports sustained visual rescue. ( C ) Mechanistically, the combined antioxidant and gene therapy approach acts synergistically: It eliminates excess ROS, promotes the expression of antioxidant mediators alongside the therapeutic transgene, restores mitochondri",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13170649/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1186/s12866-026-05154-w": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f25b/13339308/f6b8f36b1a3b/12866_2026_5154_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Alleviation of rare codon-induced translational repression by amino acid accumulation enhances fluorescence output",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13339308/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/advs.75501": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/287e/13410508/27260fb098bc/ADVS-13-e75501-g006.jpg",
+      "kind": "摘要图",
+      "caption": "Our GCE‐CAR‐T cells enables tight, dose‐dependent, and function‐preserving control of CAR expression at the translational level through amber codon suppression and genetic incorporation of ncAA.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13335618/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/cbic.70388": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d1b9/13181309/8a1dc7fc7bf9/CBIC-27-e70388-g006.jpg",
+      "kind": "摘要图",
+      "caption": "An efficient synthesis of a diazirine‐based noncanonical amino acid (ncAA), photo‐lysine (photoK), is reported, and its genetic incorporation into green fluorescent protein (GFP) is demonstrated. PhotoK‐enabled crosslinking is used to capture substrates and interaction partners of SIRT6 in vitro, in  Escherichia coli , and in HEK293 cell lysates. © 2026 WILEY‐VCH GmbH",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13181309/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1093/plphys/kiaf573": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/fdf3/13221635/81771dac6ef2/kiaf573f1.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1. Visualization of BONCAT technology.  A)  Incorporation mechanism of AHA and HPG into the nascent proteome.  B)  Workflow for click labeling. Whole seedlings are acclimatized to liquid 0.5× MS media for 24 h before treatment with AHA or HPG. Acute exposure time in the modified protocol is limited to 30 min, followed by 3 h of incorporation time. Protein is extracted from seedlings for click chemistry  in vitro , followed by visualization via anti-biotin blot to determine qualitative labeling before streptavidin enrichment for LC-MS/MS. Created in BioRender. Uhrig, R. (2026)  https://BioRender.com/7ek4afj For image description, please refer to the figure legend and surrounding text.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221635/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/acsomega.6c02356": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5306/13206671/5ffcf6c2b684/ao6c02356_0011.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13206671/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.7554/elife.110161": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/40c7/13124150/7738925ed297/elife-110161-fig1.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1. Human voltage-gated proton channel (hH v 1) was labeled with the fluorescent noncanonical amino acid acridon-2-ylalanine (Acd) by genetic code expansion. ( A ) Cartoon showing the components of the genetic code expansion system used to incorporate Acd via amber codon suppression in hH v 1. ( B ) AlphaFold structural model of the dimer hH v 1 colored by subunit. ( C ) AlphaFold structural model of a single hH v 1 subunit colored by the predicted Local Distance Difference Test (pLDDT). Model confidence was represented by a gradient from red to blue, indicating low to high pLDDT. ( D ) In-gel fluorescence and Western blot to evaluate Acd incorporation. An Acd fluorescence band corresponding to the molecular weight of full-length hH v 1 (red arrow) was observed in cellular extracts after separation by SDS-PAGE only when cells contained the  Mj A9-AcdRS/tRNA plasmid (RS) and were grown in the presence of 1 mM Acd (top). The Western blot against the His-tag present at the N-terminus of hH v 1 confirmed that the band corresponded to the recombinant protein (bottom). Note the hH v 1 truncated product produced when the amber stop codon is replacing F247 in the absence of the amino",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13124150/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/j.jbc.2026.111481": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3061/13208731/94d0082bcf58/gr1.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 Development of photo-crosslinkable ubiquitin probes. A , structure of ubiquitin (PDB:  1UBQ ) with positions of BPA incorporation indicated by spheres and the N-terminal FAM label represented by a yellow star.  B , BPA incorporation into proximal and distal ubiquitin moieties of a K48-linked di-ubiquitin. Shown is the crystal structure of di-ubiquitin (PDB:  7S6O ) with the BPA locations indicated by spheres.  C , AlphaFold model of Ub 2  (proximal Ub in  purple , distal Ub in  light blue ) bound to the UIM of yeast Rpn10 ( pink ). The residues of the UIM responsible for Ub binding (L228, A229, M230, A231, and L232) are shown in  red  and the BPA positions in Ub 2  are shown by  spheres .  D , structure (PDB:  6UYI ) of Ub 2  ( purple  and  light blue ) bound to human Rpn13 ( pink ). The residues responsible for Ub binding (in yeast, E41, E42, L43, F45, and S93) are highlighted in  red .  E , structure (PDB:  2N3V ) of Ub 2  ( purple  and  light blue ) bound to the T1 site of yeast Rpn1 (the corresponding fragment of Rpn1 is shown in  pink ). Residues responsible for Ub binding (D541, D548, and E552) are highlighted in  red .  F ,  left : gel analyzing the crosslinking of ",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13208731/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.21769/bioprotoc.5674": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/18f2/13103966/841f36ed173a/BioProtoc-16-8-5674-g001.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1. Genetic encoding of nitroTyr in BL21(DE3) and B95(DE3) Δ A Δ fabR  cells. (Left) After entering the cell, nitroTyr is aminoacylated onto its cognate amber-suppressing tRNA by the nitroTyr-specific tRNA-synthetase. At the ribosome, this charged tRNA base pairs with the UAG codon in the mRNA of the protein of interest, resulting in site-specific incorporation of nitroTyr into the growing polypeptide. Under reducing conditions or limited aeration, nitroTyr incorporated into the protein can be chemically reduced to amino-tyrosine. (Middle) In BL21(DE3) cells, which contain release factor 1 (RF1), translation can terminate prematurely at the UAG codon, producing truncated protein in addition to full-length, nitrated protein. (Right) RF1-deficient B95(DE3) Δ A Δ fabR  cells prevent truncation, but inefficient aminoacylation of the nitroTyr-tRNA can lead to near-cognate suppression, where glutamine is mis-incorporated at the UAG codon by endogenous Gln-tRNA.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13103966/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1128/aem.02391-25": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3ab6/13188899/6375d838abd1/aem.02391-25.f001.jpg",
+      "kind": "正文插图",
+      "caption": "Fig 1 A schematic diagram of the dual-BONCAT workflow and proposed interpretations for combinations of incorporated ncAAs. Two different ncAAs are added to the experiment at different time points and incorporated into the biomass of cells that are anabolically active. Once the experiment is ended, click chemistry dye reactions are performed to fluorescently tag the different ncAAs, and a general DNA stain is added to reveal all biomass. Downstream analyses can include visualization via microscopy or cell sorting and sequencing. Based on the fluorescence profile of a given cell, inferences can be made about when (and thus under which conditions) specific cells or subpopulations were anabolically active. Since we do not know the bioavailable ncAA concentrations throughout the experiment, we cannot discern whether dual-labeled microbes were active during  T 1  to  T 2  and  T 2  to  T F  or just  T 2  to  T F  when ncAA#1 is likely still available in the second phase of the experiment. Cell colors conveyed in the “ncAA incorporation” row prior to the “dye click chemistry” step indicate the ultimate color of the ncAA-dye conjugate, as the cells must be fixed and dyed to generate fluore",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/advs.202513600": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/07e1/13353317/fbd978687178/ADVS-13-e13600-g007.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13335545/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/acs.jproteome.5c00845": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6c80/13140152/edb9153d8679/pr5c00845_0009.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140152/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/acsomega.5c11987": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/cd3a/13103837/e0ff00d6e28f/ao5c11987_0013.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13103837/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1080/21541264.2026.2698170": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6a35/13502027/b7e1764a75a1/KTRN_A_2698170_F0001_B.webp",
+      "kind": "正文插图",
+      "caption": "Figure 1. Protein to DNA cross-linking and mapping. (a) Bpa is incorporated into 6x his-tagged protein at a surface adjacent to DNA in a bound complex. UV (365 nm) induces covalent cross-links to DNA. The his-tagged protein is captured, and complexes are denatured and washed extensively, leaving only cross-linked DNA strands. A Cy5-labeled primer is annealed, and extension is blocked at the position of the cross-link. Primer extension products are analyzed by electrophoresis. A diagram showing protein to DNA cross-linking and primer extension mapping process with Bpa-containing protein and Cy5-labeled primer.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13502027/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/jacs.5c19599": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/35d7/13067346/0aa175d7b392/ja5c19599_0007.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13067346/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1007/s00210-026-05249-1": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0915/13357411/bebae185be92/210_2026_5249_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 General chemical structures of the unnatural amino acid compounds used in this study",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13357411/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/cbmi.6c00017": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/50d4/13508092/380b18cb6e66/im6c00017_0008.webp",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13508092/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/jacs.6c03157": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2fa8/13022859/60ea2fa6ba63/ja6c03157_0010.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13022859/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/j.apsb.2026.02.022": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4625/13712297/dd045c13ef8f/ga1.webp",
+      "kind": "摘要图",
+      "caption": "Graphical abstract Minimalist PROTACs using unnatural amino acids as degrons achieve efficient, selective degradation of oncogenic targets. Image 1",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712297/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1093/nar/gkag257": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0115/13019310/f79701dcf5ae/gkag257figgra1.jpg",
+      "kind": "摘要图",
+      "caption": "Graphical Abstract \n Graphical Abstract",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13019310/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1042/bst20250137": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/21f8/13105408/594a036ee1bd/bst-54-bst20250137-g1.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 The chemical properties of phosphate group ( A ) The second pKa values of phosphorylated residues, which are close to physiological pH. ( B ) Volume differences between serine, threonine, and tyrosine (top row) and their phosphorylated derivatives pS, pT, and pY (bottom row). ( C ) Chemical structures of the phosphorylated amino acids phosphoserine, phosphothreonine, and phosphotyrosine (from left to right, the phosphate group is labeled in orange). ( D ) Aspartate (top) and glutamate (bottom) that are used as phosphomimetics. Both have a carboxylic group (red) with a charge of (−1) at physiological pH. ( E ) comparison between the spatial arrangement of the phosphate group (left), with a terahedral structure, and the carboxylic group (right), with a trigonal planar structure.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13105408/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/jacs.5c18603": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/996e/12983315/596fe288976b/ja5c18603_0006.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12983315/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1039/d5ra05259a": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9c1c/12934560/e73d8c4c0d22/d5ra05259a-ga.jpg",
+      "kind": "正文插图",
+      "caption": "The emergence of multidrug-resistant (MDR) pathogens has intensified the need for novel antimicrobial agents.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12934560/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41467-026-69782-6": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/432f/12932645/9ee02306f4bf/41467_2026_69782_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 The length of the side chain at position 11 of Ub affects HDM2 autou-biquitination. a  Comparison of the length (Å) of the side chain of amino acids incorporated at position 11 of Ub.  b  HDM2 autoubiquitination assay with Ub variants, in which K11 was replaced by AcK, TFAcK, KeK, Q or R, indicate that besides charge, the length of the side chain at position 11 is the main determinant for the performance of Ub variants in HDM2 autoubiquitination. Autoubiquitination reactions were started by addition of the respective Ub variant. Reactions were stopped at the times indicated. Reaction in the absence of Ub (-Ub) was stopped at 120 min. All reactions were analyzed by SDS-PAGE followed by Coomassie blue staining. Relative levels of free Ub variants were quantified with levels at 0 min set to 1. Running positions of molecular mass markers (MW, kDa), HDM2, UBA1 (E1), UbcH5b (E2), free Ub (Ub), and autoubiquitinated forms of HDM2 (*) are indicated. Quantitative incorporation of the respective amino acids and the homogeneity of the purified Ub variants were confirmed by ESI-MS analysis (Supplementary Fig.  1 ). The experiment shown is representative of three independent experiments.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12932645/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/jacs.5c18349": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b649/12951447/a4f19008c7c7/ja5c18349_0004.jpg",
+      "kind": "正文插图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12951447/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41589-025-02135-4": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/245a/13612227/da0ed27fd941/41589_2025_2135_Figa_HTML.webp",
+      "kind": "正文插图",
+      "caption": "Subcellular stress profoundly influences protein synthesis. However, both the nature of spatiotemporally restricted chemical cues and local protein responders to these cues remain elusive. Unlocking these mechanisms requires the ability to functionally map in living systems locale-specific stress responder proteins and interrogate how chemical modification of each responder impacts proteome synthesis. We resolved this problem by integrating precision localized electrophile generation and genetic code expansion tools. Upon examination of four distinct subcellular locales, only nuclear-targeted electrophile stress stalled translation. We discovered that NCBP1—a nuclear-resident protein with multifaceted roles in eukaryotic mRNA biogenesis—propagated this nuclear stress signal through a single cysteine (C436) from among its 19 conserved cysteines. This NCBP1(C436)-specific modification elicited alternative splicing of more than 250 genes. Mechanistically, global protein synthesis stall was choreographed by impaired association between electrophile-modified NCBP1(C436) and SF3A1, an essential component of spliceosome, triggering the production of alternatively spliced S6 kinase, whose ",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13612227/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1080/19336950.2026.2624276": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7da1/12893689/a48383cfef25/KCHL_A_2624276_F0001_OC.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1. Structural overviews of the Orai1 channel homology model based on the X-ray dOrai structure highlighting the outer interface, inner interface, and the pore. a) Cartoon representing a single Orai1 subunit with the TM regions (TM1, TM2, TM3, TM4a and TM4b), the cytosolic regions (NT, loop2 and CT), and extracellular regions (loop1 and loop3) (left). Schematic representations of the side (middle) and top (right) views of the hexameric Orai1 assembly (based on PDB: 4HKR) in the lipid bilayer. The top view highlights three key interfaces: the outer interface between TM2/3 and TM4 (green-shaded region), the inner interface between TM2/3 and TM1 (blue-shaded region), and the pore formed by TM1 (yellow-shaded region). b–c) Individual visualization of the three interfaces is presented via top views of the Orai1 hexamer (b) and a cross-sectional view of the hexameric Orai1 channel displaying two opposing subunits (c). TM domains contributing to each respective interface are shown in dark gray, while nonparticipating TM domains are depicted in light gray. The same color code as in (a) is used for the respective interfaces.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12893689/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/adma.202519707": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/84f2/12966977/6a1758e3a265/ADMA-38-e19707-g001.jpg",
+      "kind": "摘要图",
+      "caption": "A recombinant spider silk protein was functionalized by incorporating genetically encoded bio‐orthogonal reactive azido‐groups. The azido‐functionalized proteins were produced in a scalable biotechnological process, and particles, films, as well as nanofibers were established as anchorage for fully functional antibodies via site‐specific bio‐orthogonal chemistry. Spider silk nonwoven membranes decorated with antibodies constitute a cutting‐edge tool for bio‐separation processes as well as other applications.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12966977/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1093/nar/gkag208": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7609/12980075/a86fc0470f7d/gkag208figgra1.jpg",
+      "kind": "摘要图",
+      "caption": "Graphical Abstract \n Graphical Abstract",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12980075/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/cssc.202502757": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f78a/12932077/e0f754be5617/CSSC-19-e202502757-g008.jpg",
+      "kind": "摘要图",
+      "caption": "Unorthodox Thermodynamic \n Enolate Coupled with a Radical Pathway  A transition‐metal‐free oxidation of biomass‐derived levulinic acid to citramalic acid is achieved through an unorthodox enolate in combination with a radical pathway using potassium  tert ‐butoxide (KO t Bu) and molecular oxygen (O 2 ). The transformation is readily scalable and provides citramalic acid as a versatile platform for accessing propene precursors, unnatural amino acid derivatives, and itaconic acid.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12932077/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/acs.bioconjchem.5c00517": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1e7e/12921668/b2ba6262fd4a/bc5c00517_0008.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12921668/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/j.bpr.2026.100251": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3918/12915173/22058129a64b/fx1.jpg",
+      "kind": "摘要图",
+      "caption": "Graphical abstract",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12915173/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1128/msystems.01009-25": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b9b3/12911417/78ed1cfbe172/msystems.01009-25.f001.jpg",
+      "kind": "正文插图",
+      "caption": "Fig 1 Experimental design as a timeline of substrate incubations, headspace sampling, and cell collection. L-homopropargylglycine (HPG) is a synthetic amino acid homologous to methionine used to label translationally active cells in the BONCAT workflow. The timeline diagram shows sequential steps of substrate incubations, HPG addition for BONCAT labeling, headspace sampling points, and cell collection intervals throughout the experimental procedure.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12911417/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41586-025-09963-3": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7a39/12935549/f5d5385bb8ea/41586_2025_9963_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 An extracellular single-colour conformational GPCR biosensor panel. a , Genetic incorporation of a ncAA (TCO*K) and bioorthogonal labelling of M 2 R with Tet–Cy3 ( Methods ). Cells expressing biosensors are stimulated by continuous pressurized application of agonist (ACh) or buffer through a manifold tip. Created in BioRender. Thomas, R. (2025)  https://BioRender.com/loxqlqf .  b , Snake plot of M 2 R indicating all positions that were robustly labelled (orange and grey) and showed activation-related changes in fluorescence intensity (orange). The numbers are the residue numbers. Positions that could not be labelled are indicated in white. ECL1, extracellular loop domain 1; ECL2, extracellular loop domain 2; ECL3, extracellular loop domain 3.  c , Representative changes in fluorescence intensity (Δ F / F 0 ) were recorded over time from several individual HEK293T cells expressing M 2 R biosensors labelled at the indicated amino acid positions. Cells were superfused with 1 mM ACh. The shaded areas indicate the duration of agonist addition, and the unshaded areas indicate agonist washout with buffer.  d , Mean fluorescence intensity changes (Δ F / F 0 ) of all seven agonist-se",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12935549/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1371/journal.pcbi.1013885": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/54a0/12822975/406c3f03c6a1/pcbi.1013885.g001.jpg",
+      "kind": "正文插图",
+      "caption": "Fig 1 Classification of selenoprotein annotation/misannotations. Segments represent coding sequence (CDS) regions of selenoprotein genes. Selenoprofiles predicted CDSs are colored in dark grey, and annotated Ensembl/NCBI CDSs are in light grey. Dotted vertical lines represent start and end positions of the Sec encoding codon. Introns were shrunk to a fixed size for visualization purposes. The classes in blue, i.e., all other than “Well annotated” and “Absent”, are collectively referred to with the term “Misannotation” in this manuscript.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12822975/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1093/protein/gzag026": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2ee7/13625638/3f9b50972153/gzag026f1.webp",
+      "kind": "正文插图",
+      "caption": "Figure 1 Conceptual design of an  in cellulo  detection platform for REE binding. (A) schematic depicting the critical steps in any directed evolution campaign, specifically bacterial display. Note, an inability to detect REE binding in live cells prevents selection of improved binders, disrupting the cycle; however, as a requisite for directed evolution, the  E. coli  cell provides a robust genotype–phenotype linkage. (B) schematic of the proposed  in cellulo  detection platform, with an emphasis on the features thought to be necessary for the observation of REE binding. (C) structures of the two ncAAs, 2-acridonylalanine (Acd) and 2-thioxanthonylalanine (Txn), used in this study. A graphical overview of the critical steps in a directed evolution campaign, the molecular components involved genetic code expansion and the key features of the reported sensing system, as well as the chemical structure of the noncanonical amino acids used in this study.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13625638/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1093/ismejo/wrag231": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0af3/13592164/9f4228eae58a/wrag231f1.webp",
+      "kind": "正文插图",
+      "caption": "Figure 1 Experimental workflow. (A) Cyanobacteria-dominated biocrusts representing early (L-BSC) and late (D-BSC) successional stages were collected at the Green Butte Site (Moab, UT, USA). (B) Intact biocrust microcosms received a 3 mm simulated rainfall event containing HPG (total  n  = 28). Samples were incubated for 6 h under either illuminated (Sun incubation) or dark (Night incubation) conditions. (C) Following incubation, samples were split and harvested for parallel analyses: one underwent the BONCAT-FACS pipeline, which included cell extraction in saline buffer, HPG click reaction, and fluorescence-activated cell sorting, and the other part was used for bulk DNA extraction. Both fractions were analysed by 16S rRNA gene amplicon sequencing (see below) to determine the composition of Bulk DNA and BONCAT-active bacterial communities. Diagram illustrating the experimental workflow followed in this study. Subfigures labelled A to C highlight the sequential steps followed, including collection of early- (L-BSC) and late-successional (D-BSC) cyanobacteria-dominated biocrusts, simulated rainfall incubation under light (Sun) and dark (Night) conditions, and subsequent processing th",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13592164/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1093/protein/gzag024": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b4ed/13544855/ba7f4e45e118/gzag024ga1.webp",
+      "kind": "摘要图",
+      "caption": "Graphical Abstract \n Graphical Abstract For graphical abstract description, please refer to the textual abstract.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13544855/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1093/ismeco/ycag111": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b7f8/13249024/5bcf14ac6cbe/ycag111f1.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 Alpha-diversity indices of each sample and fold-enrichment changes of the four most abundant classes. Plots of observed diversity (A) and Shannon’s diversity index (B) for all sites. Fold enrichment of relative abundance between the presort and sorted fractions for  Gammaproteobacteria  (C),  Alphaproteobacteria  (D),  Bacilli  (E), and  Deinococci  (F). Fold enrichment was calculated as the ratio of relative abundances of ASVs affiliated with a given class between the presort and sorted fraction, normalized to zero so that equal frequencies equate to zero. In fold-enrichment plots (C–F), yellow bars indicate that a class was more represented in the sorted fraction, and blue bars show that the class was more abundant in the presort fraction. Bars represent the average of triplicate samples, and each point shows the value of each replicate. An asterisk (*) indicates that no ASVs affiliated with that class were detected in either the presort or sorted fraction. Note that samples are presented in order of increasing depth. Bar plots comparing diversity indices of presort and sorted samples and fold-enrichments of sorted versus presort samples.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13249024/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1093/ismeco/ycag038": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6418/13064657/a59c5265ab11/ycag038f1.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 Effects of cell transfer and storage conditions on BONCAT signals and cell counts. (A) Comparison of cell-transfer methods using aged seawater samples (ROV), where filters were embedded in agarose without BONCAT. (B) Background fluorescence intensity measured after BONCAT in aged seawater samples (GEO and MED). “Agar then Click” indicates filter samples embedded in agarose before the click reaction; otherwise, the click reaction was performed first. “Cell transfer” indicates the background intensity of slides where cells were transferred using the gelatine method. (C) Relative percentages of HPG-positive cell counts and their fluorescence intensities in aged samples (ROV, MED, GEO) after BONCAT and storage at −20 °C. Statistical differences were evaluated with the Wilcoxon rank-sum test; p-values are indicated in panels A and B.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13064657/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1093/ismeco/ycag048": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/aff5/13037479/6ce3404959e2/ycag048f1.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 Schematic workflow of the viral BONCAT-FACS methodology for detecting viral progeny and pre-existing viruses in natural marine microbial assemblages. Diagram showing the steps involved in the viral BONCAT-FACS approach, coupled with downstream genomic analyses: (i) microbial cell HPG incorporation and viral infection. Environmental samples are incubated with HPG, which is incorporated into  de novo  synthesized proteins of active microbial cells. During this period, pre-existing and infecting virions remain indistinguishable. (ii) Viral HPG incorporation and microbial cell lysis. In actively infected cells, HPG is incorporated into newly synthesized capsid proteins and lysis releases BONCAT-positive virions (viral progeny), which contribute to host mortality and DOM release. (iii) Click-reaction: BONCAT-tagging enables fluorescence labeling of both active cells and novel viral progeny based on HPG incorporation. (iv) FACS: sorting of viral progeny and pre-existing viruses. BONCAT-positive and -negative viral populations are separated by FACS. (v) Capsid lysis and whole-genome amplification using real-time MDA. (vi) Bioinformatic analyses: sequencing and assembly facilitate",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13037479/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1093/nar/gkaf1062": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/adea/12807605/8a7af9eefb98/gkaf1062figgra1.jpg",
+      "kind": "摘要图",
+      "caption": "Graphical Abstract \n Graphical Abstract",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12807605/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/acssynbio.5c00665": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/bf28/12814771/a9b1079e41b9/sb5c00665_0008.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12814771/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/anie.202524744": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a158/12851014/969d8aff5401/ANIE-65-e24744-g004.jpg",
+      "kind": "摘要图",
+      "caption": "Despite the remarkable versatility of enzymes for catalyzing complex organic transformations under mild aqueous conditions, no biocatalytic system has been reported for intermolecular C–H fluorination. A radical photoenzymatic approach is introduced that leverages a designed de novo protein scaffold with an unnatural amino acid to achieve precise benzylic monofluorination by a hydrogen atom transfer mechanism.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12851014/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/cbmi.5c00118": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a706/13126357/383da976b20a/im5c00118_0010.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13126357/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.3389/fmicb.2025.1713216": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/cac9/12748266/ce726e53b4ea/fmicb-16-1713216-gr0001.jpg",
+      "kind": "摘要图",
+      "caption": "Graphical abstract \n Diagram outlining a research process: Identifying genes related to mitochondrial metabolism using TCGA-CRC transcriptome profiling, visualized by a volcano plot and Venn diagram; data processed using R with training and validation sets; performance assessed by survival curves; constructing a nomogram for predicting immune therapy benefits and drug responses; evaluating core genes including TMEM68 with in vitro and in vivo validation; featuring pathways, clinical graphs, and molecular experiments.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12748266/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/anie.202520744": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/00b4/12865153/095ac807aef8/ANIE-65-e20744-g017.jpg",
+      "kind": "摘要图",
+      "caption": "This review highlights emerging chemistries for mapping RNA–protein interactions, including genetically encoded unnatural amino acids, novel photocrosslinkers, and non‐photoactivatable crosslinking systems. We compare their mechanisms, reactivity and applications, outlining how these next‐generation tools enable higher‐resolution, site‐specific interrogation of dynamic ribonucleoprotein networks.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12865153/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/cbic.202500547": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f4d7/12781144/3725e2f2aa51/CBIC-27-e202500547-g007.jpg",
+      "kind": "摘要图",
+      "caption": "A method to visualize, within the same cell, three distinct posttranslational forms of β‐catenin: wild‐type, phosphomimetic (T41E), and synthetic T41C‐GlcNAc, using genetic code expansion and fluorescence microscopy is developed. This strategy reveals how modifications at T41 alter β‐catenin localization and stability. © 2025 WILEY‐VCH GmbH",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12781144/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41467-026-76922-5": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4422/13594109/94400419a201/41467_2026_76922_Fig1_HTML.webp",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Nucleophilic aromatic substitutions (S N Ar). a  S N Ar reactions involve the coupling of aromatic electrophiles with diverse nucleophilic coupling partners.  b  Examples of stereoselective S N Ar reactions using chiral organocatalysts.  c  Our previous work reported an engineered enzyme, S N Ar1.3, for efficient and selective S N Ar chemistry that constructs products containing all-carbon quaternary centers. Structural and mechanistic analysis of S N Ar1.3 revealed several active site features, including a catalytic Arg124 residue for nucleophile activation and positioning, and a halide binding site. This work describes the engineering of an enantiocomplementary S N Arase, eS N Ar1.3, which has distinctive catalytic features compared with S N Ar1.3.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13594109/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1039/d6cb00180g": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9af4/13647067/d0bf5b9c9796/d6cb00180g-ga.webp",
+      "kind": "正文插图",
+      "caption": "A new ( R )-selective transaminase (RTA-223, UniProt W9Z089) is identified from  Capronia coronata  with activity towards a range of bulky ketone substrates. We demonstrate the directed evolution of the enzyme for production of the challenging pharmaceutical target ( R )-sitagliptin.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13491446/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/advs.76924": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4534/13693771/a90d189a566a/ADVS-13-e76924-g006.webp",
+      "kind": "摘要图",
+      "caption": "The promoted  Escherichia coli ‐assisted continuous evolution (PEACE) system operates through a stringent three step genetic circuit: target gene mutation via a deaminase–T7 RNA polymerase (T7 RNAP) fusion, coupling variant function to antitoxin expression, and growth based selection of surviving cells. The optimized PEACE 2.0 runs on a 60‐h cycle, adds fluorescence based screening, and reprograms T7 RNAP and the transcription factor PsiR.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13491524/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41467-026-76813-9": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f60f/13582882/6bdd10132d57/41467_2026_76813_Fig1_HTML.webp",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Biocatalytic strategies for the synthesis of γ-tertiary nitro-α-amino acid. A  Representative pharmaceuticals and natural products containing chiral α,γ-diamino acid.  B  Known biocatalytic method to γ-nitro-α-amino acid 32 .  C  Established biocatalytic method for the synthesis of tertiary nitroalkanes 33 .  D  Our method for the synthesis of γ-tertiary nitro-α-amino acid.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13582882/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.3390/biomedicines14081831": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/aab5/13510055/8b6b6f625fa7/biomedicines-14-01831-g001.webp",
+      "kind": "正文插图",
+      "caption": "Figure 1 Comparison between in vitro and in vivo diversification methods. ( A ) Traditional directed evolution methods use in vitro diversification, which requires several labor-intensive steps (highlighted with purple lightning bolts), to generate variants that display different phenotypes (indicated by red stars and different colored genes and proteins), which can be screened/selected for desired activity. Multiple rounds of mutagenesis and selection are required to achieve marked increase in activity, so the target gene must be isolated and mutated again after selection. ( B ) To mitigate the labor- and time-intensiveness of in vitro methods, in vivo diversification platforms have been developed that allow simultaneous diversification and selection either in a continuous flow apparatus or by passaging cells under selective conditions.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13510055/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.3390/ijms27167188": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2ed2/13513702/25a3e0ec0064/ijms-27-07188-g001.webp",
+      "kind": "正文插图",
+      "caption": "Figure 1 Phylogenetic tree of representative thermostable DNA polymerases from families A and B reconstructed using the Maximum Likelihood method based on amino acid sequences. Numbers at the nodes indicate bootstrap support values (%) obtained from 1000 bootstrap replicates. Branch lengths are shown schematically and are not proportional to evolutionary distances. Protein sequence identifiers used for phylogenetic reconstruction were as follows: Taq DNA polymerase ( Thermus aquaticus , GenBank:  AAA27507.1 ), Tth DNA polymerase ( Thermus thermophilus , GenBank:  BAA06033.1 ), Bst DNA polymerase ( Geobacillus stearothermophilus , GenBank:  AAB62092.1 ),  Escherichia coli  DNA polymerase I (GenBank:  ELL39752.1 ), Pfu DNA polymerase ( Pyrococcus furiosus , GenBank:  BAA02362.1 ), Pab DNA polymerase ( Pyrococcus abyssi , PDB: 4FLU chain A), KOD DNA polymerase ( Thermococcus kodakarensis , PDB: 1WN7 chain A), Vent DNA polymerase ( Thermococcus litoralis , GenBank:  ADK47977.1 ), Deep Vent DNA polymerase ( Pyrococcus  sp. GB-D, PDB: 5H12 chain A), 9°N DNA polymerase ( Thermococcus  sp. 9°N-7, GenBank:  AAA88769.1 ), and Tgo DNA polymerase ( Thermococcus gorgonarius , RefSeq:  WP_088885",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13513702/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/j.jbc.2026.113393": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/590a/13560338/fcbbeebcc981/gr1.webp",
+      "kind": "正文插图",
+      "caption": "Figure 1 Structural organization of the PlyC holoenzyme. A,  PlyC is composed of nine subunits, including a single catalytic PlyCA subunit and an octameric PlyCB CBD. PlyCA comprises an N-terminal GyH domain ( blue ), a central helical docking domain ( yellow ) and a CHAP domain ( red ). The helical docking domain mediates interactions between PlyCA and the PlyCB CBD ( gray ) to form the holoenzyme.  B,  the PlyCB CBD consists of eight identical PlyCB subunits (shown in different colors) that assemble into an octameric ring structure. CHAP, cysteine, histidine-dependent amidohydrolase/peptidase; GyH, glycosyl hydrolase; CBD, cell wall binding domain.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13560338/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/jacs.6c10375": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e9b5/13495749/64da9f31bff1/ja6c10375_0007.webp",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13495749/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/acssynbio.6c00061": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1ad5/13505328/fbe5ee2130a5/sb6c00061_0009.webp",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13505328/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/j.yjsbx.2026.100156": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/cad6/13476584/28358cdac942/ga1.jpg",
+      "kind": "摘要图",
+      "caption": "Graphical abstract Unlabelled Image",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13476584/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1371/journal.pone.0351418": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7fe5/13426950/0e22edcda8d1/pone.0351418.g001.jpg",
+      "kind": "正文插图",
+      "caption": "10.1371/journal.pone.0351418.g001 Fig 1 HNA and DNA structure and comparison of the sequences used for crystallization. A) DNA and HNA chemical structure and the two possible chair conformations  4 C 1  and  1 C 4 . B) Templates used for the crystallization of KOD complexes compared in this paper. The red rectangle marks the insertion site. HNA nucleotides are shown in magenta and the ddC nucleotides in red. Unmodeled nucleotides are underlaid with gray. HNA closed -KOD-H4 (PDB:9R83), DNA closed -KOD-wt (PDB:5OMF) and HNA open -KOD-H4 (PDB:9EMI) are shown in this order from top to bottom with either natural dATP or a non-hydrolyzable dGTP analogue (nh-dGTP) bound in the active site.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13426950/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41592-026-03176-w": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7795/13442000/935da560621f/41592_2026_3176_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Design and directed evolution of LATeNT. a , Design of LATeNT. hLOV (blue), an engineered light-sensitive LOV domain 17 , is inserted between amino acids 357 and 358 of TeNT protease and keeps the protease inactive in the dark. Protease activity is restored upon blue-light (470 nm) stimulation. Active LATeNT inhibits neurotransmitter release by cleaving the endogenous synaptic vesicle fusion protein VAMP2.  b , AlphaFold3-predicted structure of LATeNT. TeNT is shown in green, LOV domain in blue, active site residues in yellow, zinc ion in orange and two mutations introduced by directed evolution in red.  c , hLOV insertion sites tested in TeNT. The color indicates the result of activity test in  d .  d , Relative activities of LOV insertion constructs from  c . HEK293T cells stably expressing mCherry–myc–VAMP2 reporter (‘HEK293T-VAMP2 reporter cells’) were stimulated with ambient room light for 30 min, then lysed. VAMP2 cleavage was quantified by western blot using an antibody that detects the cleaved form of VAMP2 26 . LATeNT0 was best (see Supplementary Fig.  1a  for western blot).  e , Optimization of linkers in LATeNT0 produces LATeNT1.  n : m  indicates linkers with  n ",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13442000/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1186/s13036-026-00735-9": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/451c/13700479/e0b34b837881/13036_2026_735_Fig2_HTML.webp",
+      "kind": "正文插图",
+      "caption": "Fig. 2 Characterization of SB variants compared with LALAPG.  (A–E)  Biolayer interferometry sensorgrams showing hFcγRI binding to trastuzumab-Fc variants (TRZ-Fc variants): trastuzumab-LALAPG  (A) , trastuzumab-SB1  (B) , trastuzumab-SB5  (C) , and trastuzumab-SB6  (D) .  (E)  Relative equilibrium response (R eq ) values derived from biolayer interferometry signals for hFcγRI binding to trastuzumab-Fc variants.  (F–H)  ELISA analysis of trastuzumab-Fc variants binding to HER2  (F) , hFcRn at pH 6.0  (G) , and hFcRn at pH 7.4  (H) . Values are plotted as mean ± SD from duplicate wells; error bars denote SD",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13700479/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41467-026-75484-w": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a7d6/13500476/3c60757f9383/41467_2026_75484_Fig1_HTML.webp",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Designing acrylic acid synthase. a  The biosynthesis pathway of acrylic acid from dihydroxyacetone phosphate (DHAP). - \\documentclass[12pt]{minimal}\n                                                  \\usepackage{amsmath}\n                                                  \\usepackage{wasysym}\n                                                  \\usepackage{amsfonts}\n                                                  \\usepackage{amssymb}\n                                                  \\usepackage{amsbsy}\n                                                  \\usepackage{mathrsfs}\n                                                  \\usepackage{upgreek}\n                                                  \\setlength{\\oddsidemargin}{-69pt}\n                                                  \\begin{document}$${{{\\rm{H}}}}_{2}{{{\\rm{PO}}}}_{4}^{-}$$\\end{document} H 2 PO 4 −  represents dihydrogen phosphate ion elimination; +NADH and -NADH respectively represent the consumption of reducing power and the generation of reducing power; -  \\documentclass[12pt]{minimal}\n                                                  \\usepackage{amsmath}\n                                                  \\usepackage{wa",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13500476/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.3389/fbioe.2026.1866928": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9516/13429609/b88773e510c6/fbioe-14-1866928-g001.jpg",
+      "kind": "正文插图",
+      "caption": "FIGURE 1 Schematic overview of chlorotoxin based megalibrary design.  (A)  Structure of chlorotoxin (CTX), shown in backbone representation (PDB accession number: 6ATW). Blue, orange and green coloring mark the artificial segment design for miniprotein library assembly.  (B)  Combinatorial library design of CTX homologues. 28 unique native toxin peptide sequences belonging to the same scaffold family were chosen for library design (for additional information, see  Supplementary Table 1 ). Based on homology considerations, the amino acid (aa) sequence of CTX and its homologues were divided into three segments (marked with blue, orange and green for segment A, B and C, respectively). Segments were linked by sharing nucleotide codes for the third and sixth cysteine, highlighted with grey in the CTX aa sequence. Each segment was further divided into two subsegments, which were combined to create 121, 94, and 121 unique segments for A, B and C, respectively, yielding a phage library with a diversity of 1,376,254. Disulfide pattern is indicated, and the numbering of the cysteine residues is also highlighted in the aa sequence of CTX. Panel A shows two ribbon diagrams of a protein structu",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13429609/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s42004-026-02128-x": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ec37/13351049/6d06273cc5df/42004_2026_2128_Figa_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "α-Tertiary amino acids (ATAAs), featuring a fully substituted α-carbon bearing two carbon substituents, are valuable building blocks in natural products, pharmaceuticals, and agrochemicals, yet their stereoselective synthesis remains a longstanding challenge in conventional chemical synthesis. Recent advances in enzymatic catalysis have provided efficient and sustainable solutions for ATAA construction. This review summarizes the advances in enzymatic strategies for ATAA synthesis reported over the past five years, with particular emphasis on pyridoxal 5′-phosphate (PLP)-dependent enzymes and non-heme iron enzymes. We highlight newly uncovered catalytic paradigms, including asymmetric radical C–C bond formation, Mannich-type reactions, [3 + 2] annulation, oxidative decarboxylation, and nitrogen migration. Photoenzymatic approaches that enable reactivity beyond canonical enzymatic pathways are also discussed. Finally, we consider the remaining challenges in expanding the chemical space and achieving predictable stereocontrol, and emphasize the opportunities arising from enzyme discovery, directed evolution, and photoenzymatic catalysis for ATAA synthesis.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13351049/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1039/d6ra03129c": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2675/13423218/b081d500593d/d6ra03129c-ga.jpg",
+      "kind": "正文插图",
+      "caption": "A tailored CymR-S77L biosensor enabled high-throughput evolution of a P450 for selective perillyl alcohol production from limonene, establishing a platform for terpene hydroxylation engineering.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13329868/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/jacs.6c06323": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0823/13426267/80c9b1edb759/ja6c06323_0019.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13426267/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1039/d5cs01387a": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5de3/13170745/aac222a90d18/d5cs01387a-ga.jpg",
+      "kind": "正文插图",
+      "caption": "Rugged protein fitness landscapes can be learned from sparse sequence–activity data. Machine learning plus extreme-value theory can guide directed evolution toward rarer, higher-activity variants.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13170745/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1093/nar/gkag545": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1ff7/13403082/ac35e13d74c4/gkag545figgra1.jpg",
+      "kind": "摘要图",
+      "caption": "Graphical Abstract \n Graphical Abstract For image description, please refer to the figure legend and surrounding text.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13403082/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1073/pnas.2520561123": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/84c3/13229225/4ec70c4edc90/pnas.2520561123fig01.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1. DENet leverages DE trajectories to reconstruct high-resolution protein fitness landscape. ( A ) Comparison of inferred protein fitness landscapes from the model using DMS data, MLDE, and the model using high-throughput DE trajectory data. Typical data used by these models are illustrated. ( B ) Model architecture of DENet, illustrating the modules that integrate information from different modalities. ( C ) High-resolution landscape inferred from DENet can empower a wide panel of applications, greatly facilitating the understanding and engineering of complex, multimutation protein variants. Three-panel figure: A) Protein fitness landscape modeling, B) DENet model architecture, and C) Downstream applications of DENet.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13229225/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/j.synbio.2026.04.040": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/06b8/13226126/6d21fe59db96/gr1.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Schematic overview of heme biosynthesis pathways. Heme biosynthesis initiates with the formation of 5-ALA, which is synthesized either via the C4 pathway from succinyl-CoA and glycine or via the C5 pathway from glutamate. 5-ALA is subsequently converted into UPG III, a central branch-point intermediate in tetrapyrrole biosynthesis. Downstream of UPG III, heme can be synthesized through three alternative routes: the CPD, PPD, and SHD pathways. In the CPD pathway (highlighted), UPG III is sequentially converted to coproporphyrinogen III, coproporphyrin III, coproheme III, and finally heme via the enzymes HemE/UroD, HemY/CgoX, HemH/CpfC, and HemQ/ChdC. The PPD and SHD pathways are shown for comparison.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13226126/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/acsomega.6c02390": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c473/13234801/cf9549465431/ao6c02390_0008.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13234801/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/2211-5463.70271": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b8f5/13399097/155dbe1112b1/FEB4-9999-0-g005.jpg",
+      "kind": "摘要图",
+      "caption": "An iterative cycle of data‐driven enzyme optimization comprising four stages: genetic diversification of a template enzyme, expression of protein variants, high‐throughput evaluation, and machine‐learning‐guided redesign of the next variant library. This closed‐loop framework reflects the trajectory of modern directed evolution toward predictive, automated, and industrially translatable workflows. Created in BioRender. Tomkova, M. (2026)  https://BioRender.com/p4g9d79 .",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13399097/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.3390/ijms27104261": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2c07/13207698/2bdfaffa547e/ijms-27-04261-g001.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 Nick translation scheme.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13207698/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/anie.202600007": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d322/13360519/4a4994c04aa9/ANIE-65-e00007-g006.jpg",
+      "kind": "摘要图",
+      "caption": "Through historical context and recent examples, this Minireview summarizes the strengths, limitations, and practical considerations for the implementation of substrate multiplexed screening (SUMS) in enzyme evolution.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13360519/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.3389/fmolb.2026.1656006": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f74d/13202179/6aa238572999/fmolb-13-1656006-g001.jpg",
+      "kind": "正文插图",
+      "caption": "FIGURE 1 Scheme of viral passaging. VSVΔ51M was used to infect two cancer cell lines, B16F10 and LLC1, at an MOI of 0.1following Passage 1 (P1), was used to infect the next passage. The resultant four viruses after P10 and P30 were referred to as VSV-P10-LLC1, VSV-P10-B16F10, VSV-P30-LLC1, and VSV-P30-B16F10 throughout the study. Illustration showing experimental design where B16F10 or LLC1 cells are infected with VSVΔ51 virus at MOI 0.1, then sequentially passaged in culture dishes at 24-hour intervals through passages P1, P2, P10, and P30, followed by sequencing and chromatogram analysis.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13202179/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/j.jbc.2026.113135": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5653/13264166/170da08ccf63/gr1.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 Fluorescence-based, enzyme cascade-coupled assay to screen activity of oxidoreductase (redox) enzymes .",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13264166/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.3390/foods15091555": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4ab2/13163881/4b6a24ed3d31/foods-15-01555-g001.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 Phylogenetic analysis of representative α-amylases from the GH13 family. The phylogenetic tree was constructed based on the amino acid sequences of mature catalytic domains using the Neighbor-Joining method in MEGA software (version 7.0) and rendered via the iTOL online tool (version 6.0). Sequences were strategically selected to represent major taxonomic domains (bacteria, archaea, fungi, and mammals) and extreme environmental adaptations. A cyclomaltodextrin glucanotransferase (CGTase) from  Paenibacillus macerans  ( CAA41773.1 ) was used as the outgroup to root the tree. The outer colored rings represent specific taxonomic or ecological groupings: blue for the Bacillus group, green for fungi, orange for extremophiles, pink for mammals, and grey for the outgroup. GenBank accession numbers are indicated in parentheses after the species names.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13163881/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41467-026-71717-0": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/64f9/13079736/95b7fa4f8247/41467_2026_71717_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Conceptual framework and workflow for the phage-assisted evolution of stimulus-responsive allosteric protein switches with POGO-PANCE. A  Schematic of natural evolution of light-responsive proteins through domain recombination and mutation under alternating selective pressures such as day–night cycles. Such environmental cues drive the emergence of allosteric regulation by favoring variants with input-responsive activity.  B  Circadian selection imposes alternating fitness constraints on a dual-state protein, shaping evolution across fluctuating environmental conditions.  C  Engineered phage-assisted selection system towards dual-state regulation. A selection phage (SP) encodes an allosteric switch that regulates  gIII  expression. In the positive selection circuit, switch activation induces  gIII  expression, enabling phage propagation. In the negative selection circuit, inappropriate activation triggers expression of a dominant-negative  gIII  ( gIII-Neg ) variant, suppressing phage infectivity.  D  Overview of staged POGO-PANCE regime: a selection phage (SP) library is diversified, then iteratively subjected to alternating negative and positive selection under opposing en",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13079736/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41557-026-02116-7": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/09b6/13323077/69756dbf89ec/41557_2026_2116_Figa_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Hydrophobicity controls many aspects of protein and enzyme function. Although hydrophobic tuning can be somewhat achieved with canonical amino acids, the incorporation of non-canonical amino acids further extends this ability to enable new and improved functionality. Here we engineer an aminoacyl-tRNA synthetase/tRNA pair for the site-specific genetic encoding of a set of bulky, hydrophobic amino acids, namely cyclopentylalanine, cyclohexylalanine and cycloheptylalanine. As a proof of concept, we demonstrate the utility of hydrophobic tuning based on non-canonical amino acids (ncAAs) to engineer a bacterial laccase, which is both a classical metalloenzyme and a high-value catalyst for industrial processes. The resulting mutations substantially improved the catalytic activity, particularly the turnover frequency and total turnover number. To understand this improved functionality, the redox potentials, electronic spectra and structure–function relationships were examined. Combining traditional directed evolution with ncAA-based engineering resulted in further improvements in catalysis, which were contextualized by analysing the changes imparted from these two methods.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13323077/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/j.synbio.2026.03.019": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/75df/13090716/b8046ae1f97b/ga1.jpg",
+      "kind": "摘要图",
+      "caption": "Graphical abstract Image 1",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13090716/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1186/s13068-026-02755-5": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0e1/13173928/671a697e3d9d/13068_2026_2755_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Structural illustrations of flavin-dependent monooxygenases.  A  The single-component flavin-dependent monooxygenase PHBH from  Pseudomonas aeruginosa  (PDB ID: 1D7L) [ 24 ].  B  The two-component flavin-dependent monooxygenase from  Escherichia coli :  Ec HpaB (top, usually exists as a dimer or tetramer) and  Ec HpaC (bottom) (PDB ID: 9BKE) [ 25 ]",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13173928/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/acs.biochem.6c00099": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9f46/13104033/2ac6c671f2f6/bi6c00099_0014.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13104033/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/advs.202515425": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0b22/13252646/1c4d8d1115e2/ADVS-13-e15425-g008.jpg",
+      "kind": "摘要图",
+      "caption": "This study presents the de novo design and directed evolution of a mirror‐image D‐protein inhibitor targeting human interleukin‐4 (IL‐4). The engineered molecule exhibits nanomolar binding affinity for IL‐4 and effectively inhibits IL‐4–mediated signaling. Its remarkable resistance to proteolytic degradation and thermal denaturation underscores the therapeutic potential of abiotic D‐proteins in the treatment of immune‐mediated diseases.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13252646/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/acsmeasuresciau.6c00018": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a076/13281172/40fc1c303eaf/tg6c00018_0011.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13281172/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/acscatal.6c00759": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6085/13097142/935d5e9d79b0/cs6c00759_0008.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13097142/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/advs.75012": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/fbb0/13252616/937aa7ae5e16/ADVS-13-e75012-g004.jpg",
+      "kind": "正文插图",
+      "caption": "FIGURE 1 Directed evolution on APEX2, identifying  L242F APEX2 mutant with higher Btn‐An labeling activity. (A) Scheme showing APEX2‐based proximity‐dependent proteome labeling. (B) Chemical structures of the active aromatic substrates used in this work. (C) Scheme of yeast surface display‐based APEX2 evolution with the Btn‐An probe. (D) FACS analysis comparing the Btn‐An labeling intensity for APEX2 variants. (E) A zoom‐in view of soybean APX structure (PDB ID: 1V0H) with mutation sites in APEX2 and  L242F APEX2. (F) Sequence homology comparison of APX in various species, yeast CcP, and HRP.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13252616/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/2211-5463.70229": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c78f/13432309/a8ecde6fe2ab/FEB4-16-1452-g003.jpg",
+      "kind": "摘要图",
+      "caption": "An unpurified cell‐free protein synthesis (CFPS) platform enables rapid functional screening of staphylokinase variants. Direct plasminogen‐activation assays performed in microplate format provide real‐time activity readouts, allowing rapid identification and ranking of variants with improved or reduced fibrinolytic activity without protein purification. Created in BioRender. Tomkova, M. (2026)  https://BioRender.com/gkupf0w .",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13398934/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1186/s13036-026-00665-6": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/107f/13130800/d34232e2e639/13036_2026_665_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Adipic acid bioconversion pathway and biosensor-guided directed evolution scheme. ( A ) Schematic diagram of the metabolic pathway for the conversion of ε-caprolactone to adipic acid. ( B ) Experimental workflow for biosensor-guided directed evolution of aldehyde dehydrogenase for adipic acid production",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13130800/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/anie.202525215": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a879/13110763/896699d326c7/ANIE-65-e25215-g004.jpg",
+      "kind": "摘要图",
+      "caption": "Here, we show that well studied PET hydrolases can be re‐engineered via directed evolution to deconstruct alternative aromatic‐containing commodity polymers. Introduction of only three mutations into LCC ICCG  was sufficient to generate an efficient polycarbonate hydrolase with high operational stability that can fully depolymerize a polycarbonate sample within 6 h at 75°C.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13110763/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/anie.202600006": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2344/13110777/4d45f7cd61a2/ANIE-65-e00006-g001.jpg",
+      "kind": "摘要图",
+      "caption": "We report a photoenzymatic hydroalkylation that enables streamlined, stereocontrolled access to aryl glutarimide precursors relevant to targeted protein degradation. Engineered flavin‐dependent “ene”‐reductases provide broad scope and high enantioselectivity through a distinct electron transfer–enantioselective proton transfer pathway.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13021314/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1039/d5sc08010j": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d917/13189185/10a8bae9f1ac/d5sc08010j-ga.jpg",
+      "kind": "正文插图",
+      "caption": "A combined approach of AI-guided protein redesign and directed evolution yields enantioselective PhotoLanZymes for cerium-dependent photocatalytic C–C bond cleavage.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13010360/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1039/d5cc06861d": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e257/12954488/f3f4c1224c41/d5cc06861d-ga.jpg",
+      "kind": "正文插图",
+      "caption": "DuoSelect is a yeast surface display platform for rapid isolation of chemically gated protein switches. It integrates positive and negative selection in one round by two-color fluorescence readout, enriching high signal-to-background variants.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12954488/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1128/jvi.00168-26": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a498/13098216/13b9fa454ebe/jvi.00168-26.f001.jpg",
+      "kind": "正文插图",
+      "caption": "Fig 1 Schematic representation of the screening and identification strategy for H9N2 HA-stabilizing mutant viruses. ( A ) Four target regions (L1−L4) spanning the HA ectodomain (amino acids 19−530) were subjected to random mutagenesis using error-prone PCR (epPCR). The wild-type (WT) HA protein includes the signal peptide (SP; amino acids 1−18) and the transmembrane/cytoplasmic tail region (TM/tail; amino acids 531−560). Mutated sequences were then introduced into the plasmid backbone via site-directed mutagenesis, generating mutant plasmid libraries. To confirm the presence of approximately 1−4 amino acid mutations within each region, clones were randomly selected and sequenced. ( B ) The HA mutant plasmid libraries, along with plasmids encoding BS19 NA and six internal gene segments from PR8, were co-transfected into co-cultures of 293T and MDCK cells for virus rescue. The resulting mutant virus libraries were then subjected to three rounds of heat treatment at 48°C (10 min, 30 min, and 60 min) to enrich for thermostable mutants. Thermostable HA mutants were subsequently isolated via plaque assay. Workflow diagram for H9N2 HA stabilization strategy. Random mutagenesis targets fou",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13098216/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.3390/plants15060909": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9f10/13030021/a2010bb93598/plants-15-00909-g001.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 Overview of LDFD technologies.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13030021/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/j.psj.2026.106791": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/64cc/13054033/3bc2b4b9c52e/gr1.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Genomic analysis of phage Psm140.  A:  Genome map.  B, C:  Phylogenetic trees constructed based on the large terminal subunit (B) and the major capsid protein (C). Fig 1: dummy alt text",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13054033/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1186/s12934-026-02978-z": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a1d1/13085578/a2f8c6d56b20/12934_2026_2978_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Heterologous expression of PrtA in  K. phaffii  and its enzymatic properties.  A  SDS-PAGE analysis of recombinant PrtA. M: Protein molecular weight marker, lane 1: culture supernatant from the induced transformant, lane 2: Purified PrtA, lane 3: purified PrtA after deglycosylation with Endo H.  B  Optimal pH at 40℃ and 60 ℃.  C  Optimal temperature.  D  pH stability.  E  Thermostability.  F  Enzyme activity curve of PrtA treated with pepsin at 37℃ for different durations",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13085578/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1128/aac.01635-25": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b90c/13041316/ac3de67b4e74/aac.01635-25.f001.jpg",
+      "kind": "正文插图",
+      "caption": "Fig 1 Stepwise evolution of  A. fumigatus  under increasing VRC concentrations generates resistant strains. ( A ) Schematic representation of the stepwise evolution protocol. ( B ) Serial dilution assays of independently evolved VRC-resistant strains (A20, B29, C12, and D12) derived from the  akuB KU80-  wild-type background under increasing VRC concentrations. The numeral denotes the total number of passages. Control strain Cont.29 represents  akuB KU80-  passaged 29 times without drug. ( C ) Serial dilution assays of independently evolved VRC-resistant strains (A3, B12, C30, and D2) derived from the  Δcyp51A  background under increasing VRC concentrations. Control strain Cont.30 represents  Δcyp51A  passaged 30 times without drug. Serial dilution assays showing stepwise evolution of A. fumigatus strains developing resistance to voriconazole. Evolved strains from akuBKU80 wildtype and cyp51a deletion backgrounds show enhanced growth compared to controls without drug exposure.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13041316/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1093/nar/gkag236": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d45f/13010153/46dcbbeb1664/gkag236figgra1.jpg",
+      "kind": "摘要图",
+      "caption": "Graphical Abstract \n Graphical Abstract",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13010153/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/j.bbrep.2026.102531": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9878/12966690/42319108d786/ga1.jpg",
+      "kind": "摘要图",
+      "caption": "Graphical abstract Image 1",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12966690/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.34133/research.1172": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/10aa/12932865/af35e1afaf6b/research.1172.fig.001.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1. Directed evolution of T7 RNAP using an aptamer-based FADS platform. (A) A T7 RNAP variant with reduced dsRNA by-products and enhanced catalytic efficiency was obtained through 4 rounds of evolution. (B) Principle of the Ab-FADS platform. A single  E. coli  cell expressing a T7 RNAP variant and the T-STAR detection system is co-encapsulated in a water-in-oil droplet. The DNA template contains a T7 promoter and a tandem iSpinach RNA aptamer. During in vitro transcription, only full-length transcripts bind DFHBI, producing a fluorescent signal directly proportional to enzyme activity. (C) Different types of mRNAs are synthesized using the M30 variant and either transfected into human cells or injected into mice to evaluate protein expression levels and immunogenicity.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12932865/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1073/pnas.2517957123": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0de3/12956860/ccd8e237b1d8/pnas.2517957123fig01.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1. Reaction scheme and Michaelis–Menten kinetic parameters for ( A ) 4-nitrophenol butyrate (4-NPB, carboxylester) and ( B ) DEUP (organophosphate). The fold-changes between WT (purple) and G137D (orange) are indicated, together with their 95% CIs. For 4-NPB hydrolysis values are means and SE (n = 3). For DEUP values are means and SE (n = 4). Two-part figure compares 4-N B P and DEU P catalysis. Each part shows bar graphs of K sub m, k sub cat, and k sub cat/K sub m for different compounds.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12956860/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41467-026-69706-4": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0f13/13031432/98f392ce23ac/41467_2026_69706_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Common prenylated products. a  Representative biologically active prenylated flavonoids.  b  Catalytic prenylation and reverse prenylation of aromatics. There are two types of the prenyltransfer reactions: ‘normal’ prenylation (attack at the  C -1 primary centre of the prenyl carbocation) and ‘reverse’ prenylation (attack at the  C -3 tertiary centre of the prenyl carbocation).",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13031432/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/acssynbio.5c00468": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/aafc/13010363/6c65fdd9eefc/sb5c00468_0006.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13010363/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41467-026-69381-5": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/21bf/13000223/8b6388ef19e2/41467_2026_69381_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Background of cis-diquinane natural products and oxidation strategies. A  Selected examples of natural products and drugs featuring a  cis -diquinane core structure.  B  Previously reported multistep chemical hydroxylation via desymmetrization.  C  Enzymatic Riley-type hydroxylation employed in this study.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13000223/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/jacs.5c19000": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a716/12903868/3e254e9d3a8b/ja5c19000_0007.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12903868/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1186/s40643-025-00984-4": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e93b/12834898/8481f79bb3f2/40643_2025_984_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 a  Chemical structure of chitin.  b  The dense structure of chitin hinders enzyme binding to it.  c, d, e  Crystal structures of several common chitins(Chakravarty and Edwards  2022 )",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12834898/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/acscentsci.5c01746": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/70c6/12947558/6033aaac4357/oc5c01746_0007.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12947558/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41586-025-09971-3": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/09b8/12851924/699ae474e84c/41586_2025_9971_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 MFE and ODMR in MFPs. a , Structure of AsLOV2 PDB  2V1A 58  with MagLOV 2 mutations highlighted. Spin transitions driven by radio-frequency (RF) fields in the presence of a static magnetic field are optically detected via fluorescence measurements. LED, light-emitting diode.  b , Simplified photocycle diagram in the case of a large external magnetic field. The radical pair is born in a triplet state  \\documentclass[12pt]{minimal}\n\t\t\t\t\\usepackage{amsmath}\n\t\t\t\t\\usepackage{wasysym} \n\t\t\t\t\\usepackage{amsfonts} \n\t\t\t\t\\usepackage{amssymb} \n\t\t\t\t\\usepackage{amsbsy}\n\t\t\t\t\\usepackage{mathrsfs}\n\t\t\t\t\\usepackage{upgreek}\n\t\t\t\t\\setlength{\\oddsidemargin}{-69pt}\n\t\t\t\t\\begin{document}$$| {\\rm{T}}\\rangle $$\\end{document} ∣ T ⟩  with spin projections  \\documentclass[12pt]{minimal}\n\t\t\t\t\\usepackage{amsmath}\n\t\t\t\t\\usepackage{wasysym} \n\t\t\t\t\\usepackage{amsfonts} \n\t\t\t\t\\usepackage{amssymb} \n\t\t\t\t\\usepackage{amsbsy}\n\t\t\t\t\\usepackage{mathrsfs}\n\t\t\t\t\\usepackage{upgreek}\n\t\t\t\t\\setlength{\\oddsidemargin}{-69pt}\n\t\t\t\t\\begin{document}$$| {{\\rm{T}}}_{0}\\rangle $$\\end{document} ∣ T 0 ⟩ ,  \\documentclass[12pt]{minimal}\n\t\t\t\t\\usepackage{amsmath}\n\t\t\t\t\\usepackage{wasysym} \n\t\t\t\t\\usepackage{amsfonts} \n\t\t\t\t\\usepackage{amssymb} \n",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12851924/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1128/aem.02333-25": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8aa2/12915312/f19fe06844b6/aem.02333-25.f001.jpg",
+      "kind": "正文插图",
+      "caption": "Fig 1 A case study in marine enzyme development: ERs for the hydrogenation of activated alkenes, especially the synthesis of 2-oxo-4-phenylbutyric acid, which serves as a prochiral intermediate in the production of angiotensin-converting enzyme inhibitors (ACEI). Marine enzyme reaction scheme showing ER-catalyzed hydrogenation of activated alkenes to produce 2-oxo-4-phenylbutyric acid, the prochiral intermediate for angiotensin-converting enzyme inhibitors.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12915312/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1093/protein/gzag028": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/28f1/13654297/d34766661676/gzag028f1.webp",
+      "kind": "正文插图",
+      "caption": "Figure 1 \n Overview of click display biopanning. (A)  Schematic of click-displayed protein-cDNA complex.  (B)  Overview of click display biopanning procedure. Both target-specific and non-specific binders are associated with the streptavidin beads and can be amplified  via  bead-PCR. A selective elution procedure that elutes only target-specific binders from the beads should significantly improve the biopanning efficiency.  (C)  Schematic of the three types of protein-cDNA complexes in a click display candidate library. Images were generated using BioRender. For image description, please refer to the figure legend and surrounding text.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13654297/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1093/protein/gzag025": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ebf2/13561416/c8ea486485a4/gzag025f1.webp",
+      "kind": "正文插图",
+      "caption": "Figure 1 Discovery and directed evolution identifies βαββ miniproteins with IRA-specific binding. A) Four frameworks were diversified at eight distinct paratopes to generate the initial βαββ library. Framework 1–4 parent sequences are shown in the table and the diversified sites corresponding to each paratope are shown as X’s. Sites identical to the parent sequence are shown as dots. The loop paratope (scarlet, top), α helix paratope (teal, middle), and an example β sheet paratope, β ABC11 (gold, bottom) are shown as spheres on the framework 1 backbone (gray), which was computed  via  AlphaFold3 ( Abramson et al. 2024 ). B) IRA MACS selection. Anti-mCherry coated magnetic beads were incubated with solubilized IRA-mCherry cell lysate prior to selections with yeast displaying βαββ libraries. Following three consecutive selections, yeast exhibited increased binding to IRA-mCherry relative to bare beads or mCherry. C) Competitive FACS selection. Yeast displaying enriched βαββ populations were incubated with a mixture of solubilized HEK IRA-mCherry and HEK IRB-GFP cell lysate, followed by FACS to enrich variants with a high mCherry:GFP ratio indicating preferential IRA binding. mCherry ",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13557182/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1093/protein/gzag014": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/fab2/13336630/8d5ca8ce1801/gzag014f1.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 mCherry variants. Crystal structures of monomeric RFPs mRouge (PDB: 3NED) ( Chica et al., 2010 ), mRojoA (PDB: 3NEZ) ( Chica et al., 2010 ), mPlum-E16P (PDB: 4H3L) ( Moore et al., 2012 ), and mScarlet (PDB: 5LK4) ( Bindels et al., 2016 ) are shown as ribbon diagrams. Mutations relative to mCherry are shown as spheres, chromophores as sticks, and N- and C-termini are labeled. For image description, please refer to the figure legend and surrounding text.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13336630/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1093/protein/gzag013": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7e79/13284772/ccf857104e0c/gzag013f1.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 (A) Conceptual overview of the affibody molecule with the locations of randomized positions marked along with their assigned mutation frequencies in our affinity maturation library. (B) the principle of adhesin involved in diffuse adherence I (AIDA-I)-mediated  E. coli  display. An albumin binding domain (ABD 035 ) ( Jonsson  et al. , 2008 ) is used for expression normalisation through binding to fluorescently labelled human serum albumin. N-terminally of this, the affibody molecule is displayed available for binding to target molecules fluorescently labelled through the biotin-streptavidin interaction. This dual fluorophore setup renders affibody clones sortable through FACS based on the quotient between the signals. Structures generated using AlphaFold 3 ( Abramson  et al. , 2024 ). (C) the result of an  E. coli  display-mediated alanine scan of Z CAM241 . Results are the average of triplicate experiments. (D) the predicted frequency of different numbers of mutations per affibody resulting from our affinity maturation library design, calculated as the sum of three independent binomial distributions. For image description, please refer to the figure legend and surrounding",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13284772/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1093/protein/gzag012": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/bd24/13245734/46d8f665c7aa/gzag012f1.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 mRNA display of cyclic peptides against SARS-CoV-2 spike protein. (a) Total number of reads and sequence frequency after each round of selection. Peptides with D- and L-Tyr initiators are separated by color, maintained throughout the figure. (b) Correlation of sequence frequencies between consecutive rounds of selection. The R 2  and P-value are shown for a linear fit. The overlap between rounds is calculated as sequences shared/total unique. (c) Heatmap of positional frequencies for each amino acid. (d) Plot of top 100 most frequent sequences as line plots by biophysical property. The dashed line is the positional average and the envelope is the position standard deviation. (e) UMAP display of sequences over the course of selection. All encountered sequences are in grey, while sequences present in the current round are colored and have point sizes scaled by frequency. Graphs and plots depicting progression, enriched sequence patterns, and sequence space distribution of peptides during selection from rounds 2 to 6 in the SARS-CoV-2 spike campaign.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13245734/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/j.synbio.2025.12.010": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7ed2/12804158/650efdf08560/gr1.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Mining and biochemical characterization of the novel  (R) -amine transaminase FalAT from  Fusarium albosuccineum . (a) Phylogenetic analysis of FalAT and representative ( R )-ATAs; (b) Sequence alignment highlighting conserved residues; (c) Catalytic conversion of 1-Boc-3-piperidone to ( R )-1-Boc-3-aminopiperidine; (d) Temperature dependence of FalAT activity measured in 100 mmol L −1  triethanolamine buffer (pH 7.0) with 20 mmol L −1  1-Boc-3-piperidone and 20 mmol L −1  ( R )-1-phenylethan-1-amine (the amine donor); (e) pH profile of FalAT activity determined at 30 °C under the same substrate conditions. Fig. 1",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12804158/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/anie.202519027": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4467/12887611/87e633dd15fc/ANIE-65-e19027-g003.jpg",
+      "kind": "摘要图",
+      "caption": "Nonviral neo‐nucleocapsids developed from a repurposed bacterial protein cage, and macrocyclic peptide pharmacophores via protein‐protein ligation, bacteria‐based directed evolution, lasso‐grafting, and mammalian cell‐based directed evolution enabled cell specific RNA delivery.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12887611/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/anie.202524718": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c07d/12865149/712a1fd58c8f/ANIE-65-e24718-g005.jpg",
+      "kind": "摘要图",
+      "caption": "Nonheme Fe enzyme isopenicillin N synthase was reprogrammed and evolved as an efficient nitrogen migratase IPNS Nim , converting diverse azanyl esters to valuable  l ‐arylglycines with up to 16 000 TTN and 97:3 e.r. IPNS Nim  and ACCO Nim  allowed enantiodivergent preparation of both  l ‐ and  d ‐arylglycines. Mechanistic studies revealed a change in the rate‐determining step and H atom transfer enantioselectivity for these nonheme enzymes.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12834331/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/j.fmre.2025.12.018": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b527/13644496/245c78262965/gr1.webp",
+      "kind": "正文插图",
+      "caption": "Fig. 1 The central dogma–guided framework for intracellular gene diversification in cellulo continuous directed evolution systems.  (a) Traditional directed evolution workflow: iterative construction of mutant libraries, transformation into host cells, selection for functional mutations, and library regeneration. (b) In cellulo continuous directed evolution workflow: mutagenesis and selection occur simultaneously in host cells or viruses, streamlining the process. (c) Four deoxyribonucleotides, with their base names labeled, and their possible mutations categorized as base transitions or transversions. (d) A representative plot illustrating mutation spectrum data, showing the relative frequencies of different substitution types. (e) The central dogma of molecular biology, highlighting the primary enzymes (e.g., polymerases, reverse transcriptase) and identifying the three genetic information “loops” (loop1: DNA → DNA→ DNA, loop2: DNA → RNA → DNA, loop3: RNA → RNA→ RNA). Fig 1 dummy alt text",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13644496/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41467-025-67652-1": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/48e2/12830623/7d478a0e050d/41467_2025_67652_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Evolution of the 10–92 TNA polymerase. a  Schematic representation of a TNA polymerase (TNAP) copying DNA into TNA by adding tNTPs to a growing primer.  b  A hypothetical fitness landscape conceptualizing the path taken from a family of natural DNAPs to a highly evolved TNAP.  c  TNAP generations are color-coded relative to Kod DNAP. Mutations are counted and spatially mapped onto the structure of Kod DNAP (PDB: 5OMF) with the DNA duplex shown in black.  d  Biochemical analysis of successive generations of TNAPs from Kod-RSGA to 10–92. Quantitative scatter plots display the values observed for catalysis, fidelity, and thermal stability. Source data are provided in Supplementary Fig.  6  (fidelity) and additional  Source data  files (kinetics and thermostability).",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12830623/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41587-025-02937-w": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6fb2/13851976/72605ebcc10d/41587_2025_2937_Fig1_HTML.webp",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Impact of 3′-extended gRNAs on base editing outcomes at the human DNMT1 locus. a , Schematic representation of the agRNA (yellow) integrated into the base editing system.  b , Overview of the experimental workflow and agRNA library design. More than 60,000 different agRNAs were cloned downstream of the scaffold within a 300-nt DNA cassette that also includes the target DNA site.  c , Editing pattern and PreS scores of the five top-performing agRNAs at the endogenous DNMT1 locus using plasmid-based delivery in HEK293T cells (mean of  n  = 3 independent replicates).  d , Quantification of editing efficiency by Sanger sequencing (barplots; mean ± s.d. of  n  = 5 independent replicates) and by NGS (abundance plots). NGS plots show the five most frequent edited alleles, with the green-highlighted row indicating the desired allele harboring only the intended A-to-G edit without bystander substitutions (mean of  n  = 3 independent replicates).  P  values were calculated by two-way ANOVA followed by Šídák’s multiple comparisons test. Abundance plots in  d  created with  BioRender.com .",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13851976/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41467-026-75283-3": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/17f8/13494029/63491b69c35d/41467_2026_75283_Fig1_HTML.webp",
+      "kind": "正文插图",
+      "caption": "Fig. 1 EnzGFM architecture and hierarchical pre-training strategy. a  Two-stage training pipeline employing hybrid Mamba-Transformer architecture. General pre-training establishes foundational protein language understanding using protein sequences, followed by enzyme-specific pre-training that adapts representations using enzyme sequences. Architecture combines Mamba structured state space models for efficient long-range dependency modeling with Transformer blocks for local catalytic motif recognition. Four downstream tasks are used to evaluate enzyme property prediction.  b  Sequence length distributions across both training stages.  c  Scaling analysis demonstrating perplexity reduction with model size, from 30M to 1.5B parameters.  d  t-SNE visualization of enzyme embeddings colored by EC class. Left: general protein pre-training. Right: enzyme-specific continued pre-training. Clustering quality is assessed by Silhouette coefficient, where higher is better; Davies-Bouldin index, where lower is better; and Calinski-Harabasz index, where higher is better.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13494029/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.3390/ijms27146278": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f53a/13410086/a434c0e18160/ijms-27-06278-g001.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 Analysis of the confidence score of AF3-predicted apo and holo states of HBP structures. Violin plots of ( A ) pTM, ( B ) ipTM, and ( C ) pLDDT values for the AF3-predicted apo (yellow) and holo (green) state structures of SO-b5, Ncb5or-b5, CYB5B, and NGB.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13410086/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/j.jbc.2026.113331": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2205/13485640/f7d44f771de9/gr1.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 Structural comparison of  At PCO4 with the thiol dioxygenases  Hs ADO. A , cartoon representation of crystal structures of  Hs ADO (PDB:  7REI ),  At PCO4 (PDB:  6S7E , structure shown is  At PCO4-1 but residues numbered according to  At PCO4-2 to align with main text) and  Hs CDO-1 (PDB:  6CDH ). Asterix indicates the proposed substrate binding loop (residues 183–190).  B , cartoon representation of the active site of each enzyme with residues coloured according to their location ( red : iron coordinating His-triad;  blue : residues at potential substrate entry site;  pink : residues  trans  to substrate entry site;  green : residues  trans  to His-triad).",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13485640/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1186/s40643-026-01096-3": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/288d/13354739/2451efa265c4/40643_2026_1096_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Timeline of AI and automation technologies in enzyme engineering. Abbreviations: CNN, Convolutional Neural Network; CP, Colony Picking. FACS, Fluorescence-Activated Cell Sorter; GAN, Generative Adversarial Network; GBA, Global Biofoundry Alliance; GP, Gaussian Process; HPLC, High Performance Liquid Chromatography; LH, Liquid Handling; ML, Machine Learning; RF, Random Forest; SVM, Support Vector Machine; VAE, Variational Autoencoder; XGBoost, Extreme Gradient Boosting",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13354739/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.3390/molecules31132359": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d879/13363595/fd3649370531/molecules-31-02359-g001.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 Current challenges in enzyme design for experiments, which can be sub-divided in for major categories: tailoring enzyme properties, computational methods, experimental validation, and data quality. The figure highlights that enzyme engineering is a multidisciplinary field where progress depends on balancing accurate data, advanced computational modeling, effective experimental validation, and the ability to tailor enzyme properties for specific applications. Overcoming these challenges is essential for developing robust enzymes for industrial, environmental, and biomedical applications. The data quality is important for training data sets for AI tools. Ideally, these data should include negative results. Based on the experimental data, transition state barriers could be calculated by MD or QM/MM methods. Protein or fold designs with increased stability and activity could be generated with AI-based tools such as AF3, ESMFold, or RoseTTAFold. The interaction with experimental biochemistry is important to validated to computer-based novel designs. This might include determination of the protein melting temperature to confirm an increased protein stability or for instance an e",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13363595/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1042/bcj20260152": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/98eb/13236571/00edc313409d/bcj-483-bcj20260152-g1.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 Overview of the factors governing the clinical translation of protease therapeutics including: catalytic activity, specificity, stability/pharmacokinetics, trade-offs, delivery/biodistribution, and ease of production",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13236571/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1186/s12896-026-01173-7": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/20a3/13576216/e32ac0743d9b/12896_2026_1173_Fig1_HTML.webp",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Scheme of the workflow used in the present study. A representation of the chemical reaction of PET hydrolysis is shown on the top panel. On the bottom panel, the protein engineering workflow used in this study is shown. Scheme created with BioRender.com",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13576216/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.3390/ijms27135695": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/aa8a/13361086/a163a86f8706/ijms-27-05695-g001a.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 Synergistic Structural Determinants of Enzyme Thermostability ( A ) Internal structural view of thermophilic enzymes; ( B ) Comparative structural analysis; ( C ) Energetic topography.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13361086/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41598-026-54101-2": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c843/13507138/8715837059d6/41598_2026_54101_Fig1_HTML.webp",
+      "kind": "正文插图",
+      "caption": "Figure 1 Schematic overview of the fixed-backbone protein design setup. ( a ) Illustration of protein structure with backbone atoms boxed in magenta, a residue boxed in green, a sidechain boxed in cyan, and the sequence boxed in orange. ( b ) Folded protein structure, with the backbone shown as a magenta ribbon and sidechains shown as cyan sticks. Five selected sidechains are shown in space-filling representation to highlight sidechain packing. ( c ) Schematic illustration of folding-energy components. The unfolded state has no pairwise rotamer–rotamer interaction energies, while the folded state includes single-rotamer energies  \\documentclass[12pt]{minimal}\n                                                  \\usepackage{amsmath}\n                                                  \\usepackage{wasysym}\n                                                  \\usepackage{amsfonts}\n                                                  \\usepackage{amssymb}\n                                                  \\usepackage{amsbsy}\n                                                  \\usepackage{mathrsfs}\n                                                  \\usepackage{upgreek}\n                                  ",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13507138/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.34133/csbj.0073": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a9cc/13237489/89eb838239d5/csbj.0073.toc.jpg",
+      "kind": "摘要图",
+      "caption": "Graphical Abstract \n Graphical abstract",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13237489/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1007/s00253-026-13888-w": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4182/13497049/c526bc605d41/253_2026_13888_Fig1_HTML.webp",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Schematic representation of different methods of industrial transamination. 1, batch production with whole cells in reaction medium; 2, improvement of approach 1 by employing smart amino donors; 3, improvement of approach 1 by switching to a continuous production",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13236833/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1111/1750-3841.71175": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a52e/13292194/6b398be704ba/JFDS-91-0-g004.jpg",
+      "kind": "正文插图",
+      "caption": "FIGURE 1 PRISMA 2020 flow diagram illustrating the literature search, screening, and selection process.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13292194/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1007/s00253-026-13860-8": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b64a/13497621/ac67cd55fc97/253_2026_13860_Fig1_HTML.webp",
+      "kind": "正文插图",
+      "caption": "Fig. 1 a  Formation of the transglycosylation product lacto- N -fucopentaose (LNFP II) and the hydrolysis product fucose (Fuc) catalyzed by WT  Sp GH29 C  in the reaction on 100 mM 3-fucosyllactose (3FL) and 100 mM lacto- N -tetraose (LNT) given as molar yields based on the starting donor substrate concentration.  b  Scheme of the reaction displaying the desired transglycosylation (T) reaction alongside the unwanted substrate (primary) and product (secondary) hydrolysis (H) reactions. Reactions are drawn for the LNT acceptor; equivalent reactions for the lacto- N -neotetraose (LNnT) acceptor result in formation of LNFP III",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13342150/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/j.engmic.2026.100276": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6f27/13226243/18ac1fbb9c24/ga1.jpg",
+      "kind": "摘要图",
+      "caption": "Graphical abstract Image, graphical abstract",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13226243/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/acssynbio.5c00828": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b7c3/13185158/a5d90f9dbdf3/sb5c00828_0013.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13185158/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s42003-026-10010-8": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/68f7/13269488/3daa83469003/42003_2026_10010_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Structural features and mode of action of  E. coli  DsbA. A  Domain architecture of DsbA (PDB: 1FVK 26 ), showing the thioredoxin (TRX)-like domain (β2α1β3–β4β5α7, dark grey), inserted helical domain (α2–α6, white), catalytic C30–P31–H32–C33 motif, the  cis- proline loop (R148–G149–V150– cis P151), and nearby Loop 1 residues (F63–M64–G65) 25 , 26 .  B  Catalytic surface highlighting the active-site cysteines (yellow spheres), the hydrophobic groove used in partner 41 , 67 , 68 /substrate 18 , 19  recognition, and the hydrophobic patch engaged in the DsbA-SigA complex 40 .  C  Chemical mechanism of DsbA-catalysed substrate oxidation. (I) Oxidised DsbA, containing a disulfide bond between catalytic cysteines C30 and C33, encounters a reduced substrate protein. (II) A substrate cysteine thiolate nucleophilically attacks Cys30, cleaving the DsbA active-site disulfide and forming a transient mixed-disulfide intermediate, while Cys33 becomes a free thiol. (III) Resolution of the intermediate by a second substrate cysteine results in the formation of an intramolecular disulfide bond in the substrate and leaves DsbA in its reduced state.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13269488/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1007/s00253-026-13816-y": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/71cc/13497564/1f6812678498/253_2026_13816_Fig1_HTML.webp",
+      "kind": "正文插图",
+      "caption": "Fig. 1 The CoA-dependent 1,4-BDO synthesis route. ( A ) 1,4-BDO synthesis in  E .  coli  or  Y .  lipolytica  using glucose (Glu) or glycerol (Gly) as substrates; Pyr pyruvate, Lac lactate, EtOH ethanol, Ac-CoA acetyl-CoA, Cit citrate, α-KG α-ketoglutarate, Suc succinate, Suc-CoA succinyl-CoA, Fum fumarate, Mal malate, OAA oxaloacetate, SSA succinyl semialdehyde, 4HB 4-hydroxybutyrate, 4HB-CoA 4-hydroxybutyryl-CoA, 4HBA 4-hydroxybutylaldehyde, YlGcy1 glycerol dehydrogenase, EcPflB formate lyase, EcLdhA lactate dehydrogenase, EcAdhE alcohol dehydrogenase, EcGltA citrate synthase, KpLpdA pyruvate dehydrogenase E3 subunit, EcMdh malate dehydrogenase, EcSucCD/CkCat1 Suc-CoA synthase/Suc-CoA transferase, EcSucA/CgKgd ketoglutarate decarboxylase, YlUga2/EcSad SSA dehydrogenase, Pg4Hbd 4-hydroxybutyrate dehydrogenase, PgCat2 4HB-CoA transferase, CaAdhE2/CsBld 4HB-CoA reductase/butyraldehyde dehydrogenase, CsBdh butanol dehydrogenase, BsSfp phosphopantetheinyl transferase, EcNadk NAD +  kinase, MAB4714c carboxylic acid reductase. ( B ) 1,4-BDO synthesis in  E .  coli  using glycolate and ethylene glycol as substrates. EG ethylene glycol, Glycol glycolate, Ace acetate, HO-CoA 4-hydroxy-3-ox",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13180773/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41598-026-47383-z": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/770a/13190836/5717d67df34a/41598_2026_47383_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 AI-Assisted enzyme engineering elucidates well-defined multifunctional domain architecture in hetero-viral chimeric capping enzymes. ( A ) mRNA vaccine core architecture: 5’ cap (red box), antigen ORF (blue box), 3’ poly(A) tail (green box). The enlarged high‑resolution chemical structure of the 5’ cap is shown within the red box. ( B ) Eukaryotic mRNA 5’-capping cascade: sequential multi-enzymatic reactions catalyzed by TPase, GTase and MTase. ( C ) Surface representation of rabbit fibroma virus (RFV) enzyme domains: TPase (1–233aa, purple), GTase (234–537aa, green); remaining regions in gray. ( D ) Surface representation of Flaviviridae (FV) Nsp5 MTase domains: N 7 G-MTase (1–222aa, beige color), 2’-O-MTase (223–300aa, magenta). ( E ) Surface representation of rotavirus (RV) VP3 MTase (181–560aa) domains: N7G-MTase (brown), 2’-O-MTase (pink). ( F ) Predicted surface representation of the RFV-RV chimeric enzyme: TPase (purple), GTase (green), MTase (golden yellow, light pink). ( G ) Predicted surface representation of the RFV-FV chimeric enzyme: MTase (beige, magenta). ( H ) Predicted surface representation of the RFV-RV chimeric enzyme: MTase (brown, pink color).",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13190836/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1111/1751-7915.70353": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/09be/13107551/d011240ae052/MBT2-19-e70353-g004.jpg",
+      "kind": "摘要图",
+      "caption": "Adaptive evolution of  Dehalobacter restrictus  strain UNSWDHB under a ratio of 1:9 chloroform:1,1‐DCA regime increased 1,1‐DCA dechlorination. Sequencing and molecular dynamics simulation reveal high‐entropy  tmrA  mutations that improved 1,1‐DCA binding energy and stabilize the catalytic pocket, outlining a route to tune reductive dehalogenases for bioremediation.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13107551/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.3390/ijms27073097": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ef6a/13073818/f670de961a2f/ijms-27-03097-g001.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 MCC and AUC comparison under different local window sizes over five-fold cross-validation on ATP-388.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13073818/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.3389/fpls.2026.1800149": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b9db/13062210/6f7bf329f4be/fpls-17-1800149-g001.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 Phylogenetic distribution and phytochemical standards of key saponin-containing medicinal materials from the Chinese Pharmacopoeia (2025).  (A)  Circular phylogenetic tree illustrating the taxonomic relationships among the source plants, with corresponding morphological images.  (B)  Data table listing the ten medicinal materials, their taxonomic classification, marker saponin compounds, and the minimum content requirements as per the pharmacopoeia. The integrated visualization highlights the relationship between taxonomy and chemical markers for quality control. Circular phylogenetic tree diagram in section A displays saponin-producing medicinal plants with labeled genus names and corresponding plant images arranged around the circle. Section B presents a table listing medicinal materials, genus, marker saponin compounds, and pharmacopoeia requirements for twelve plants, such as Ophiopogonis, Anemarrhenae, Bupleuri, Platycodonis, Astragali, and Ginseng, with marker saponins and percentage thresholds specified.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13062210/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41598-026-45190-0": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a526/13153360/4bfcd3c5d30a/41598_2026_45190_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 CHS-mediated flavonoid biosynthesis and representative pharmacological activities of downstream flavonoid metabolites.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13153360/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.4014/jmb.2512.12038": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/15d9/13003329/874f950a8cbb/jmb-36-e2512038-f1.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Engineering of medium chain fatty acid production in  Chlamydomonas reinhardtii  ( Chlamydomonas ). ( A ) Schematic overview of the engineered pathway for medium chain fatty acid (MCFA) derived triacylglycerol synthesis in  Chlamydomonas . ( B ) Expression vectors used in this study. MCFA related genes ( UcFATB ,  EgDGAT , and  CnLPAAT ) were expressed under the control of the  Hsp70A / Rbcs2  promoter with plastid targeting peptides. Transformants were selected using the  AphVIII  paromomycin resistance cassette. ( C ) Workflow for transformant selection and analysis, including paromomycin selection, gas chromatography analysis, and transcript analysis.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13003329/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.3389/fmolb.2026.1767821": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/75c4/13006253/6575a25aad86/fmolb-13-1767821-g001.jpg",
+      "kind": "正文插图",
+      "caption": "FIGURE 1 Overview of AI-based protein structure prediction frameworks and emerging trends. Infographic summarizing advances in protein structure prediction, starting with traditional sequence-based methods and limitations, then showing AI breakthroughs like AlphaFold3, RoseTTAFold, and ESMFold with distinct architectures. It depicts integration of massive sequence-structure databases, moving to emerging trends including multi-modal fusion, dynamic conformational sampling, and multi-task learning. Impactful applications in biomedicine highlighted are drug discovery, enzyme engineering, and disease research. An arrowed flow at the bottom describes future directions combining physics-informed AI and design-build-test cycles in generative biology.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13006253/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41467-026-70265-x": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d037/13096500/8f9504328f92/41467_2026_70265_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Biocatalytic synthesis of D-amino acid derivatives. A  Selected drug structures with D-amino acids.  B  Summary of enzymatic synthesis of D-Phe derivatives based on α-ketoacids.  C  Previous work of Seebeck’s group: Asymmetric synthesis of β-Me L-/D-amino acids via a cascading enzymatic strategy.  D  This work: Asymmetric synthesis of β-branched aromatic D-amino acids catalyzed by  Bs DAAT via DKR process.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13096500/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41467-026-69913-z": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/49ac/13062109/00d7fdd06aa1/41467_2026_69913_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 EP-Seq workflow for mapping substrate specificity in the promiscuous enzyme D-amino acid oxidase (DAOx). A  Five D-amino acid substrates with distinct physicochemical properties were selected to profile the activity of a comprehensive DAOx variant library.  B  Yeast cells display DAOx variants on their surface. Enzyme activity is coupled to H 2 O 2  production, which initiates a tyramide-based labeling reaction catalyzed by horseradish peroxidase (HRP). This covalently attaches fluorescent radicals onto cells displaying active variants, linking catalytic activity to fluorescence intensity.  C  Each substrate assay is analyzed by flow cytometry and fluorescence-activated cell sorting (FACS), partitioning cells into four activity-based bins.  D  Barcode sequencing of the sorted populations reveals the identity and abundance of variants in each bin, allowing computation of a fitness score that quantifies activity on each substrate relative to WT.  E  Comparative analysis across substrates identifies specificity-determining mutations, reveals structural hotspots for engineering selective variants, and provides insights into the biophysical trade-offs between activity, specificit",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13062109/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1186/s13059-026-03986-3": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f00d/12998014/efef2c80b7a8/13059_2026_3986_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Overview of KcatNet.  a  KcatNet input: KcatNet takes enzyme sequences paired with substrate SMILES representations as inputs.  b  Architecture schematic: High-level visualization of the KcatNet model architecture.  c  Application: Predicted  K cat  values generated by KcatNet are applied to downstream analyses.  d  Detailed components: Enzyme–substrate encoder: Substrates are represented at two levels—atomic (using atom type and property embeddings) and molecular (processed via a pretrained SMILES transformer to extract molecular fingerprints). Enzymes are modeled as residue-level graphs, where residue features are derived from pretrained language models (ProtT5 and ESM2) and linked through ESM2-derived contact maps; Residue partition module: Neighboring residues within the enzyme graph are identified and organized into local regions using graph convolutional networks (GCNs); Interaction module: Molecular fingerprints and enzyme region embeddings are iteratively refined using attention networks to model enzyme–substrate interactions. Substrate fingerprints are decomposed into atomic features, while enzyme regions are broken down into updated residue embeddings. This process",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12998014/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.3390/biom16020206": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1a71/12938175/9548612be0a5/biomolecules-16-00206-g001.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 Sequences alignment analysis of CsCE and AGEs. (HcAGE GeneBank:  WP_066094377.1 , RhAGE GenBank: MBC7707085.1, PbAGE GenBank: HXI59021.1, BbAGE GenBank: MBC7380411.1).",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12938175/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/pro.70402": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e434/12720421/34240066ce70/PRO-35-e70402-g002.jpg",
+      "kind": "正文插图",
+      "caption": "FIGURE 1 Sequence similarity network (SSN) of the GDSL‐type lipase family within the SGNH‐hydrolase superfamily. Each node represents a cluster of proteins with >40% sequence similarity. Edges represent the similarity between nodes, quantified by the alignment score calculated using the EFI‐EST webtool (Gerlt et al.,  2015 ). (a and b) The SSN of the GDSL‐type lipase family at alignment score cut‐offs of 40 and 30, respectively. The PpEST subfamily cluster is highlighted in red. (c and d) A detailed view of the clusters marked in a box in (b), at alignment score cut‐offs of 30 and 45, respectively. Nodes are colored according to phyla, as indicated in the provided key. The node for PpEST is labeled and represented as a triangle.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12720421/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1093/nar/gkaf1142": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9224/12807667/b4e2ab81022a/gkaf1142figgra1.jpg",
+      "kind": "摘要图",
+      "caption": "Graphical Abstract \n Graphical Abstract",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12807667/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41467-025-67849-4": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/bf06/12852726/1c5b16517f86/41467_2025_67849_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Analysis of the data from timsTOF fleX MALDI-2. a  A picture of the twig of  P. chienii . The blue line indicated the sample site of the leaf, and the red line indicated the sampling site of the stem.  b  The optical images of the  P. chienii  leaf and stem sections.  c  Mean mass spectrogram and segmentation analysis of the  P. chienii  samples. Stem and leaf samples were performed on a single chip.  d  Imaging analysis of ten typic diterpenes in the leaves and stems of  P. chienii . Color scale ranges from 0 to 100%. Blue indicated a low accumulation level, and red indicated a high accumulation level.  e  Proportion of various metabolites in leaves and stems was showed by a histogram. Source data are provided as a Source Data file.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12852726/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/acs.jcim.5c02428": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ce7c/12801326/a177f363b3c6/ci5c02428_0006.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12801326/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.3390/pharmaceutics18070855": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4b08/13414817/8d689c871d39/pharmaceutics-18-00855-g001.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 Proposed workflow for carrier-mediated Xenon delivery. Xenon is encapsulated into lipid-based carriers, including liposomes, echogenic liposomes, nanobubbles, and microbubbles. After intravenous administration, Xenon-loaded carriers circulate in the bloodstream and can be exposed to ultrasound to trigger local Xenon release near injured tissue. Expected tissue effects include reduced apoptosis, attenuation of ischemia–reperfusion injury, improved microcirculation, endothelial protection, and reduced secondary inflammation. Key translational barriers include physicochemical stability, biodistribution, pharmacokinetics, ultrasound protocol standardization, and direct comparison with inhaled Xenon.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13414817/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1039/d5pm00186b": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/19ea/13544251/2ba6a63009e1/d5pm00186b-ga.webp",
+      "kind": "正文插图",
+      "caption": "Ultrasound-triggered vaporisation of BIO-loaded perfluorobutane nanodroplets enables rapid release of active BIO, enhancing Wnt/TCF–LEF reporter signalling in cells and supporting spatially controlled delivery for regenerative medicine.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13544251/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/adma.73921": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5695/13471871/4034cd064ff1/ADMA-38-e73921-g002.jpg",
+      "kind": "摘要图",
+      "caption": "Our SEA strategy provides an efficient and biosafe approach for the on‐demand removal of implanted bioresorbable materials through cascading degradation that couples ultrasound‐triggered rapid mechanical disintegration with subsequent enzymatic degradation. This approach paves the way for the clinical translation of bioresorbable implant systems, enabling safe and controllable in vivo transience. Created in BioRender. Kim, J. (2026) https://BioRender.com/nfxykal.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13471871/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/j.ultsonch.2026.107949": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/20e2/13351188/22f073d00ec8/ga1.jpg",
+      "kind": "摘要图",
+      "caption": "Graphical abstract",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13351188/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1186/s41016-026-00438-6": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b261/13321699/bc40d4a58fa2/41016_2026_438_Figa_HTML.jpg",
+      "kind": "摘要图",
+      "caption": "Glioblastoma (GBM) poses a tremendous challenge because it causes substantial morbidity and mortality. Treatment remains constrained by the tightly regulated blood–brain barrier (BBB) and the heterogeneous blood–brain tumor barrier (BBTB), which together severely limit drug delivery to tumor tissue. Nanomaterial-based drug delivery systems offer an opportunity to overcome the short half-life, low bioavailability, and poor BBB penetration that restrict conventional GBM therapeutics. Nanotechnology also provides safe, effective, and targeted drug delivery systems that enhance penetration, stability, and therapeutic efficacy. This review discusses biomaterials-based nanomedicine platforms for GBM, with a focus on lipid-based carriers, polymeric nanoparticles, dendrimers, inorganic nanomaterials, and biomimetic nanosystems designed to interact with the BBB/BBTB. We summarize how passive and active brain-targeting strategies are combined with endogenous and exogenous stimuli-responsive designs (pH/redox sensitivity, magnetic hyperthermia, photothermal/photodynamic therapy, and ultrasound-triggered systems) to enhance intratumoral accumulation and anti-GBM efficacy. Overall, this review ",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13321699/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41467-026-74561-4": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/985e/13282382/f2ced1dbb5a7/41467_2026_74561_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Synthesis and characterisation of metallosupramolecular mechanophores. a  Synthetic overview for polymer-decorated metal-organic cages  PolyMOC1-4 .  b  Stacked  1 H NMR spectra (600 MHz, CD 3 CN, 298 K) of  PolyL3  (top) and  PolyMOC3  (bottom).",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282382/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1186/s12951-026-04577-x": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ef59/13393748/8b7a27c51ec1/12951_2026_4577_Figa_HTML.jpg",
+      "kind": "摘要图",
+      "caption": "Acute kidney injury (AKI) can be triggered by multiple insults, including ischemia–reperfusion, sepsis, and drug-induced nephrotoxicity. It is characterized by abrupt onset, rapid progression, and rapidly amplifying pathological cascades. Clinically, AKI often manifests as a reduced glomerular filtration rate, elevated serum creatinine or blood urea nitrogen, and oliguria; in severe cases, anuria may occur. Despite substantial heterogeneity in etiology, the pathological evolution of AKI converges on shared, therapeutically actionable hubs. Early microcirculatory dysfunction and an imbalance between oxygen supply and demand precipitate an energy crisis in renal tubules. Subsequent mitochondrial injury amplifies reactive oxygen species (ROS) and H 2 O 2 , creating a positive feedback loop with inflammatory and immune responses. Sustained oxidative stress and inflammation can trigger multiple cell death programs, such as apoptosis, necrosis, and ferroptosis. These processes result in epithelial barrier breakdown, tubular lumen obstruction, and rapid deterioration of renal function. If acute-phase injury is not promptly interrupted, persistent low-grade inflammation and chronic hypoxia",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13393748/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1371/journal.pbio.3003786": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0ef/13170872/887d8cb79195/pbio.3003786.g001.jpg",
+      "kind": "正文插图",
+      "caption": "10.1371/journal.pbio.3003786.g001 Fig 1 Synthesis and Characterizations of ICG-GVs. (A)  GVs isolated from Halobacterium salinarum NRC-1 were coated with ICG through amide linkage.  (B)  ICG-GVs appeared green due to ICG-coated and showed near-infrared fluorescence signal.  (C)  TEM micrographs showing the morphology of GVs and ICG-GVs. Scale bar = 200 nm.  (D)  Size distribution and (E) zeta potential of GVs and ICG-GVs. Data are mean ± SD. Each dot represents an individual measurement ( n  = 3 per group).  (F)  UV-VIS spectrum of ICG-GVs and ICG and GVs.  (G)  UV-VIS spectrum of ICG-GVs coated with different ICG concentration. The underlying numerical data for this figure can be found in  S1 Data .",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13170872/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/acs.nanolett.6c01324": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2d5a/13237777/6e146d6b343f/nl6c01324_0008.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13237777/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.34133/bmr.0354": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5271/13084060/d1331020c526/bmr.0354.fig.001.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1. Schematic of FUS-triggered burst release and bacterial enrichment for enhanced tumor therapy. (A) FUS generates acoustic pressure fields, inducing both an acoustic radiation force gradient (from regions of high to low potential energy) and a forward-directed scattering force. These forces push bacteria away from the FUS focal zone.  w 0  denotes the beam width at the focal point. (B and C) Simulation results showing the spatial distribution of acoustic pressure (B) and potential energy (C) calculated based on Gor’kov theory. The highest energy density is localized at the focal zone, enabling the directional control of bacterial positioning. (D) Conceptual workflow showing bacterial circulation, FUS-induced bacterial manipulation and sonopermeation, and enhanced therapeutic enrichment at the tumor site. (E) Mechanism of FUS-triggered burst release. FUS induces oscillation and collapse GVs within engineered bacteria, generating shock waves that lyse bacteria and release TRAIL.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13084060/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.30498/ijb.2025.553501.4263": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/58dc/13179441/e633fc70729d/IJB-24-2-e4263-g001.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 \n Physical characterizations of Paclitaxel (PTX)-loaded lipid microbubbles. \n A)  Particle size distributions of PTX-loaded lipid microbubbles.  B)  The\nzeta potential of PTX-loaded lipid microbubbles.  C)  Electron microscopy of PTX-loaded lipid microbubbles.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13179441/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.3389/fchem.2026.1804709": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f4de/13057483/96def2466c1e/fchem-14-1804709-g001.jpg",
+      "kind": "正文插图",
+      "caption": "FIGURE 1 Schematic illustration showed that the DXM/UOX@MPs were fabricated using microfluidic technology and can be responsive to the hyperthermia caused by ultrasound, realizing controlled release of UOX and sustained release of DXM. By intra-articular injecting DXM/UOX@MPs accompanied with ultrasound treatment, uric acid crystals can be dissolved and the inflammation can be suppressed. Scientific illustration showing the preparation and intra-articular injection of DXM/UOX@MP microparticles for gout treatment in a mouse model. Diagram depicts UV-assisted encapsulation, acoustic thermal-controlled drug release, uric acid crystal dissolution, and inflammatory cytokine reduction, promoting joint recovery. Key components are Alg, UOX, NIPAM, and DXM.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13057483/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1371/journal.pone.0345161": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4859/13012480/988fce819d24/pone.0345161.g001.jpg",
+      "kind": "正文插图",
+      "caption": "Fig 1 LA-conjugation reaction. Illustration showing the functionalization or conjugation reaction steps for DSPE-PEG-NH 2  conjugation with Lactobionic acid (LA).",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13012480/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/adma.202518832": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/553a/13088212/e5c44c612c27/ADMA-38-e18832-g002.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13088212/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/cbe.5c00185": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6994/13112048/5425183f216f/be5c00185_0018.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13112048/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/j.mtbio.2026.102990": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c426/12972571/f53ddd131c7c/ga1.jpg",
+      "kind": "摘要图",
+      "caption": "Graphical abstract Image 1",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12972571/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/j.ultsonch.2026.107792": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b980/12954197/6b72ede6d0fa/gr1.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Overview of the study illustrating HIFU induced burst release of Mg-Gal & enhanced anti-cancer property.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12954197/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.3390/ijms27042016": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/aacf/12940702/9b048d9ecf3b/ijms-27-02016-g001.jpg",
+      "kind": "正文插图",
+      "caption": "Figure 1 Schematic illustration of the synthesis ( A ), TEM image ( B ), HRTEM image ( C ) and XRD ( D ) of Ca 19 Cu 2 (PO 4 ) 14  nanomaterials.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12940702/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/adhm.202505898": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2e27/13107925/5be71d39a56b/ADHM-15-0-g010.jpg",
+      "kind": "摘要图",
+      "caption": "The DA/VTP‐NBs selectively recognized cardiac ECs damaged by DIC and achieved cell‐level targeted imaging. Then US‐triggered controlled release successfully enabled the release of DAPA within the DA/VTP‐NBs at the site of injury. This precise on‐demand drug release approach amplifies a series of localized therapeutic effects through the mtDNA‐mediated cGAS‐STING signaling pathway.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13107925/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1021/cbmi.5c00281": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9121/13417508/27acae34b27f/im5c00281_0009.jpg",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13417508/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1186/s12951-026-04113-x": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/27da/12964811/e252fb0fbcb1/12951_2026_4113_Figa_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Scheme 1 Schematic illustration of the biosynthetic, self-adjuvanted  in situ  cancer vaccine based on GM-CSF-engineered OMVs. ( a ) Genetically engineered bacteria biosynthesize GM-CSF–loaded OMVs, which are subsequently fused with pH/ultrasound-responsive, Ce6-loaded liposomes to form hybrid nanovesicles (OMVs GM -Lip@Ce6). ( b ) Mechanism: After systemic administration, OMVs GM -Lip@Ce6 preferentially accumulate in tumors and undergo disassembly in the acidic TME, enabling localized release of biosynthetic GM-CSF to recruit, differentiate, and mature DCs. Upon brief ultrasound irradiation, Ce6 generates ROS to induce ICD, thereby releasing tumor-specific antigens and DAMPs. This platform enhances DC activation and migration to draining lymph nodes, leading to efficient cross-priming of tumor-specific CD8⁺ T cells, remodeling the TME, and potentiating immune checkpoint blockade. BioRender was used to create the figure",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12964811/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1002/jbma.70046": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3d89/13636844/99151b8186a3/nihms-2212886-f0001.webp",
+      "kind": "正文插图",
+      "caption": "FIGURE 1 ∣ Incremental (a, b, d, and e) and cumulative (c and f) release profiles of VAN (a–c) and FITC-VAN (d–f) from alginate (a and d) and fibrin (b and e) hydrogels. This figure demonstrates the comparative release behavior of VAN and FITC–VAN from different hydrogel formulations. Significant differences are indicated as follows: * p  < 0.05; ** p  < 0.01; *** p  < 0.001; **** p  < 0.0001; ns: not significant. Data show mean ± SD ( n  ≥ 4). Individual data points are shown in  Figure S1 .",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13636844/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/j.mtbio.2026.102858": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9b2a/12907047/0e848355430d/ga1.jpg",
+      "kind": "摘要图",
+      "caption": "Graphical abstract A US-activated carrier-free nanoprodrug containing PBSN38 and CUR is constructed to enhance tumor-targeted chemo-immunotherapy by amplifying cGAS–-TING pathway signals. Besides avoiding the negative side effects of the distribution of off-target chemotherapeutic drugs, PBSN38-CUR integrated DNA damage generation from activated SN38 and US-triggers Ca 2+  overload from CUR, promoting  in situ  dsDNA accumulation for improved therapeutic effect against 4T1 tumors. Image 1",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12907047/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41598-025-33422-8": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7aa6/12835067/d7a1296e6e71/41598_2025_33422_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Schematic representation of US-mediated drug delivery using gH625-tagged Pre-PGS nanodroplets.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12835067/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41467-026-68619-6": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/cec6/12923790/d6e1c7fb5b00/41467_2026_68619_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Diagram of the fully degradable triboelectric vagus nerve stimulator for heart failure patients. Schematic overview of the biodegradable triboelectric nanogenerator (BTENG) system for vagus nerve stimulation therapy.  a  Two-stage approach: (stage 1) device implantation and low-level vagus nerve stimulation (LL-VNS) therapy powered by body movement, and (stage 2) ultrasound-triggered device degradation (0–5 days) followed by material fragmentation and metabolic clearance (5-14 days). Degradation products include molybdenum ions (Mo 6+ ), iron ions (Fe 2+/3+ ), polyvinyl alcohol (PVA), polycaprolactone (PCL), and polylactic acid (PLA).  b  Treatment timeline for three intervention strategies in the aortic banding (AB) mouse model with unified 8-week endpoint: preventive intervention (LL-VNS weeks 1-8, 7 weeks total), early intervention (LL-VNS weeks 2-8, 6 weeks total), and late intervention (LL-VNS weeks 4-8, 4 weeks total). Right panel: proposed cholinergic mechanism whereby LL-VNS activates the dorsal motor nucleus, leading to acetylcholine (Ach) release that acts on macrophages and cardiomyocytes.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12923790/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1039/d5ra09347c": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d38a/12766267/d32cf3ec9514/d5ra09347c-ga.jpg",
+      "kind": "正文插图",
+      "caption": "Illustration of PPP@RAP NPs preparation process and theranostics.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12766267/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1039/d5nh00297d": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6bef/12599296/bbd1e0501bec/d5nh00297d-ga.jpg",
+      "kind": "正文插图",
+      "caption": "Hollow core polydopamine nanoparticles are used for encapsulation and ultrasound-aided release of a potent chemotherapeutic drug.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12599296/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1038/s41467-025-66976-2": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f364/12783111/26c9c075f3d2/41467_2025_66976_Fig1_HTML.jpg",
+      "kind": "正文插图",
+      "caption": "Fig. 1 US-triggered mechanical and oxidative force activated STING, TLR9 and NLRP3 pathways in APCs in vitro. a  Schematic illustration showing US-triggered mechanical force stimulated innate immune activation in DCs.  b  The intracellular Ca 2+  concentration of DC2.4 cells upon US stimulation ( n  = 3 independent experiments).  c  Representative CLSM images to show the intracellular Ca 2+  concentration of DC2.4 cells after indicated power density of US stimulation ( n  = 3 independent experiments). Scale bar = 10 μm.  d  The intracellular Ca 2+  concentration of DC2.4 cells at indicated time points after US stimulation ( n  = 3 independent experiments).  e  The intracellular Ca 2+  concentration of DC2.4 cells after US stimulation with or without the addition of Dooku-1 ( n   = 3 independent experiments).  f  Western blot assay of US-triggered NLRP3 activation in DC2.4 cells or RAW264.7 cells ( n  = 3 independent experiments).  g  Heat-map of US-triggered IL-1β secretion in BMDCs ( n  = 3 independent experiments).  h  Heat-map of US-triggered active caspase-1 release in BMDCs ( n  = 3 independent experiments).  i  US-triggered active caspase-1 release in BMDCs with or without th",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12783111/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00"
     }
   },
   "attempts": {
@@ -147,6 +1902,878 @@
     },
     "MED:42912922": {
       "checkedAt": "2026-12-09T02:59:55.786903+00:00",
+      "status": "found"
+    },
+    "MED:42630645": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42653189": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:42706318": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:42865272": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:42627710": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42569311": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42443210": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:42420316": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:42979438": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42410413": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42397263": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42483832": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42510433": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42372135": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42340860": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42370304": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42288482": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42349954": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42177189": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42163840": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42127191": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42121024": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42080359": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42144923": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41206700": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42206223": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42047683": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42031168": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42037767": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42294036": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:41989202": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41984518": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41980224": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42040488": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42446406": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41820804": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:41885601": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41879844": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42657203": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41873850": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:41939304": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:41834353": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42948735": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41885204": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41823588": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41757712": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41757308": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41723125": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41719395": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:41705832": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:41688439": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:41684198": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41667655": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41656767": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41641874": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41640095": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:41816912": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41734935": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41558005": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41548873": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41543268": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41535472": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41525416": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42752876": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42696299": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42658818": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42273206": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41971527": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41924126": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41160884": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41436063": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41423872": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42064605": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41477210": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41388880": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41387094": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42767999": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42626107": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42621778": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42749710": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42652212": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42653192": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42556726": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42619113": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42438180": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42604089": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42536700": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42533122": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42928316": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42477336": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42548581": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42448719": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:42426422": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42405165": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42464761": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42321221": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:42376006": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:42132839": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42237181": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:42258531": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42273291": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:42190010": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42238519": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42255645": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42124363": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42196245": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42109264": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42205537": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42107642": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42092962": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:42281398": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:42234581": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:42121498": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41980963": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41974833": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42006857": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41933419": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41926714": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42029536": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:41915862": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42326856": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42022779": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41903118": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41873769": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41872847": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41870126": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41854164": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41883853": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41773291": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41837643": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41901428": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41903464": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41808135": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41778915": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41873764": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41799695": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41756727": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41730108": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41714621": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41688052": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41667510": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41614400": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41588261": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41768769": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41565820": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41537603": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42828741": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42685240": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42402021": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42275072": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42223509": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41551743": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41460065": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41451513": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42846454": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41413390": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41413244": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42469205": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42511621": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42442504": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42430107": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42451726": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42237901": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42374346": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42449970": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42277303": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42256461": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42240636": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42339993": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42135574": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42238545": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41996192": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41981106": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41961299": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41927882": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42028911": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41977286": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41971552": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41872407": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41839699": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41878008": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41792128": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41748636": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41673757": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41750276": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41427655": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41359034": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41413040": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41406463": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42514933": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42699741": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42418660": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42407381": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42380984": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42321235": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42185897": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42157704": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:42127030": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42118934": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42007036": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42145977": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41958636": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41875121": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41858173": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42052437": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41815866": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41747354": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41752151": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41691418": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:42529570": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41645221": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41656526": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41704299": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41565770": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41565663": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41496825": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41212038": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
+      "status": "found"
+    },
+    "MED:41402324": {
+      "checkedAt": "2026-12-12T17:13:44.601629+00:00",
       "status": "found"
     }
   }
