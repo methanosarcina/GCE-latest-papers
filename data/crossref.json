@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-12-12T16:57:43.798220+00:00",
+  "updated": "2026-12-13T16:03:11.041191+00:00",
   "topics": {
     "gce-core": {
-      "lastAttempt": "2026-12-12T16:57:43.798220+00:00",
-      "fromDate": "2025-12-12",
-      "lastSuccess": "2026-12-12T16:57:43.798220+00:00",
+      "lastAttempt": "2026-12-13T16:03:11.041191+00:00",
+      "fromDate": "2025-12-13",
+      "lastSuccess": "2026-12-13T16:03:11.041191+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -12670,7 +12670,7 @@
               "fullName": "Terry K. Smith"
             }
           ],
-          "year": "2026",
+          "year": "2027",
           "oa": false,
           "pmcid": "",
           "license": "",
@@ -12683,10 +12683,10 @@
           "topics": [
             "gce-core"
           ],
-          "publicationDate": "2026",
+          "publicationDate": "2027",
           "datePrecision": "year",
           "dateSource": "online",
-          "onlinePublicationDate": "2026",
+          "onlinePublicationDate": "2027",
           "printPublicationDate": "",
           "categories": {
             "type": [
@@ -12852,9 +12852,9 @@
       ]
     },
     "directed-evolution": {
-      "lastAttempt": "2026-12-12T16:57:43.798220+00:00",
-      "fromDate": "2025-12-12",
-      "lastSuccess": "2026-12-12T16:57:43.798220+00:00",
+      "lastAttempt": "2026-12-13T16:03:11.041191+00:00",
+      "fromDate": "2025-12-13",
+      "lastSuccess": "2026-12-13T16:03:11.041191+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -12928,6 +12928,15 @@
             "application": [
               "imaging"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/06b8/13226126/6d21fe59db96/gr1.jpg",
+            "kind": "正文插图",
+            "caption": "Fig. 1 Schematic overview of heme biosynthesis pathways. Heme biosynthesis initiates with the formation of 5-ALA, which is synthesized either via the C4 pathway from succinyl-CoA and glycine or via the C5 pathway from glutamate. 5-ALA is subsequently converted into UPG III, a central branch-point intermediate in tetrapyrrole biosynthesis. Downstream of UPG III, heme can be synthesized through three alternative routes: the CPD, PPD, and SHD pathways. In the CPD pathway (highlighted), UPG III is sequentially converted to coproporphyrinogen III, coproporphyrin III, coproheme III, and finally heme via the enzymes HemE/UroD, HemY/CgoX, HemH/CpfC, and HemQ/ChdC. The PPD and SHD pathways are shown for comparison.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13226126/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -14944,6 +14953,15 @@
             "nature": [],
             "innovation-de": [],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b527/13644496/245c78262965/gr1.webp",
+            "kind": "正文插图",
+            "caption": "Fig. 1 The central dogma–guided framework for intracellular gene diversification in cellulo continuous directed evolution systems.  (a) Traditional directed evolution workflow: iterative construction of mutant libraries, transformation into host cells, selection for functional mutations, and library regeneration. (b) In cellulo continuous directed evolution workflow: mutagenesis and selection occur simultaneously in host cells or viruses, streamlining the process. (c) Four deoxyribonucleotides, with their base names labeled, and their possible mutations categorized as base transitions or transversions. (d) A representative plot illustrating mutation spectrum data, showing the relative frequencies of different substitution types. (e) The central dogma of molecular biology, highlighting the primary enzymes (e.g., polymerases, reverse transcriptase) and identifying the three genetic information “loops” (loop1: DNA → DNA→ DNA, loop2: DNA → RNA → DNA, loop3: RNA → RNA→ RNA). Fig 1 dummy alt text",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13644496/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -14994,7 +15012,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 12,
+          "citations": 13,
           "url": "https://doi.org/10.1126/science.aee1792",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1126/science.aee1792",
@@ -15275,7 +15293,7 @@
             "doi": "10.1038/s41589-026-02313-y",
             "evidence": "Image inside publisher abstract section",
             "publisherLabel": "Image inside publisher abstract section",
-            "checkedAt": "2026-12-10T03:03:19.875052+00:00"
+            "checkedAt": "2026-12-12T17:29:27.967031+00:00"
           },
           "fallbackFigure": {
             "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0dad/13787997/31a3a06f681c/41589_2026_2313_Figa_HTML.webp",
@@ -15854,6 +15872,15 @@
             "nature": [],
             "innovation-de": [],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/48e2/12830623/7d478a0e050d/41467_2025_67652_Fig1_HTML.jpg",
+            "kind": "正文插图",
+            "caption": "Fig. 1 Evolution of the 10–92 TNA polymerase. a  Schematic representation of a TNA polymerase (TNAP) copying DNA into TNA by adding tNTPs to a growing primer.  b  A hypothetical fitness landscape conceptualizing the path taken from a family of natural DNAPs to a highly evolved TNAP.  c  TNAP generations are color-coded relative to Kod DNAP. Mutations are counted and spatially mapped onto the structure of Kod DNAP (PDB: 5OMF) with the DNA duplex shown in black.  d  Biochemical analysis of successive generations of TNAPs from Kod-RSGA to 10–92. Quantitative scatter plots display the values observed for catalysis, fidelity, and thermal stability. Source data are provided in Supplementary Fig.  6  (fidelity) and additional  Source data  files (kinetics and thermostability).",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12830623/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -16087,6 +16114,15 @@
             "application": [
               "protein-function"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c07d/12865149/712a1fd58c8f/ANIE-65-e24718-g005.jpg",
+            "kind": "摘要图",
+            "caption": "Nonheme Fe enzyme isopenicillin N synthase was reprogrammed and evolved as an efficient nitrogen migratase IPNS Nim , converting diverse azanyl esters to valuable  l ‐arylglycines with up to 16 000 TTN and 97:3 e.r. IPNS Nim  and ACCO Nim  allowed enantiodivergent preparation of both  l ‐ and  d ‐arylglycines. Mechanistic studies revealed a change in the rate‐determining step and H atom transfer enantioselectivity for these nonheme enzymes.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12834331/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -16156,6 +16192,15 @@
             "application": [
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4467/12887611/87e633dd15fc/ANIE-65-e19027-g003.jpg",
+            "kind": "摘要图",
+            "caption": "Nonviral neo‐nucleocapsids developed from a repurposed bacterial protein cage, and macrocyclic peptide pharmacophores via protein‐protein ligation, bacteria‐based directed evolution, lasso‐grafting, and mammalian cell‐based directed evolution enabled cell specific RNA delivery.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12887611/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -16380,6 +16425,18 @@
             "nature": [],
             "innovation-de": [],
             "application": []
+          },
+          "figure": {
+            "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41589-025-02128-3/MediaObjects/41589_2025_2128_Figa_HTML.png",
+            "kind": "摘要图",
+            "caption": "出版社原文摘要配图。",
+            "source": "https://www.nature.com/articles/s41589-025-02128-3",
+            "provider": "publisher",
+            "match": "exact-doi",
+            "doi": "10.1038/s41589-025-02128-3",
+            "evidence": "Image inside publisher abstract section",
+            "publisherLabel": "Image inside publisher abstract section",
+            "checkedAt": "2026-12-12T17:29:27.967031+00:00"
           }
         },
         {
@@ -16548,6 +16605,15 @@
             "application": [
               "imaging"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/70c6/12947558/6033aaac4357/oc5c01746_0007.jpg",
+            "kind": "摘要图",
+            "caption": "",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12947558/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -16708,6 +16774,15 @@
               "new-screening"
             ],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/10aa/12932865/af35e1afaf6b/research.1172.fig.001.jpg",
+            "kind": "正文插图",
+            "caption": "Fig. 1. Directed evolution of T7 RNAP using an aptamer-based FADS platform. (A) A T7 RNAP variant with reduced dsRNA by-products and enhanced catalytic efficiency was obtained through 4 rounds of evolution. (B) Principle of the Ab-FADS platform. A single  E. coli  cell expressing a T7 RNAP variant and the T-STAR detection system is co-encapsulated in a water-in-oil droplet. The DNA template contains a T7 promoter and a tandem iSpinach RNA aptamer. During in vitro transcription, only full-length transcripts bind DFHBI, producing a fluorescent signal directly proportional to enzyme activity. (C) Different types of mRNAs are synthesized using the M30 variant and either transfected into human cells or injected into mice to evaluate protein expression levels and immunogenicity.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12932865/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -16922,6 +16997,32 @@
             ],
             "innovation-de": [],
             "application": []
+          },
+          "figure": {
+            "url": "assets/publisher/2ca6e8d13075efa9215d7b2832ad0526.jpg",
+            "kind": "摘要图",
+            "provider": "pmc-cloud",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12954488/",
+            "doi": "10.1039/d5cc06861d",
+            "pmcid": "PMC12954488",
+            "match": "exact-doi-and-pmcid",
+            "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+            "license": "CC BY",
+            "datasetVersion": 1,
+            "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+            "storage": "local",
+            "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12954488.1/d5cc06861d-ga.jpg",
+            "sha256": "2ca6e8d13075efa9215d7b2832ad0526c0a175031d6e4fcf75886fa8fc19c8cd",
+            "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+          },
+          "fallbackFigure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e257/12954488/f3f4c1224c41/d5cc06861d-ga.jpg",
+            "kind": "正文插图",
+            "caption": "DuoSelect is a yeast surface display platform for rapid isolation of chemically gated protein switches. It integrates positive and negative selection in one round by two-color fluorescence readout, enriching high signal-to-background variants.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12954488/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -16997,6 +17098,15 @@
             "nature": [],
             "innovation-de": [],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9878/12966690/42319108d786/ga1.jpg",
+            "kind": "摘要图",
+            "caption": "Graphical abstract Image 1",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12966690/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -17116,6 +17226,15 @@
             "application": [
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b90c/13041316/ac3de67b4e74/aac.01635-25.f001.jpg",
+            "kind": "正文插图",
+            "caption": "Fig 1 Stepwise evolution of  A. fumigatus  under increasing VRC concentrations generates resistant strains. ( A ) Schematic representation of the stepwise evolution protocol. ( B ) Serial dilution assays of independently evolved VRC-resistant strains (A20, B29, C12, and D12) derived from the  akuB KU80-  wild-type background under increasing VRC concentrations. The numeral denotes the total number of passages. Control strain Cont.29 represents  akuB KU80-  passaged 29 times without drug. ( C ) Serial dilution assays of independently evolved VRC-resistant strains (A3, B12, C30, and D2) derived from the  Δcyp51A  background under increasing VRC concentrations. Control strain Cont.30 represents  Δcyp51A  passaged 30 times without drug. Serial dilution assays showing stepwise evolution of A. fumigatus strains developing resistance to voriconazole. Evolved strains from akuBKU80 wildtype and cyp51a deletion backgrounds show enhanced growth compared to controls without drug exposure.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13041316/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -17273,6 +17392,32 @@
             "nature": [],
             "innovation-de": [],
             "application": []
+          },
+          "figure": {
+            "url": "assets/publisher/ca52f2dfa3d8e1b5163a45da389bda73.jpg",
+            "kind": "摘要图",
+            "provider": "pmc-cloud",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13010360/",
+            "doi": "10.1039/d5sc08010j",
+            "pmcid": "PMC13010360",
+            "match": "exact-doi-and-pmcid",
+            "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+            "license": "CC BY",
+            "datasetVersion": 2,
+            "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+            "storage": "local",
+            "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13010360.2/d5sc08010j-ga.jpg",
+            "sha256": "ca52f2dfa3d8e1b5163a45da389bda739027d3275d61b846f23caf13d7308078",
+            "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+          },
+          "fallbackFigure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d917/13189185/10a8bae9f1ac/d5sc08010j-ga.jpg",
+            "kind": "正文插图",
+            "caption": "A combined approach of AI-guided protein redesign and directed evolution yields enantioselective PhotoLanZymes for cerium-dependent photocatalytic C–C bond cleavage.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13010360/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -17437,6 +17582,15 @@
               "stability"
             ],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a879/13110763/896699d326c7/ANIE-65-e25215-g004.jpg",
+            "kind": "摘要图",
+            "caption": "Here, we show that well studied PET hydrolases can be re‐engineered via directed evolution to deconstruct alternative aromatic‐containing commodity polymers. Introduction of only three mutations into LCC ICCG  was sufficient to generate an efficient polycarbonate hydrolase with high operational stability that can fully depolymerize a polycarbonate sample within 6 h at 75°C.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13110763/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -17592,6 +17746,15 @@
             ],
             "innovation-de": [],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c78f/13432309/a8ecde6fe2ab/FEB4-16-1452-g003.jpg",
+            "kind": "摘要图",
+            "caption": "An unpurified cell‐free protein synthesis (CFPS) platform enables rapid functional screening of staphylokinase variants. Direct plasminogen‐activation assays performed in microplate format provide real‐time activity readouts, allowing rapid identification and ranking of variants with improved or reduced fibrinolytic activity without protein purification. Created in BioRender. Tomkova, M. (2026)  https://BioRender.com/gkupf0w .",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13398934/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -17658,6 +17821,15 @@
               "therapeutics",
               "basic-tools"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/fbb0/13252616/937aa7ae5e16/ADVS-13-e75012-g004.jpg",
+            "kind": "正文插图",
+            "caption": "FIGURE 1 Directed evolution on APEX2, identifying  L242F APEX2 mutant with higher Btn‐An labeling activity. (A) Scheme showing APEX2‐based proximity‐dependent proteome labeling. (B) Chemical structures of the active aromatic substrates used in this work. (C) Scheme of yeast surface display‐based APEX2 evolution with the Btn‐An probe. (D) FACS analysis comparing the Btn‐An labeling intensity for APEX2 variants. (E) A zoom‐in view of soybean APX structure (PDB ID: 1V0H) with mutation sites in APEX2 and  L242F APEX2. (F) Sequence homology comparison of APX in various species, yeast CcP, and HRP.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13252616/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -17911,6 +18083,15 @@
             "application": [
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0b22/13252646/1c4d8d1115e2/ADVS-13-e15425-g008.jpg",
+            "kind": "摘要图",
+            "caption": "This study presents the de novo design and directed evolution of a mirror‐image D‐protein inhibitor targeting human interleukin‐4 (IL‐4). The engineered molecule exhibits nanomolar binding affinity for IL‐4 and effectively inhibits IL‐4–mediated signaling. Its remarkable resistance to proteolytic degradation and thermal denaturation underscores the therapeutic potential of abiotic D‐proteins in the treatment of immune‐mediated diseases.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13252646/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -18115,6 +18296,15 @@
             "application": [
               "protein-function"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/64f9/13079736/95b7fa4f8247/41467_2026_71717_Fig1_HTML.jpg",
+            "kind": "正文插图",
+            "caption": "Fig. 1 Conceptual framework and workflow for the phage-assisted evolution of stimulus-responsive allosteric protein switches with POGO-PANCE. A  Schematic of natural evolution of light-responsive proteins through domain recombination and mutation under alternating selective pressures such as day–night cycles. Such environmental cues drive the emergence of allosteric regulation by favoring variants with input-responsive activity.  B  Circadian selection imposes alternating fitness constraints on a dual-state protein, shaping evolution across fluctuating environmental conditions.  C  Engineered phage-assisted selection system towards dual-state regulation. A selection phage (SP) encodes an allosteric switch that regulates  gIII  expression. In the positive selection circuit, switch activation induces  gIII  expression, enabling phage propagation. In the negative selection circuit, inappropriate activation triggers expression of a dominant-negative  gIII  ( gIII-Neg ) variant, suppressing phage infectivity.  D  Overview of staged POGO-PANCE regime: a selection phage (SP) library is diversified, then iteratively subjected to alternating negative and positive selection under opposing en",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13079736/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -18409,6 +18599,15 @@
             "application": [
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f74d/13202179/6aa238572999/fmolb-13-1656006-g001.jpg",
+            "kind": "正文插图",
+            "caption": "FIGURE 1 Scheme of viral passaging. VSVΔ51M was used to infect two cancer cell lines, B16F10 and LLC1, at an MOI of 0.1following Passage 1 (P1), was used to infect the next passage. The resultant four viruses after P10 and P30 were referred to as VSV-P10-LLC1, VSV-P10-B16F10, VSV-P30-LLC1, and VSV-P30-B16F10 throughout the study. Illustration showing experimental design where B16F10 or LLC1 cells are infected with VSVΔ51 virus at MOI 0.1, then sequentially passaged in culture dishes at 24-hour intervals through passages P1, P2, P10, and P30, followed by sequencing and chromatogram analysis.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13202179/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -18468,6 +18667,15 @@
               "stability"
             ],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b8f5/13399097/155dbe1112b1/FEB4-9999-0-g005.jpg",
+            "kind": "摘要图",
+            "caption": "An iterative cycle of data‐driven enzyme optimization comprising four stages: genetic diversification of a template enzyme, expression of protein variants, high‐throughput evaluation, and machine‐learning‐guided redesign of the next variant library. This closed‐loop framework reflects the trajectory of modern directed evolution toward predictive, automated, and industrially translatable workflows. Created in BioRender. Tomkova, M. (2026)  https://BioRender.com/p4g9d79 .",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13399097/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -18635,6 +18843,23 @@
               "activity"
             ],
             "application": []
+          },
+          "figure": {
+            "url": "assets/publisher/219de194bd35ec4625bc1757873789de.jpg",
+            "kind": "摘要图",
+            "provider": "pmc-cloud",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13231165/",
+            "doi": "10.1093/nar/gkag517",
+            "pmcid": "PMC13231165",
+            "match": "exact-doi-and-pmcid",
+            "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+            "license": "CC BY",
+            "datasetVersion": 1,
+            "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+            "storage": "local",
+            "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13231165.1/gkag517figgra1.jpg",
+            "sha256": "219de194bd35ec4625bc1757873789de25e017afecfb77aa3804d9fb0e441ec3",
+            "checkedAt": "2026-12-12T17:34:24.507137+00:00"
           }
         },
         {
@@ -18687,6 +18912,32 @@
             "nature": [],
             "innovation-de": [],
             "application": []
+          },
+          "figure": {
+            "url": "assets/publisher/a116b09bb7d85746ce901b3eede3ef3e.jpg",
+            "kind": "摘要图",
+            "provider": "pmc-cloud",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13170745/",
+            "doi": "10.1039/d5cs01387a",
+            "pmcid": "PMC13170745",
+            "match": "exact-doi-and-pmcid",
+            "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+            "license": "CC BY",
+            "datasetVersion": 1,
+            "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+            "storage": "local",
+            "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13170745.1/d5cs01387a-ga.jpg",
+            "sha256": "a116b09bb7d85746ce901b3eede3ef3ed7847edb2984301e7adf73bf61728b74",
+            "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+          },
+          "fallbackFigure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5de3/13170745/aac222a90d18/d5cs01387a-ga.jpg",
+            "kind": "正文插图",
+            "caption": "Rugged protein fitness landscapes can be learned from sparse sequence–activity data. Machine learning plus extreme-value theory can guide directed evolution toward rarer, higher-activity variants.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13170745/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -19068,6 +19319,15 @@
               "protein-function",
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/84c3/13229225/4ec70c4edc90/pnas.2520561123fig01.jpg",
+            "kind": "正文插图",
+            "caption": "Fig. 1. DENet leverages DE trajectories to reconstruct high-resolution protein fitness landscape. ( A ) Comparison of inferred protein fitness landscapes from the model using DMS data, MLDE, and the model using high-throughput DE trajectory data. Typical data used by these models are illustrated. ( B ) Model architecture of DENet, illustrating the modules that integrate information from different modalities. ( C ) High-resolution landscape inferred from DENet can empower a wide panel of applications, greatly facilitating the understanding and engineering of complex, multimutation protein variants. Three-panel figure: A) Protein fitness landscape modeling, B) DENet model architecture, and C) Downstream applications of DENet.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13229225/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -19161,6 +19421,15 @@
             "application": [
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/bd24/13245734/46d8f665c7aa/gzag012f1.jpg",
+            "kind": "正文插图",
+            "caption": "Figure 1 mRNA display of cyclic peptides against SARS-CoV-2 spike protein. (a) Total number of reads and sequence frequency after each round of selection. Peptides with D- and L-Tyr initiators are separated by color, maintained throughout the figure. (b) Correlation of sequence frequencies between consecutive rounds of selection. The R 2  and P-value are shown for a linear fit. The overlap between rounds is calculated as sequences shared/total unique. (c) Heatmap of positional frequencies for each amino acid. (d) Plot of top 100 most frequent sequences as line plots by biophysical property. The dashed line is the positional average and the envelope is the position standard deviation. (e) UMAP display of sequences over the course of selection. All encountered sequences are in grey, while sequences present in the current round are colored and have point sizes scaled by frequency. Graphs and plots depicting progression, enriched sequence patterns, and sequence space distribution of peptides during selection from rounds 2 to 6 in the SARS-CoV-2 spike campaign.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13245734/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -19252,6 +19521,15 @@
               "therapeutics",
               "basic-tools"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7e79/13284772/ccf857104e0c/gzag013f1.jpg",
+            "kind": "正文插图",
+            "caption": "Figure 1 (A) Conceptual overview of the affibody molecule with the locations of randomized positions marked along with their assigned mutation frequencies in our affinity maturation library. (B) the principle of adhesin involved in diffuse adherence I (AIDA-I)-mediated  E. coli  display. An albumin binding domain (ABD 035 ) ( Jonsson  et al. , 2008 ) is used for expression normalisation through binding to fluorescently labelled human serum albumin. N-terminally of this, the affibody molecule is displayed available for binding to target molecules fluorescently labelled through the biotin-streptavidin interaction. This dual fluorophore setup renders affibody clones sortable through FACS based on the quotient between the signals. Structures generated using AlphaFold 3 ( Abramson  et al. , 2024 ). (C) the result of an  E. coli  display-mediated alanine scan of Z CAM241 . Results are the average of triplicate experiments. (D) the predicted frequency of different numbers of mutations per affibody resulting from our affinity maturation library design, calculated as the sum of three independent binomial distributions. For image description, please refer to the figure legend and surrounding",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13284772/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -19455,7 +19733,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 2,
+          "citations": 3,
           "url": "https://doi.org/10.1002/1873-3468.70400",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1002/1873-3468.70400",
@@ -19559,6 +19837,15 @@
               "protein-function",
               "basic-tools"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/fab2/13336630/8d5ca8ce1801/gzag014f1.jpg",
+            "kind": "正文插图",
+            "caption": "Figure 1 mCherry variants. Crystal structures of monomeric RFPs mRouge (PDB: 3NED) ( Chica et al., 2010 ), mRojoA (PDB: 3NEZ) ( Chica et al., 2010 ), mPlum-E16P (PDB: 4H3L) ( Moore et al., 2012 ), and mScarlet (PDB: 5LK4) ( Bindels et al., 2016 ) are shown as ribbon diagrams. Mutations relative to mCherry are shown as spheres, chromophores as sticks, and N- and C-termini are labeled. For image description, please refer to the figure legend and surrounding text.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13336630/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -19898,6 +20185,15 @@
               "imaging",
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9516/13429609/b88773e510c6/fbioe-14-1866928-g001.jpg",
+            "kind": "正文插图",
+            "caption": "FIGURE 1 Schematic overview of chlorotoxin based megalibrary design.  (A)  Structure of chlorotoxin (CTX), shown in backbone representation (PDB accession number: 6ATW). Blue, orange and green coloring mark the artificial segment design for miniprotein library assembly.  (B)  Combinatorial library design of CTX homologues. 28 unique native toxin peptide sequences belonging to the same scaffold family were chosen for library design (for additional information, see  Supplementary Table 1 ). Based on homology considerations, the amino acid (aa) sequence of CTX and its homologues were divided into three segments (marked with blue, orange and green for segment A, B and C, respectively). Segments were linked by sharing nucleotide codes for the third and sixth cysteine, highlighted with grey in the CTX aa sequence. Each segment was further divided into two subsegments, which were combined to create 121, 94, and 121 unique segments for A, B and C, respectively, yielding a phage library with a diversity of 1,376,254. Disulfide pattern is indicated, and the numbering of the cysteine residues is also highlighted in the aa sequence of CTX. Panel A shows two ribbon diagrams of a protein structu",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13429609/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -20638,6 +20934,15 @@
               "substrate-scope"
             ],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4422/13594109/94400419a201/41467_2026_76922_Fig1_HTML.webp",
+            "kind": "正文插图",
+            "caption": "Fig. 1 Nucleophilic aromatic substitutions (S N Ar). a  S N Ar reactions involve the coupling of aromatic electrophiles with diverse nucleophilic coupling partners.  b  Examples of stereoselective S N Ar reactions using chiral organocatalysts.  c  Our previous work reported an engineered enzyme, S N Ar1.3, for efficient and selective S N Ar chemistry that constructs products containing all-carbon quaternary centers. Structural and mechanistic analysis of S N Ar1.3 revealed several active site features, including a catalytic Arg124 residue for nucleophile activation and positioning, and a halide binding site. This work describes the engineering of an enantiocomplementary S N Arase, eS N Ar1.3, which has distinctive catalytic features compared with S N Ar1.3.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13594109/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -20777,6 +21082,15 @@
             "application": [
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ebf2/13561416/c8ea486485a4/gzag025f1.webp",
+            "kind": "正文插图",
+            "caption": "Figure 1 Discovery and directed evolution identifies βαββ miniproteins with IRA-specific binding. A) Four frameworks were diversified at eight distinct paratopes to generate the initial βαββ library. Framework 1–4 parent sequences are shown in the table and the diversified sites corresponding to each paratope are shown as X’s. Sites identical to the parent sequence are shown as dots. The loop paratope (scarlet, top), α helix paratope (teal, middle), and an example β sheet paratope, β ABC11 (gold, bottom) are shown as spheres on the framework 1 backbone (gray), which was computed  via  AlphaFold3 ( Abramson et al. 2024 ). B) IRA MACS selection. Anti-mCherry coated magnetic beads were incubated with solubilized IRA-mCherry cell lysate prior to selections with yeast displaying βαββ libraries. Following three consecutive selections, yeast exhibited increased binding to IRA-mCherry relative to bare beads or mCherry. C) Competitive FACS selection. Yeast displaying enriched βαββ populations were incubated with a mixture of solubilized HEK IRA-mCherry and HEK IRB-GFP cell lysate, followed by FACS to enrich variants with a high mCherry:GFP ratio indicating preferential IRA binding. mCherry ",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13557182/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -20862,6 +21176,15 @@
             ],
             "innovation-de": [],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/28f1/13654297/d34766661676/gzag028f1.webp",
+            "kind": "正文插图",
+            "caption": "Figure 1 \n Overview of click display biopanning. (A)  Schematic of click-displayed protein-cDNA complex.  (B)  Overview of click display biopanning procedure. Both target-specific and non-specific binders are associated with the streptavidin beads and can be amplified  via  bead-PCR. A selective elution procedure that elutes only target-specific binders from the beads should significantly improve the biopanning efficiency.  (C)  Schematic of the three types of protein-cDNA complexes in a click display candidate library. Images were generated using BioRender. For image description, please refer to the figure legend and surrounding text.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13654297/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -20942,10 +21265,10 @@
       ]
     },
     "enzyme-engineering": {
-      "lastAttempt": "2026-12-12T16:57:43.798220+00:00",
-      "fromDate": "2025-12-12",
+      "lastAttempt": "2026-12-13T16:03:11.041191+00:00",
+      "fromDate": "2025-12-13",
       "status": "ok",
-      "lastSuccess": "2026-12-12T16:57:43.798220+00:00",
+      "lastSuccess": "2026-12-13T16:03:11.041191+00:00",
       "toDate": "2026-09-30",
       "papers": [
         {
@@ -25480,9 +25803,9 @@
       ]
     },
     "ultrasound-prodrug": {
-      "lastAttempt": "2026-12-12T16:57:43.798220+00:00",
-      "fromDate": "2025-12-12",
-      "lastSuccess": "2026-12-12T16:57:43.798220+00:00",
+      "lastAttempt": "2026-12-13T16:03:11.041191+00:00",
+      "fromDate": "2025-12-13",
+      "lastSuccess": "2026-12-13T16:03:11.041191+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -28775,6 +29098,15 @@
             "application": [
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7aa6/12835067/d7a1296e6e71/41598_2025_33422_Fig1_HTML.jpg",
+            "kind": "正文插图",
+            "caption": "Fig. 1 Schematic representation of US-mediated drug delivery using gH625-tagged Pre-PGS nanodroplets.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12835067/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -29096,6 +29428,15 @@
             "application": [
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9b2a/12907047/0e848355430d/ga1.jpg",
+            "kind": "摘要图",
+            "caption": "Graphical abstract A US-activated carrier-free nanoprodrug containing PBSN38 and CUR is constructed to enhance tumor-targeted chemo-immunotherapy by amplifying cGAS–-TING pathway signals. Besides avoiding the negative side effects of the distribution of off-target chemotherapeutic drugs, PBSN38-CUR integrated DNA damage generation from activated SN38 and US-triggers Ca 2+  overload from CUR, promoting  in situ  dsDNA accumulation for improved therapeutic effect against 4T1 tumors. Image 1",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12907047/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -29281,6 +29622,15 @@
             "application": [
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/27da/12964811/e252fb0fbcb1/12951_2026_4113_Figa_HTML.jpg",
+            "kind": "正文插图",
+            "caption": "Scheme 1 Schematic illustration of the biosynthetic, self-adjuvanted  in situ  cancer vaccine based on GM-CSF-engineered OMVs. ( a ) Genetically engineered bacteria biosynthesize GM-CSF–loaded OMVs, which are subsequently fused with pH/ultrasound-responsive, Ce6-loaded liposomes to form hybrid nanovesicles (OMVs GM -Lip@Ce6). ( b ) Mechanism: After systemic administration, OMVs GM -Lip@Ce6 preferentially accumulate in tumors and undergo disassembly in the acidic TME, enabling localized release of biosynthetic GM-CSF to recruit, differentiate, and mature DCs. Upon brief ultrasound irradiation, Ce6 generates ROS to induce ICD, thereby releasing tumor-specific antigens and DAMPs. This platform enhances DC activation and migration to draining lymph nodes, leading to efficient cross-priming of tumor-specific CD8⁺ T cells, remodeling the TME, and potentiating immune checkpoint blockade. BioRender was used to create the figure",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12964811/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -29391,6 +29741,15 @@
             "application": [
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/aacf/12940702/9b048d9ecf3b/ijms-27-02016-g001.jpg",
+            "kind": "正文插图",
+            "caption": "Figure 1 Schematic illustration of the synthesis ( A ), TEM image ( B ), HRTEM image ( C ) and XRD ( D ) of Ca 19 Cu 2 (PO 4 ) 14  nanomaterials.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12940702/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -29719,7 +30078,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 13,
+          "citations": 14,
           "url": "https://doi.org/10.1021/jacs.6c00735",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/jacs.6c00735",
@@ -29828,6 +30187,15 @@
             "application": [
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c426/12972571/f53ddd131c7c/ga1.jpg",
+            "kind": "摘要图",
+            "caption": "Graphical abstract Image 1",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12972571/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -29896,6 +30264,15 @@
             "application": [
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6994/13112048/5425183f216f/be5c00185_0018.jpg",
+            "kind": "摘要图",
+            "caption": "",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13112048/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -30084,6 +30461,15 @@
             "application": [
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4859/13012480/988fce819d24/pone.0345161.g001.jpg",
+            "kind": "正文插图",
+            "caption": "Fig 1 LA-conjugation reaction. Illustration showing the functionalization or conjugation reaction steps for DSPE-PEG-NH 2  conjugation with Lactobionic acid (LA).",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13012480/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -30167,6 +30553,15 @@
             "application": [
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f4de/13057483/96def2466c1e/fchem-14-1804709-g001.jpg",
+            "kind": "正文插图",
+            "caption": "FIGURE 1 Schematic illustration showed that the DXM/UOX@MPs were fabricated using microfluidic technology and can be responsive to the hyperthermia caused by ultrasound, realizing controlled release of UOX and sustained release of DXM. By intra-articular injecting DXM/UOX@MPs accompanied with ultrasound treatment, uric acid crystals can be dissolved and the inflammation can be suppressed. Scientific illustration showing the preparation and intra-articular injection of DXM/UOX@MP microparticles for gout treatment in a mouse model. Diagram depicts UV-assisted encapsulation, acoustic thermal-controlled drug release, uric acid crystal dissolution, and inflammatory cytokine reduction, promoting joint recovery. Key components are Alg, UOX, NIPAM, and DXM.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13057483/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -30306,6 +30701,15 @@
             "application": [
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5271/13084060/d1331020c526/bmr.0354.fig.001.jpg",
+            "kind": "正文插图",
+            "caption": "Fig. 1. Schematic of FUS-triggered burst release and bacterial enrichment for enhanced tumor therapy. (A) FUS generates acoustic pressure fields, inducing both an acoustic radiation force gradient (from regions of high to low potential energy) and a forward-directed scattering force. These forces push bacteria away from the FUS focal zone.  w 0  denotes the beam width at the focal point. (B and C) Simulation results showing the spatial distribution of acoustic pressure (B) and potential energy (C) calculated based on Gor’kov theory. The highest energy density is localized at the focal zone, enabling the directional control of bacterial positioning. (D) Conceptual workflow showing bacterial circulation, FUS-induced bacterial manipulation and sonopermeation, and enhanced therapeutic enrichment at the tumor site. (E) Mechanism of FUS-triggered burst release. FUS induces oscillation and collapse GVs within engineered bacteria, generating shock waves that lyse bacteria and release TRAIL.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13084060/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -30744,6 +31148,15 @@
               "application"
             ],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2d5a/13237777/6e146d6b343f/nl6c01324_0008.jpg",
+            "kind": "摘要图",
+            "caption": "",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13237777/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -30917,6 +31330,12 @@
               "imaging",
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6db0/13187755/202f0676cab2/BJR-2025-0459.R2-galleyfig1.jpg",
+            "kind": "正文插图",
+            "caption": "Fig. 1 The therapeutic approach advanced in this study, integrating Ultrasound-targeted microbubble destruction (UTMD) with voriconazole-loaded microbubbles. DSPC, 1,2-distearoyl-sn-glycero-3-phosphocholine; DSPE-PEG2000, 1,2-distearoyl-sn-glycero-3-phosphoethanolamine-N-[methoxy(polyethylene glycol)-2000]; VRC, voriconazole. Schematic showing a Candida albicans biofilm resisting free drug, followed by liposome formation, improved penetration into the biofilm, ultrasound-triggered drug release, and final disruption of the biofilm with fungal cell death. The figure illustrates a step‑by‑step treatment strategy against a Candida albicans biofilm. Initially, the biofilm contains yeast, hyphal, and pseudohyphal cells that limit the effectiveness of free voriconazole due to biofilm‑mediated resistance. Lipid components are then combined by thin‑film hydration to form drug‑loaded liposomes, which penetrate more effectively into the biofilm matrix. Application of ultrasound‑targeted microbubble destruction triggers drug release within the biofilm. This process damages the biofilm structure, resulting in disruption of the biofilm and conversion of live fungal cells into nonviable cells.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13187755/"
           }
         },
         {
@@ -31401,6 +31820,32 @@
             "application": [
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "assets/publisher/e8a83c379c7c478330a129d96c771e29.webp",
+            "kind": "摘要图",
+            "provider": "pmc-cloud",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13544251/",
+            "doi": "10.1039/d5pm00186b",
+            "pmcid": "PMC13544251",
+            "match": "exact-doi-and-pmcid",
+            "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+            "license": "CC BY",
+            "datasetVersion": 1,
+            "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+            "storage": "local",
+            "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13544251.1/d5pm00186b-ga.webp",
+            "sha256": "e8a83c379c7c478330a129d96c771e2939cada617931603a03c55b86ce41cc2f",
+            "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+          },
+          "fallbackFigure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/19ea/13544251/2ba6a63009e1/d5pm00186b-ga.webp",
+            "kind": "正文插图",
+            "caption": "Ultrasound-triggered vaporisation of BIO-loaded perfluorobutane nanodroplets enables rapid release of active BIO, enhancing Wnt/TCF–LEF reporter signalling in cells and supporting spatially controlled delivery for regenerative medicine.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13544251/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
