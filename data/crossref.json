@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-12-13T16:03:11.041191+00:00",
+  "updated": "2026-12-14T17:34:41.474012+00:00",
   "topics": {
     "gce-core": {
-      "lastAttempt": "2026-12-13T16:03:11.041191+00:00",
-      "fromDate": "2025-12-13",
-      "lastSuccess": "2026-12-13T16:03:11.041191+00:00",
+      "lastAttempt": "2026-12-14T17:34:41.474012+00:00",
+      "fromDate": "2025-12-14",
+      "lastSuccess": "2026-12-14T17:34:41.474012+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -1163,9 +1163,9 @@
         {
           "id": "DOI:10.1093/protein/gzag036",
           "doi": "10.1093/protein/gzag036",
-          "title": "drFrankenstein: An Automated Pipeline for the Parameterisation of Non-Canonical Amino Acids",
+          "title": "drFrankenstein: an automated pipeline for the parameterisation of non-canonical amino acids",
           "journal": "Protein Engineering, Design and Selection",
-          "abstract": "Abstract The incorporation of non-canonical amino acids (ncAAs) is a powerful strategy for introducing novel chemical functions into proteins. Molecular dynamics (MD) simulations are essential for understanding the structural and dynamic effects of these modifications, yet the creation of accurate force-field parameters for ncAAs remains a significant bottleneck. Current parameterisation methods are often inaccurate or computationally expensive. To address this, we present drFrankenstein, an automated pipeline for generating force field parameters for ncAAs in the AMBER format. drFrankenstein is a robust and accessible tool that streamlines the parameterisation workflow, enabling the routine use of MD simulations to study the behaviour of ncAA-containing proteins.",
+          "abstract": "Abstract The incorporation of non-canonical amino acids (ncAAs) is a powerful strategy for introducing novel chemical functions into proteins. Molecular dynamics (MD) simulations are essential for understanding the structural and dynamic effects of these modifications, yet the creation of accurate force-field parameters for ncAAs remains a significant bottleneck. Current parameterisation methods are often inaccurate or computationally expensive. To address this, we present drFrankenstein, an automated pipeline for generating force-field parameters for ncAAs in the AMBER format. drFrankenstein is a robust and accessible tool that streamlines the parameterisation workflow, enabling the routine use of MD simulations to study the behaviour of ncAA-containing proteins.",
           "authors": "Eugene Shrimpton-Phoenix, Evangelia Notari, Christopher W Wood",
           "authorDetails": [
             {
@@ -1201,7 +1201,7 @@
           "datePrecision": "day",
           "dateSource": "online",
           "onlinePublicationDate": "2026-12-02",
-          "printPublicationDate": "",
+          "printPublicationDate": "2026-01-09",
           "categories": {
             "type": [
               "method"
@@ -1264,11 +1264,11 @@
           "topics": [
             "gce-core"
           ],
-          "publicationDate": "2026-12-03",
+          "publicationDate": "2026-12-02",
           "datePrecision": "day",
           "dateSource": "online",
-          "onlinePublicationDate": "2026-12-03",
-          "printPublicationDate": "",
+          "onlinePublicationDate": "2026-12-02",
+          "printPublicationDate": "2026-12-14",
           "categories": {
             "type": [
               "research"
@@ -12848,13 +12848,103 @@
             "innovation": [],
             "application": []
           }
+        },
+        {
+          "id": "DOI:10.1002/advs.79320",
+          "doi": "10.1002/advs.79320",
+          "title": "Real‐Time, Single‐Cell Imaging of Translation Regulation by Nuclear Electrophilic Stress With Genetic Code Expansion",
+          "journal": "Advanced Science",
+          "abstract": "ABSTRACT Protein synthesis is sensitive to stress responses, yet methods for monitoring stress‐induced changes in translation in living cells with high temporal resolution remain limited. Here, we develop a genetic code expansion (GCE)‐based luciferase reporter that enables real‐time visualization of protein synthesis in cells. In this system, an inserted amber codon acts as a translational switch that gates production of NanoLuc (NLuc) fusion proteins; a non‐canonical amino acid (ncAA) opens this switch by enabling amber suppression, thereby coupling reporter output to translation events. Using β‐actin, we engineered NLuc translational reporters with minimal truncated by‐products and established a hybrid promoter–untranslated region (UTR) that supports efficient expression from mRNAs containing native UTRs. We integrated the GCE machinery into a neuronal cell line, establishing an ncAA‐dependent translational switch that gives a readily detectable signal with rapid onset. To investigate how localized stress regulates protein synthesis, we combined this reporter with Localis‐REX that enables local electrophilic stress build‐up. Real‐time luminescence imaging revealed that suppression of β‐actin translation is established by 12–18 min following nuclear electrophilic stress at single‐cell resolution. Together, this platform provides an approach for monitoring nascent protein synthesis and dissecting translational regulation with high temporal resolution, while minimizing disruption of endogenous regulatory elements.",
+          "authors": "Nattawat Piyaprapranpong, Warunya Onchan, Chananya Suwathep, Chadaporn Attakitbancha, Kansinee Jeungsathapatchai, Khomkrit Sappakhaw, Dalu Chang, Yimon Aye, Chayasith Uttamapinant",
+          "authorDetails": [
+            {
+              "firstName": "Nattawat",
+              "lastName": "Piyaprapranpong",
+              "fullName": "Nattawat Piyaprapranpong"
+            },
+            {
+              "firstName": "Warunya",
+              "lastName": "Onchan",
+              "fullName": "Warunya Onchan"
+            },
+            {
+              "firstName": "Chananya",
+              "lastName": "Suwathep",
+              "fullName": "Chananya Suwathep"
+            },
+            {
+              "firstName": "Chadaporn",
+              "lastName": "Attakitbancha",
+              "fullName": "Chadaporn Attakitbancha"
+            },
+            {
+              "firstName": "Kansinee",
+              "lastName": "Jeungsathapatchai",
+              "fullName": "Kansinee Jeungsathapatchai"
+            },
+            {
+              "firstName": "Khomkrit",
+              "lastName": "Sappakhaw",
+              "fullName": "Khomkrit Sappakhaw"
+            },
+            {
+              "firstName": "Dalu",
+              "lastName": "Chang",
+              "fullName": "Dalu Chang"
+            },
+            {
+              "firstName": "Yimon",
+              "lastName": "Aye",
+              "fullName": "Yimon Aye"
+            },
+            {
+              "firstName": "Chayasith",
+              "lastName": "Uttamapinant",
+              "fullName": "Chayasith Uttamapinant"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1002/advs.79320",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1002/advs.79320",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "gce-core"
+          ],
+          "publicationDate": "2026-12-13",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-13",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": [
+              "protein-function",
+              "imaging"
+            ]
+          }
         }
       ]
     },
     "directed-evolution": {
-      "lastAttempt": "2026-12-13T16:03:11.041191+00:00",
-      "fromDate": "2025-12-13",
-      "lastSuccess": "2026-12-13T16:03:11.041191+00:00",
+      "lastAttempt": "2026-12-14T17:34:41.474012+00:00",
+      "fromDate": "2025-12-14",
+      "lastSuccess": "2026-12-14T17:34:41.474012+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -16843,7 +16933,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 60,
+          "citations": 61,
           "url": "https://doi.org/10.1126/science.aea1820",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1126/science.aea1820",
@@ -21261,14 +21351,73 @@
             "innovation-de": [],
             "application": []
           }
+        },
+        {
+          "id": "DOI:10.1515/revce-2026-0054",
+          "doi": "10.1515/revce-2026-0054",
+          "title": "From AlphaFold to generative protein design: artificial intelligence reshaping protein folding and structural biology",
+          "journal": "Reviews in Chemical Engineering",
+          "abstract": "Abstract The protein folding problem – predicting a protein’s three-dimensional structure from its amino acid sequence – has challenged biochemists for half a century. Classical experimental approaches (X-ray crystallography, NMR spectroscopy and cryo-electron microscopy) have produced invaluable structural knowledge, but their cost and throughput have constrained our understanding of the proteome. Computational methods, from molecular dynamics to homology modelling, offered partial solutions but struggled to achieve atomic accuracy for novel proteins. The advent of deep learning has transformed this landscape. AlphaFold2, unveiled by DeepMind at CASP14 in 2020, achieved near-experimental accuracy for single-chain protein structure prediction. Subsequent systems – ESMFold, RoseTTAFold, ColabFold and AlphaFold3 – broadened predictive capabilities to multimeric complexes, nucleic acids and small-molecule ligands. In parallel, generative models have shifted the field from structure prediction to structure design. Tools such as RFdiffusion, ProteinMPNN, ESM-IF and protein language model-based generators now enable de novo design of enzymes, binders and nanomaterials beyond directed evolution. The AlphaFold Protein Structure Database has deposited predicted structures for over 200 million proteins, democratising structural biology. Here, we review the conceptual foundations, architectures, benchmark performance, applications and limitations of AI-driven protein structure prediction and generative design and identify open problems for the next decade of AI-enabled structural biology.",
+          "authors": "Ken-Tye Yong, Jai Geddes-Nelson, Xiaochen Liu",
+          "authorDetails": [
+            {
+              "firstName": "Ken-Tye",
+              "lastName": "Yong",
+              "fullName": "Ken-Tye Yong"
+            },
+            {
+              "firstName": "Jai",
+              "lastName": "Geddes-Nelson",
+              "fullName": "Jai Geddes-Nelson"
+            },
+            {
+              "firstName": "Xiaochen",
+              "lastName": "Liu",
+              "fullName": "Xiaochen Liu"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1515/revce-2026-0054",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1515/revce-2026-0054",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "directed-evolution"
+          ],
+          "publicationDate": "2026-12-14",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-14",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "review"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "evolution-method": [
+              "ml-computational"
+            ],
+            "nature": [],
+            "innovation-de": [],
+            "application": [
+              "basic-tools"
+            ]
+          }
         }
       ]
     },
     "enzyme-engineering": {
-      "lastAttempt": "2026-12-13T16:03:11.041191+00:00",
-      "fromDate": "2025-12-13",
+      "lastAttempt": "2026-12-14T17:34:41.474012+00:00",
+      "fromDate": "2025-12-14",
       "status": "ok",
-      "lastSuccess": "2026-12-13T16:03:11.041191+00:00",
+      "lastSuccess": "2026-12-14T17:34:41.474012+00:00",
       "toDate": "2026-09-30",
       "papers": [
         {
@@ -25803,9 +25952,9 @@
       ]
     },
     "ultrasound-prodrug": {
-      "lastAttempt": "2026-12-13T16:03:11.041191+00:00",
-      "fromDate": "2025-12-13",
-      "lastSuccess": "2026-12-13T16:03:11.041191+00:00",
+      "lastAttempt": "2026-12-14T17:34:41.474012+00:00",
+      "fromDate": "2025-12-14",
+      "lastSuccess": "2026-12-14T17:34:41.474012+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -28110,11 +28259,11 @@
           "topics": [
             "ultrasound-prodrug"
           ],
-          "publicationDate": "2026-10-30",
+          "publicationDate": "2026-10-31",
           "datePrecision": "day",
           "dateSource": "online",
-          "onlinePublicationDate": "2026-10-30",
-          "printPublicationDate": "",
+          "onlinePublicationDate": "2026-10-31",
+          "printPublicationDate": "2026-12-14",
           "categories": {
             "type": [
               "research"

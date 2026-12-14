@@ -1853,6 +1853,249 @@
       "provider": "pmc",
       "match": "pmcid",
       "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+    },
+    "10.1016/j.bbrep.2026.102897": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7524/13815717/57c487506775/ga1.webp",
+      "kind": "摘要图",
+      "caption": "Graphical abstract",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815717/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.3390/ijms272210125": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0b61/13804573/38d99b0de54c/ijms-27-10125-g001.webp",
+      "kind": "正文插图",
+      "caption": "Figure 1 Workflow of NAA-Param.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13804573/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1021/jacs.6c12964": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4825/13741828/f452a0e308be/ja6c12964_0005.webp",
+      "kind": "正文插图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13741828/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1021/acsomega.6c07950": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/38a9/13757076/1ae3e9ce3313/ao6c07950_0012.webp",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13757076/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1016/j.bpr.2026.100291": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/21f6/13722077/70975d9fecf0/gr1.webp",
+      "kind": "正文插图",
+      "caption": "Figure 1 γS-W163S retains the overall structure of γS-WT at ambient temperature. Results for γS-WT and γS-W163(5HTP) were previously published 27  and are replotted with permission (license number 6295410703193) for purposes of comparison. (A) The CD spectrum of γS-W163S largely resembles that of γS-WT, indicating the retention of β-sheet packing despite the mutation. (B) The intrinsic Trp fluorescence of γS-W163S is much higher in intensity than that of γS-WT and γS-W163(5HTP), due to the loss of the C-terminal FRET acceptor.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13722077/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1073/pnas.2614934123": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/74ca/13663744/748d9353a688/pnas.2614934123fig01.webp",
+      "kind": "正文插图",
+      "caption": "Fig. 1. Pyrrolysine biosynthesis and tRNA Pyl  aminoacylation are correlated with pyrrolysine demand. ( A ) RT-qPCR data (n = 3 biological replicates of each condition) for  pylB  ( P  = 9.45 × 10 −5 ), ( B )  pylC  ( P  = 0.0001), and ( C )  pylT  ( P  = 0.473) in both methanol and TMA conditions from total RNA of exponentially grown cells in triplicate. The normalization control for  pylBC  is  rpoB,  for  pylT  the control is  alaT.  Fold change was calculated using the ΔΔCt method, and the  P -value was calculated using Student’s  t  test. ( D ) Representative northern blot of charging states of tRNA Pyl  ( Top ) and tRNA Ala  ( Bottom ). Total RNA was isolated from exponentially growing cells (n = 4 biological replicates for each condition) in methanol (lane 1) and TMA (lane 2), separated using acid-urea electrophoresis, and visualized using a probe specific to the tRNA. On each membrane, the top band is charged tRNA and the bottom band is uncharged tRNA. The membrane is imaged at IR700 for tRNA Pyl  and IR800 for tRNA Ala . ( E  and  F ) Quantification of the amount charged (n = 4 biological replicates of each condition). The ratio of acylated tRNA to total tRNA is calculated",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13663744/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1002/advs.77668": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7db6/13621534/8c5fe06006d6/ADVS-9999-e77668-g005.webp",
+      "kind": "摘要图",
+      "caption": "Using genetic code expansion, we engineered vascularized human cerebral organoids (vhCOs) with microglia‐like cells and blood‐brain barrier features. vhCOs recapitulate neurovascular interactions, regional identities, and neuronal subtypes resembling the fetal brain. Upon Zika infection, vhCOs reveal neurovascular dysfunction and impaired microglia development, offering insights into viral‐induced neurodevelopmental disorders.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13621534/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1128/mbio.01273-26": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/478f/13753821/c8266eefafa3/mbio.01273-26.f001.webp",
+      "kind": "正文插图",
+      "caption": "Fig 1 Overview of systems employed in this work. ( A ) Overview of genetic code expansion (GCE). Elements in red and blue represent engineered translational components that act orthogonally to endogenous translation (elements in gray) to produce site-specifically modified protein. ( B ) Overview of serine-recombinase-assisted genome engineering (SAGE), where serine-recombinases encoded on non-replicating plasmids facilitate the insertion of attP-containing target plasmids into cognate attB-sequences that have been installed into the host chromosome. Diagrams show genetic code expansion using ncAAs and o-translation machinery at empty codons in non-model bacteria, and SAGE inserting attP-target DNA into a chromosomal poly-attB cassette via three antibiotic resistance markers.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13753821/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1002/anie.1922738": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9dee/13842813/ff7465686aed/ANIE-65-e1922738-g013.webp",
+      "kind": "摘要图",
+      "caption": "Genetic code expansion (GCE) enables site‐specific installation of noncanonical amino acids containing bioorthogonal conjugation handles, allowing precise, homogeneous protein modification. This review examines the principles of orthogonal translation, surveys the chemistries available for chemoselective labeling, and highlights emerging multi‐site strategies alongside applications in imaging, mechanistic studies, therapeutics, and biomaterials — charting a path toward increasingly programmable protein architectures.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13641877/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1016/j.jbc.2026.113558": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c87b/13678012/bfcb7c8b5aca/gr1.webp",
+      "kind": "正文插图",
+      "caption": "Figure 1 Kbu is prevalent in prokaryotes and eukaryotes. A , detection of Kbu in multiple bacterial species by Western blotting. Lanes from  left  to  right :  Bacillus subtilis ,  Escherichia coli ,  Pseudomonas aeruginosa ,  Staphylococcus aureus , and  Salmonella typhimurium .  B , detection of Kbu in multiple photosynthetic organisms by Western blotting. Lanes from  left  to  right :  Synechococcus sp.  PCC 7002;  Synechocystis sp.  PCC 6803;  Anabaena sp.  PCC 7120;  Synechococcus sp.  PCC 7942;  Vacuoliviride crystalliferum ; and  Oryza sativa .  C , detection of Kbu levels in Syn7002 under different conditions by Western blotting. Conditions included normal condition (NC); high light (HL); nitrogen deprivation (−N); high salt (NaCl) and butyrate stress (butyrate).  Grayscale  intensities for each lane were quantified from three independent biological replicates, and are presented as the mean ± SD. For each Western blotting shown in  panels A  and  C , the corresponding  white-light  image containing the molecular weight markers was used as a reference to assign the indicated molecular weights.Kbu, lysine butyrylation.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13678012/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1073/pnas.2614167123": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7287/13578870/08a8b6a59c42/pnas.2614167123fig01.webp",
+      "kind": "正文插图",
+      "caption": "Fig. 1. Overview and characterization of a PACE selection for ncAA production. ( A ) Overview of the selection strategy. Phage carrying a ncAA synthase in place of  gIII  are used to infect host cells encoding an orthogonal aaRS/orthogonal tRNA (o-aaRS/o-tRNA) pair engineered to charge the target ncAA, and an accessory plasmid (AP) containing  gIII  amber-suppressed at residues P29 and Y184 ( gIII** ) ( 34 ). ( B )  Streptomyces \n drozdowiczii  SCSIO 10141 MfnG catalyzes the SAM-dependent  O -methylation of tyrosine (PDB ID: 7UX8). ( C ) Activity of optimized phage encoding MfnG or an inactivated H271P mutant in 6-h propagation assays using host cells carrying an AP with  gIII **. Duplicate data shown as mean ± SD. ( D ) Phage assisted continuous selection of a 1:10,000 ratio of phage encoding wild-type MfnG to phage encoding the H271P mutant using host cells carrying an AP with  gIII** . Wild-type MfnG phage were quantified by activity-dependent plaquing on host cells. Four-panel figure with diagram of phage propagation, chemical reaction with MfnG, fold phage propagation bar graph, and phage titer line graph.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13578870/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.3390/cells15171623": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/03ce/13564725/46c0e9bf71c6/cells-15-01623-g001.webp",
+      "kind": "正文插图",
+      "caption": "Figure 1 ( a )  Stress granule clearance is controlled by the cell context.  SH-SY5Y and HeLa cells were exposed to arsenite stress. After removal of arsenite, the percentage of cells containing SGs was determined at the recovery times indicated. The marker protein G3BP1 identified SGs. The graphs show results (average ± SEM) for  n  = 3 independent experiments. At least 100 cells were scored per experiment for each condition. One-way ANOVA combined with Bonferroni correction detected significant differences. The 0 h recovery point served as reference;  *** ,  p  < 0.001. Pairwise comparisons identified significant differences between two conditions; ###,  p  < 0.001. ( b )  Ivermectin delays stress granule removal in SH-SY5Y cells.  Different ivermectin concentrations were evaluated for their effect on SG dissolution. G3BP1 served as SG marker. Image quantification and statistical analyses were performed as described for part ( a ). Size bars in part ( a , b ) are 20 µm.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13564725/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1007/s00726-026-03555-9": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8453/13834066/c39e8ac1fb87/726_2026_3555_Fig1_HTML.webp",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Structures of the peptides designed and synthesized in this study, incorporating unnatural amino acids:  A  ( S )-valyl-( S )-β-(5-methyl-2-thioxo-1,3,4-thiadiazol-3-yl)-alanine (DiPEP);  B  ( S )-alanyl-( S )-α-propargylglycylglycine (TriPEP)",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834066/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1038/s41467-026-77439-7": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0d5f/13635217/7cf8d174011b/41467_2026_77439_Fig1_HTML.webp",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Development of Site-specific toolkits in mESCs. a  Schematic of the GCE-based Site-specific toolkits in mESCs. PylRS: Methanosarcina mazei tRNA Pyl  synthetase; PylT: tRNA Pyl CUA ; AAs: amino acids; ncAAs: non-canonical amino acids; GCE: genetic code expansion.  b  Sequence alignment of tRNAs.  c  Chemical structure of the (3-(3-methyl-3H-diazirine-3-yl)-propaminocarbonyl-Nɛ-l-lysine (DiZPK).  d  Strategy for generating stable mESC lines harboring the Site-specific toolkits. Hygro B: hygromycin B; EF1α: constitutive EF1α promoter; hU6: constitutive human U6 promoter; mU6: constitutive mouse U6 promoter; sU6: chimeric mouse and human U6 promoters; INS: insulator.  e  Successful incorporation of DiZPK into EGFP-Y182TAG in mESC R26_DiZPK  cells.  f  Successful incorporation of DiZPK into EGFP-Y182TAG in mESC PB_DiZPK  cells.  g  Structural formulas of Nɛ-acetyl-L-lysine (AcK).  h  Successful incorporation of AcK into histones in mESC R26_AcK  cells.  i  DiZPK- and UV-dependent crosslinking in mESC R26_DiZPK  cells.  j  Mass spectrometric analysis confirming AcK incorporation into H3.3-K56TAG in mESC R26_AcK  cells ( n  = 3 samples). Intensity of K56ac-modified peptides from th",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13635217/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1021/acs.biochem.6c00351": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9f3d/13584988/aa1a2c157572/bi6c00351_0006.webp",
+      "kind": "正文插图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13584988/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1021/acs.bioconjchem.6c00356": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5d6f/13587598/6d65d63e14af/bc6c00356_0007.webp",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13587598/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1002/cbic.70541": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c4cd/13599698/e22541fda9f6/CBIC-27-e70541-g007.webp",
+      "kind": "摘要图",
+      "caption": "The amino acid 4‐difluoromethyl‐L‐phenylalanine was synthesized and incorporated into full‐length proteins using an orthogonal aminoacyl‐tRNA synthetase (aaRS) with standard genetic code expansion techniques. Subsequent experiments with these proteins show the application of the difluoromethyl group in  19 F NMR‐based protein structure studies. © 2026 WILEY‐VCH GmbH",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13599698/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1021/acs.jpclett.6c01422": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5f3b/13592068/1ed909194403/jz6c01422_0005.webp",
+      "kind": "摘要图",
+      "caption": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13592068/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.3390/ijms27177755": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e2f1/13565844/0bb6b4dbe04a/ijms-27-07755-g001.webp",
+      "kind": "正文插图",
+      "caption": "Figure 1 Expression and purification of DARPin with p-azido-L-phenylalanine (DARPin-AzF) targeted to mouse CD8 T-cells. ( A ) Schematic representation of the DARPin-AzF producer strain containing two plasmids, and schematic representation of their open reading frames. ( B ) Schematic representation of a producer strain containing a plasmid for expression of human enteropeptidase light chain (hEKL), and schematic representation of the open reading frame of this plasmid. ( C ) Schematic of the DARPin-AzF bacterial expression process and purification stages with purity assessment by SDS-PAGE. ( D ) SDS-PAGE of purified proteins corresponding to the phases from the expression and purification scheme above. 2—Soluble protein fraction after production; 3—Protein fraction after IMAC purification; 4—Fusion protein after proteolysis; 5—Fractions after anion exchange purification. ( E ) High-resolution electrospray-ionization mass spectra of DARPin-AzF.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565844/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1016/j.synbio.2026.08.009": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ab6b/13545395/980b99eaefa9/ga1.webp",
+      "kind": "摘要图",
+      "caption": "Graphical abstract",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13545395/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1039/d6ra06215f": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f699/13581139/1cdda05f32a4/d6ra06215f-ga.webp",
+      "kind": "正文插图",
+      "caption": "Click chemistry enables selective protein labeling and bioconjugation through CuAAC, SPAAC, and IEDDA, offering versatile strategies for site-selective protein modification under catalytic or copper-free conditions.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13504544/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1002/advs.78579": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/632d/13735435/bf9af3cbf93b/ADVS-9999-e78579-g008.webp",
+      "kind": "摘要图",
+      "caption": "A hierarchical strategy integrates linker engineering, amyloid‐guided self‐assembly, and magnetic immobilization to construct recyclable DPAO4‐DMAO7 enzymatic nanofibers. The resulting magnetic composites enable biogenic amine conversion in complex food matrices and simulated wastewater, while rapid magnetic separation supports repeated reuse. The work demonstrates a coordinated route from molecular design to recyclable catalytic materials.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13735435/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.3390/ijms27219682": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a799/13763027/8f2fc4588543/ijms-27-09682-g001.webp",
+      "kind": "正文插图",
+      "caption": "Figure 1 Schematic comparison of the molecular processes that form and maintain functional catalysts in four representative enzyme classes. In cytochrome P450s, heme incorporation forms the holoenzyme, while redox-partner interactions determine productive coupling or uncoupling. In zymogenic proteases, prodomain cleavage activates the zymogen, whereas autolysis causes self-digestion of the mature enzyme. In fungal cellulases, host-dependent site-specific post-translational modifications (PTMs) generate distinct proteoforms, whose modular organization supports coordinated enzyme function. In lytic polysaccharide monooxygenases (LPMOs), signal-peptide removal exposes the N-terminal histidine (H1), and copper loading establishes the histidine-brace active site. Histidine methylation can protect fungal LPMOs from oxidative damage. Productive turnover requires reduction in the copper center, whereas off-pathway oxidative chemistry can cause oxidative inactivation by damaging the histidine brace.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13763027/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1016/j.isci.2026.118003": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9cd2/13734987/afc3e25e7d6b/ga1.webp",
+      "kind": "摘要图",
+      "caption": "Graphical abstract",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13734987/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1002/pld3.70200": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1c42/13673511/fd39331243ba/PLD3-10-e70200-g004.webp",
+      "kind": "正文插图",
+      "caption": "FIGURE 1 Conformational rearrangement and cyclization of 2′,4,4′,6′‐tetrahydroxychalcone. Cyclization of 2′,4,4′,6′‐tetrahydroxychalcone requires conformational rearrangement from a ground state,  s‐cis  diene conformer to a sterically‐disfavored,  s‐trans  diene near attack conformer, which is cyclization productive. Existing dynamic models disagree on whether the CHI enzyme facilitates the  s‐cis  diene to  s‐trans  diene conformational rearrangement prior to CHI‐catalyzed regioselective closing of the C ring, to form 2 S ‐naringenin.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13673511/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1002/adma.75120": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3ebb/13741103/006b6fe7ba8f/ADMA-38-e75120-g001.webp",
+      "kind": "摘要图",
+      "caption": "Genetically encoded enzyme building blocks self‐assemble into monodisperse, carrier‐free protein beads via a droplet‐based formulation strategy. These programmable catalytic particles enable modular continuous‐flow biocatalysis, from single‐enzyme reactions to multi‐enzyme cascades and bead–bead coupled reactor systems.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13741103/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1093/nar/gkag879": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f3ce/13551031/f5026996fb71/gkag879figgra1.webp",
+      "kind": "摘要图",
+      "caption": "Graphical Abstract \n Graphical Abstract For image description, please refer to the figure legend and surrounding text.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13551031/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00"
     }
   },
   "attempts": {
@@ -2775,6 +3018,154 @@
     "MED:41402324": {
       "checkedAt": "2026-12-12T17:13:44.601629+00:00",
       "status": "found"
+    },
+    "MED:43170003": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "The read operation timed out"
+    },
+    "MED:43107347": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:43115765": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "The read operation timed out"
+    },
+    "MED:43091753": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42985535": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "no_verified_image"
+    },
+    "MED:42900016": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:43081327": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "The read operation timed out"
+    },
+    "MED:43022620": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42863605": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42848426": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42840676": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "The read operation timed out"
+    },
+    "MED:42808469": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42803582": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42786784": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42749261": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42721086": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42738916": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:43132971": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42830307": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42915602": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42915466": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42775982": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "The read operation timed out"
+    },
+    "MED:42775918": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42360871": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42737652": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42701464": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42643689": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42985828": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:43027929": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42991048": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42890497": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42779262": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42722895": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "The read operation timed out"
+    },
+    "MED:42740699": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "MED:42708409": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "found"
+    },
+    "MED:42744776": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "MED:42429023": {
+      "checkedAt": "2026-12-14T17:50:44.091585+00:00",
+      "status": "The read operation timed out"
     }
   }
 }
