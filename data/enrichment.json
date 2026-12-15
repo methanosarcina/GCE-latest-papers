@@ -2096,6 +2096,24 @@
       "provider": "pmc",
       "match": "pmcid",
       "checkedAt": "2026-12-14T17:50:44.091585+00:00"
+    },
+    "10.1016/j.isci.2026.118029": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/efb2/13733325/7cf8440d7473/ga1.webp",
+      "kind": "摘要图",
+      "caption": "Graphical abstract",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13733325/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-15T22:11:34.645172+00:00"
+    },
+    "10.1016/j.isci.2026.117873": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4f9c/13734789/fea3aed1d29c/ga1.webp",
+      "kind": "摘要图",
+      "caption": "Graphical abstract",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13734789/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-15T22:11:34.645172+00:00"
     }
   },
   "attempts": {
@@ -3166,6 +3184,58 @@
     "MED:42429023": {
       "checkedAt": "2026-12-14T17:50:44.091585+00:00",
       "status": "The read operation timed out"
+    },
+    "MED:42955575": {
+      "checkedAt": "2026-12-15T22:11:34.645172+00:00",
+      "status": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "MED:42985122": {
+      "checkedAt": "2026-12-15T22:11:34.645172+00:00",
+      "status": "found"
+    },
+    "MED:42946975": {
+      "checkedAt": "2026-12-15T22:11:34.645172+00:00",
+      "status": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "MED:42990603": {
+      "checkedAt": "2026-12-15T22:11:34.645172+00:00",
+      "status": "found"
+    },
+    "MED:42953289": {
+      "checkedAt": "2026-12-15T22:11:34.645172+00:00",
+      "status": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "MED:42884031": {
+      "checkedAt": "2026-12-15T22:11:34.645172+00:00",
+      "status": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "MED:42877706": {
+      "checkedAt": "2026-12-15T22:11:34.645172+00:00",
+      "status": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "MED:42706326": {
+      "checkedAt": "2026-12-15T22:11:34.645172+00:00",
+      "status": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "MED:42691096": {
+      "checkedAt": "2026-12-15T22:11:34.645172+00:00",
+      "status": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "MED:42733964": {
+      "checkedAt": "2026-12-15T22:11:34.645172+00:00",
+      "status": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "MED:42683046": {
+      "checkedAt": "2026-12-15T22:11:34.645172+00:00",
+      "status": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "MED:42648289": {
+      "checkedAt": "2026-12-15T22:11:34.645172+00:00",
+      "status": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "MED:43046182": {
+      "checkedAt": "2026-12-15T22:11:34.645172+00:00",
+      "status": "HTTP Error 503: Service Temporarily Unavailable"
     }
   }
 }

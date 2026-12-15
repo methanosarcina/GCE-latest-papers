@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-12-14T17:34:41.474012+00:00",
+  "updated": "2026-12-15T21:46:45.692282+00:00",
   "topics": {
     "gce-core": {
-      "lastAttempt": "2026-12-14T17:34:41.474012+00:00",
-      "fromDate": "2025-12-14",
-      "lastSuccess": "2026-12-14T17:34:41.474012+00:00",
+      "lastAttempt": "2026-12-15T21:46:45.692282+00:00",
+      "fromDate": "2025-12-15",
+      "lastSuccess": "2026-12-15T21:46:45.692282+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -456,7 +456,10 @@
             "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ab6b/13545395/980b99eaefa9/ga1.webp",
             "kind": "摘要图",
             "caption": "Graphical abstract",
-            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13545395/"
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13545395/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-14T17:50:44.091585+00:00"
           }
         },
         {
@@ -560,7 +563,10 @@
             "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/478f/13753821/c8266eefafa3/mbio.01273-26.f001.webp",
             "kind": "正文插图",
             "caption": "Fig 1 Overview of systems employed in this work. ( A ) Overview of genetic code expansion (GCE). Elements in red and blue represent engineered translational components that act orthogonally to endogenous translation (elements in gray) to produce site-specifically modified protein. ( B ) Overview of serine-recombinase-assisted genome engineering (SAGE), where serine-recombinases encoded on non-replicating plasmids facilitate the insertion of attP-containing target plasmids into cognate attB-sequences that have been installed into the host chromosome. Diagrams show genetic code expansion using ncAAs and o-translation machinery at empty codons in non-model bacteria, and SAGE inserting attP-target DNA into a chromosomal poly-attB cassette via three antibiotic resistance markers.",
-            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13753821/"
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13753821/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-14T17:50:44.091585+00:00"
           }
         },
         {
@@ -714,7 +720,10 @@
             "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0b61/13804573/38d99b0de54c/ijms-27-10125-g001.webp",
             "kind": "正文插图",
             "caption": "Figure 1 Workflow of NAA-Param.",
-            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13804573/"
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13804573/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-14T17:50:44.091585+00:00"
           }
         },
         {
@@ -1964,6 +1973,15 @@
             "nature": [],
             "innovation": [],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4625/13712297/dd045c13ef8f/ga1.webp",
+            "kind": "摘要图",
+            "caption": "Graphical abstract Minimalist PROTACs using unnatural amino acids as degrons achieve efficient, selective degradation of oncogenic targets. Image 1",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712297/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -3196,7 +3214,7 @@
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13578870/",
             "provider": "pmc",
             "match": "pmcid",
-            "checkedAt": "2026-12-10T03:01:51.243480+00:00"
+            "checkedAt": "2026-12-14T17:50:44.091585+00:00"
           }
         },
         {
@@ -3906,13 +3924,21 @@
             ]
           },
           "figure": {
-            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9f7c/13599677/5b8a71151ca1/CBIC-27-e70546-g005.webp",
+            "url": "assets/publisher/a242b3d857277e1f4b04a356279a4b65.webp",
             "kind": "摘要图",
-            "caption": "Reversible photocontrol of enzymes can be achieved with the azobenzene‐based photoswitchable unnatural amino acid AzoF. Screening of 85 AzoF incorporation positions in tryptophan synthase identified three features that appear to promote effective photocontrol with a success rate of up to 83%, which provides a simple guide towards the design of photocontrol in enzymes. SPM: computationally determined shortest path map. © 2026 WILEY‐VCH GmbH",
+            "provider": "pmc-cloud",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13599677/",
-            "provider": "pmc",
-            "match": "pmcid",
-            "checkedAt": "2026-12-10T03:01:51.243480+00:00"
+            "doi": "10.1002/cbic.70546",
+            "pmcid": "PMC13599677",
+            "match": "exact-doi-and-pmcid",
+            "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+            "license": "CC BY",
+            "datasetVersion": 1,
+            "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+            "storage": "local",
+            "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13599677.1/CBIC-27-e70546-g005.webp",
+            "sha256": "a242b3d857277e1f4b04a356279a4b65fda04a800795539bd0ec8e4bb7347d75",
+            "checkedAt": "2026-12-14T18:02:54.190291+00:00"
           }
         },
         {
@@ -3979,7 +4005,10 @@
             "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9dee/13842813/ff7465686aed/ANIE-65-e1922738-g013.webp",
             "kind": "摘要图",
             "caption": "Genetic code expansion (GCE) enables site‐specific installation of noncanonical amino acids containing bioorthogonal conjugation handles, allowing precise, homogeneous protein modification. This review examines the principles of orthogonal translation, surveys the chemistries available for chemoselective labeling, and highlights emerging multi‐site strategies alongside applications in imaging, mechanistic studies, therapeutics, and biomaterials — charting a path toward increasingly programmable protein architectures.",
-            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13641877/"
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13641877/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-14T17:50:44.091585+00:00"
           }
         },
         {
@@ -4227,7 +4256,10 @@
             "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7db6/13621534/8c5fe06006d6/ADVS-9999-e77668-g005.webp",
             "kind": "摘要图",
             "caption": "Using genetic code expansion, we engineered vascularized human cerebral organoids (vhCOs) with microglia‐like cells and blood‐brain barrier features. vhCOs recapitulate neurovascular interactions, regional identities, and neuronal subtypes resembling the fetal brain. Upon Zika infection, vhCOs reveal neurovascular dysfunction and impaired microglia development, offering insights into viral‐induced neurodevelopmental disorders.",
-            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13621534/"
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13621534/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-14T17:50:44.091585+00:00"
           }
         },
         {
@@ -4581,6 +4613,15 @@
             "application": [
               "imaging"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b9f2/13331479/3c523d771599/elife-109452-fig1.jpg",
+            "kind": "正文插图",
+            "caption": "Figure 1. Anap-based labeling enables visualization of TDP-43 and G3BP1. ( A, B ) HeLa cells expressing G3BP1-Anap and TDP-43-Anap under basal conditions or 250 μM sodium arsenite treatment. Anap and antibody signals are shown in blue and green, respectively; for merged channels, Anap was pseudo-colored red. Scale bars: 10 µm (overview), 3 µm (zoom). ( C, D ) Fluorescence recovery after photobleaching (FRAP) of G3BP1-Anap, G3BP1-GFP, and TDP-43-Anap, following 250 μM sodium arsenite treatment. One granule from each of three independent cells was selected and photobleached for FRAP analysis. Regions of interest (ROI) signal intensities are displayed in rainbow RGB (red-high, blue-low). Scale bars: 5 µm (cells), 1 µm (ROI). ( E ) Comparison of HeLa cells expressing TDP-43-Anap and TDP-43-YFP under basal conditions or 250 μM sodium arsenite treatment. Here, Anap labeling and YFP labeling yield a blue signal and a yellow to green signal, respectively. ( F, G ) Relative fluorescence recovery at each time point after photobleaching for G3BP1-Anap, G3BP1-GFP, TDP-43-Anap and TDP-43  ΔNLS -YFP. Here, error bars with filled area are used for data presentation. FRAP recovery curves were comp",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13331479/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -4905,6 +4946,15 @@
             "application": [
               "basic-tools"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/cac9/12748266/ce726e53b4ea/fmicb-16-1713216-gr0001.jpg",
+            "kind": "摘要图",
+            "caption": "Graphical abstract \n Diagram outlining a research process: Identifying genes related to mitochondrial metabolism using TCGA-CRC transcriptome profiling, visualized by a volcano plot and Venn diagram; data processed using R with training and validation sets; performance assessed by survival curves; constructing a nomogram for predicting immune therapy benefits and drug responses; evaluating core genes including TMEM68 with in vitro and in vivo validation; featuring pathways, clinical graphs, and molecular experiments.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12748266/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -5252,6 +5302,15 @@
             ],
             "innovation": [],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1e7e/12921668/b2ba6262fd4a/bc5c00517_0008.jpg",
+            "kind": "摘要图",
+            "caption": "",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12921668/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -6281,6 +6340,23 @@
             "nature": [],
             "innovation": [],
             "application": []
+          },
+          "figure": {
+            "url": "assets/publisher/4c9e9844f1a885f7440e1d2ec4176e71.jpg",
+            "kind": "摘要图",
+            "provider": "pmc-cloud",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12961738/",
+            "doi": "10.1021/acs.biochem.5c00768",
+            "pmcid": "PMC12961738",
+            "match": "exact-doi-and-pmcid",
+            "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+            "license": "CC BY",
+            "datasetVersion": 1,
+            "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+            "storage": "local",
+            "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12961738.1/bi5c00768_0009.jpg",
+            "sha256": "4c9e9844f1a885f7440e1d2ec4176e71fdac083632a8e4771a6d26be8e30ff7b",
+            "checkedAt": "2026-12-12T17:34:24.507137+00:00"
           }
         },
         {
@@ -6776,6 +6852,15 @@
               "imaging",
               "basic-tools"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/40c7/13124150/7738925ed297/elife-110161-fig1.jpg",
+            "kind": "正文插图",
+            "caption": "Figure 1. Human voltage-gated proton channel (hH v 1) was labeled with the fluorescent noncanonical amino acid acridon-2-ylalanine (Acd) by genetic code expansion. ( A ) Cartoon showing the components of the genetic code expansion system used to incorporate Acd via amber codon suppression in hH v 1. ( B ) AlphaFold structural model of the dimer hH v 1 colored by subunit. ( C ) AlphaFold structural model of a single hH v 1 subunit colored by the predicted Local Distance Difference Test (pLDDT). Model confidence was represented by a gradient from red to blue, indicating low to high pLDDT. ( D ) In-gel fluorescence and Western blot to evaluate Acd incorporation. An Acd fluorescence band corresponding to the molecular weight of full-length hH v 1 (red arrow) was observed in cellular extracts after separation by SDS-PAGE only when cells contained the  Mj A9-AcdRS/tRNA plasmid (RS) and were grown in the presence of 1 mM Acd (top). The Western blot against the His-tag present at the N-terminus of hH v 1 confirmed that the band corresponded to the recombinant protein (bottom). Note the hH v 1 truncated product produced when the amber stop codon is replacing F247 in the absence of the amino",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13124150/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -6936,6 +7021,32 @@
             "nature": [],
             "innovation": [],
             "application": []
+          },
+          "figure": {
+            "url": "assets/publisher/38cd4e166911bb8d3215c53b00ceb631.jpg",
+            "kind": "摘要图",
+            "provider": "pmc-cloud",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12934560/",
+            "doi": "10.1039/d5ra05259a",
+            "pmcid": "PMC12934560",
+            "match": "exact-doi-and-pmcid",
+            "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+            "license": "CC BY-NC",
+            "datasetVersion": 1,
+            "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+            "storage": "local",
+            "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12934560.1/d5ra05259a-ga.jpg",
+            "sha256": "38cd4e166911bb8d3215c53b00ceb631750e1f24a998f352a281af9312138e06",
+            "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+          },
+          "fallbackFigure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9c1c/12934560/e73d8c4c0d22/d5ra05259a-ga.jpg",
+            "kind": "正文插图",
+            "caption": "The emergence of multidrug-resistant (MDR) pathogens has intensified the need for novel antimicrobial agents.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12934560/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -7030,6 +7141,15 @@
             "application": [
               "imaging"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/aff5/13037479/6ce3404959e2/ycag048f1.jpg",
+            "kind": "正文插图",
+            "caption": "Figure 1 Schematic workflow of the viral BONCAT-FACS methodology for detecting viral progeny and pre-existing viruses in natural marine microbial assemblages. Diagram showing the steps involved in the viral BONCAT-FACS approach, coupled with downstream genomic analyses: (i) microbial cell HPG incorporation and viral infection. Environmental samples are incubated with HPG, which is incorporated into  de novo  synthesized proteins of active microbial cells. During this period, pre-existing and infecting virions remain indistinguishable. (ii) Viral HPG incorporation and microbial cell lysis. In actively infected cells, HPG is incorporated into newly synthesized capsid proteins and lysis releases BONCAT-positive virions (viral progeny), which contribute to host mortality and DOM release. (iii) Click-reaction: BONCAT-tagging enables fluorescence labeling of both active cells and novel viral progeny based on HPG incorporation. (iv) FACS: sorting of viral progeny and pre-existing viruses. BONCAT-positive and -negative viral populations are separated by FACS. (v) Capsid lysis and whole-genome amplification using real-time MDA. (vi) Bioinformatic analyses: sequencing and assembly facilitate",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13037479/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -7493,6 +7613,18 @@
             "nature": [],
             "innovation": [],
             "application": []
+          },
+          "figure": {
+            "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41557-026-02084-y/MediaObjects/41557_2026_2084_Figa_HTML.png",
+            "kind": "摘要图",
+            "caption": "出版社原文摘要配图。",
+            "source": "https://www.nature.com/articles/s41557-026-02084-y",
+            "provider": "publisher",
+            "match": "exact-doi",
+            "doi": "10.1038/s41557-026-02084-y",
+            "evidence": "Image inside publisher abstract section",
+            "publisherLabel": "Image inside publisher abstract section",
+            "checkedAt": "2026-12-12T17:29:27.967031+00:00"
           }
         },
         {
@@ -7584,6 +7716,23 @@
             "application": [
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "assets/publisher/bc759c6f9e8262bdc8900b40869f3e48.jpg",
+            "kind": "摘要图",
+            "provider": "pmc-cloud",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13044639/",
+            "doi": "10.1021/acsomega.5c12008",
+            "pmcid": "PMC13044639",
+            "match": "exact-doi-and-pmcid",
+            "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+            "license": "CC BY-NC-ND",
+            "datasetVersion": 1,
+            "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+            "storage": "local",
+            "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13044639.1/ao5c12008_0008.jpg",
+            "sha256": "bc759c6f9e8262bdc8900b40869f3e482200cfe2bc1b3b85a5af2ac90d8706bb",
+            "checkedAt": "2026-12-12T17:34:24.507137+00:00"
           }
         },
         {
@@ -7724,6 +7873,15 @@
             "application": [
               "imaging"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/50d4/13508092/380b18cb6e66/im6c00017_0008.webp",
+            "kind": "摘要图",
+            "caption": "",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13508092/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -7810,6 +7968,15 @@
             "application": [
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0915/13357411/bebae185be92/210_2026_5249_Fig1_HTML.jpg",
+            "kind": "正文插图",
+            "caption": "Fig. 1 General chemical structures of the unnatural amino acid compounds used in this study",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13357411/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -7877,6 +8044,15 @@
             "nature": [],
             "innovation": [],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/35d7/13067346/0aa175d7b392/ja5c19599_0007.jpg",
+            "kind": "摘要图",
+            "caption": "",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13067346/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -8541,6 +8717,15 @@
             "nature": [],
             "innovation": [],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6c80/13140152/edb9153d8679/pr5c00845_0009.jpg",
+            "kind": "摘要图",
+            "caption": "",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140152/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -8610,6 +8795,15 @@
               "efficiency"
             ],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/07e1/13353317/fbd978687178/ADVS-13-e13600-g007.jpg",
+            "kind": "摘要图",
+            "caption": "",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13335545/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -9102,6 +9296,15 @@
             "nature": [],
             "innovation": [],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5306/13206671/5ffcf6c2b684/ao6c02356_0011.jpg",
+            "kind": "摘要图",
+            "caption": "",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13206671/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -9381,6 +9584,15 @@
               "protein-function",
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/287e/13410508/27260fb098bc/ADVS-13-e75501-g006.jpg",
+            "kind": "摘要图",
+            "caption": "Our GCE‐CAR‐T cells enables tight, dose‐dependent, and function‐preserving control of CAR expression at the translational level through amber codon suppression and genetic incorporation of ncAA.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13335618/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -9893,6 +10105,15 @@
             "nature": [],
             "innovation": [],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/db8c/13679966/01a893bdb5dd/nihms-2211252-f0001.webp",
+            "kind": "摘要图",
+            "caption": "Graphical Abstract",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13679966/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -10209,6 +10430,32 @@
             ],
             "innovation": [],
             "application": []
+          },
+          "figure": {
+            "url": "assets/publisher/5dc10572bb29f74097023d748d78a897.jpg",
+            "kind": "摘要图",
+            "provider": "pmc-cloud",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13306567/",
+            "doi": "10.1039/d6cb00083e",
+            "pmcid": "PMC13306567",
+            "match": "exact-doi-and-pmcid",
+            "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+            "license": "CC BY",
+            "datasetVersion": 2,
+            "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+            "storage": "local",
+            "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13306567.2/d6cb00083e-ga.jpg",
+            "sha256": "5dc10572bb29f74097023d748d78a897d45da47fb83f988b74139130c0c75ef2",
+            "checkedAt": "2026-12-12T17:34:24.507137+00:00"
+          },
+          "fallbackFigure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8786/13440264/23a27158cf9c/d6cb00083e-ga.jpg",
+            "kind": "正文插图",
+            "caption": "A boronate-containing photoswitchable fluorescent protein enables selective peroxynitrite detection while maintaining photoconversion functionality.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13306567/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -10417,6 +10664,15 @@
             "application": [
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/eac5/13406010/c065f963f704/bioengineering-13-00767-g001.jpg",
+            "kind": "正文插图",
+            "caption": "Figure 1 Classification and functional attributes of non-canonical amino acids (ncAAs). Schematic overview of the major classes of ncAAs employed in protein engineering and chemical biology. The classification is divided into five primary categories based on chemical structure and side-chain properties: fluorinated amino acids, bio-orthogonal amino acids, α-methylated amino acids, hydrophobic ncAAs, and D-/β-amino acids. For each category, representative examples are listed (middle tier), and the resulting physicochemical or biological advantages conferred upon the peptide or protein scaffold are highlighted (bottom tier). These modifications enable the fine-tuning of properties such as thermal stability, metabolic half-life, and site-specific reactivity, which are often unattainable using the 20 standard canonical amino acids. Abbreviations: 4-F-Trp, 4-fluorotryptophan; 5-F-Trp, 5-fluorotryptophan; pFF, para-fluorophenylalanine; oFF, ortho-fluorophenylalanine; β-Nal, β-naphthylalanine; α-Me, α-methylated.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13406010/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -11829,6 +12085,15 @@
             "nature": [],
             "innovation": [],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b4ed/13544855/ba7f4e45e118/gzag024ga1.webp",
+            "kind": "摘要图",
+            "caption": "Graphical Abstract \n Graphical Abstract For graphical abstract description, please refer to the textual abstract.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13544855/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -12135,7 +12400,10 @@
             "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e2f1/13565844/0bb6b4dbe04a/ijms-27-07755-g001.webp",
             "kind": "正文插图",
             "caption": "Figure 1 Expression and purification of DARPin with p-azido-L-phenylalanine (DARPin-AzF) targeted to mouse CD8 T-cells. ( A ) Schematic representation of the DARPin-AzF producer strain containing two plasmids, and schematic representation of their open reading frames. ( B ) Schematic representation of a producer strain containing a plasmid for expression of human enteropeptidase light chain (hEKL), and schematic representation of the open reading frame of this plasmid. ( C ) Schematic of the DARPin-AzF bacterial expression process and purification stages with purity assessment by SDS-PAGE. ( D ) SDS-PAGE of purified proteins corresponding to the phases from the expression and purification scheme above. 2—Soluble protein fraction after production; 3—Protein fraction after IMAC purification; 4—Fusion protein after proteolysis; 5—Fractions after anion exchange purification. ( E ) High-resolution electrospray-ionization mass spectra of DARPin-AzF.",
-            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565844/"
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565844/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-14T17:50:44.091585+00:00"
           }
         },
         {
@@ -12408,6 +12676,15 @@
             "nature": [],
             "innovation": [],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2ee7/13625638/3f9b50972153/gzag026f1.webp",
+            "kind": "正文插图",
+            "caption": "Figure 1 Conceptual design of an  in cellulo  detection platform for REE binding. (A) schematic depicting the critical steps in any directed evolution campaign, specifically bacterial display. Note, an inability to detect REE binding in live cells prevents selection of improved binders, disrupting the cycle; however, as a requisite for directed evolution, the  E. coli  cell provides a robust genotype–phenotype linkage. (B) schematic of the proposed  in cellulo  detection platform, with an emphasis on the features thought to be necessary for the observation of REE binding. (C) structures of the two ncAAs, 2-acridonylalanine (Acd) and 2-thioxanthonylalanine (Txn), used in this study. A graphical overview of the critical steps in a directed evolution campaign, the molecular components involved genetic code expansion and the key features of the reported sensing system, as well as the chemical structure of the noncanonical amino acids used in this study.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13625638/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -12509,21 +12786,10 @@
             ]
           },
           "figure": {
-            "url": "assets/publisher/62f7214e96d1ab8997ebdc7f177e9368.webp",
-            "kind": "摘要图",
-            "provider": "pmc-cloud",
-            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13732730/",
-            "doi": "10.1039/d6sc06723a",
-            "pmcid": "PMC13732730",
-            "match": "exact-doi-and-pmcid",
-            "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
-            "license": "CC BY",
-            "datasetVersion": 1,
-            "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
-            "storage": "local",
-            "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13732730.1/d6sc06723a-ga.webp",
-            "sha256": "62f7214e96d1ab8997ebdc7f177e9368db42de898d03add77ad0a4bf8d0c46b0",
-            "checkedAt": "2026-12-08T01:53:48.370526+00:00"
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/be56/13732730/1cf09b7109ca/d6sc06723a-ga.webp",
+            "kind": "正文插图",
+            "caption": "Acridonylalanine (Acd) and methyltetrazinyl phenylalanine (Tet) form a genetically encodable fluorophore–quencher pair for which quenching can be switched off by biorthogonal or photochemical reactions of Tet.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13732730/"
           },
           "fallbackFigure": {
             "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/be56/13732730/1cf09b7109ca/d6sc06723a-ga.webp",
@@ -12937,14 +13203,174 @@
               "protein-function",
               "imaging"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2892/13864940/8bc2fc8de43c/ADVS-9999-e79320-g003.webp",
+            "kind": "摘要图",
+            "caption": "We develop a genetic code expansion‐based luciferase reporter for real‐time visualization of protein synthesis. A non‐canonical amino acid functions as a translational switch controlling production of NanoLuc fusion proteins, which are engineered to express under native UTR architectures. To investigate how localized stress regulates protein synthesis, we used Localis‐REX to build up spatially defined electrophilic stress. Real‐time luminescence imaging revealed inhibition of actin translation at ∼12–18 min following nuclear electrophilic stress at single‐cell resolution.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13864940/"
+          }
+        },
+        {
+          "id": "DOI:10.1002/ejoc.71049",
+          "doi": "10.1002/ejoc.71049",
+          "title": "Synthesis of Benzophenone‐Based Noncanonical Amino Acid Motifs by C(sp 3 )─H Arylation: Preliminary Anticancer Activity of Dipeptides",
+          "journal": "European Journal of Organic Chemistry",
+          "abstract": "We report the synthesis of benzophenone‐based noncanonical amino acid derivatives. Various benzoylphenylalanine (BPa)‐type molecules (viz., benzophenone‐based amino acid derivatives) were constructed from norvaline, leucine, phenylalanine, norleucine, 2‐aminobutyric acid, alanine, and non‐ α ‐amino acids. The installation of a benzophenone moiety in the backbone of amino acids was accomplished via the Pd(II)‐catalyzed β ‐C(sp 3 )─H arylation. After the C─H arylation, removal of the directing and protecting groups, preparation of benzophenone‐based amino acid esters, free amino group‐containing amino acid motifs, and synthesis of peptides were shown. Then, the benzophenone‐based unnatural amino acid derivatives were screened for their anticancer activity against HeLa (cervical cancer cell line), HCT116 (human colon tumor cell line), and LN229 (human glioblastoma cell line) cells. Three benzophenone‐based amino acid derivatives have been identified as exhibiting preliminary anticancer activity in HCT116 and HeLa cancer cell lines (IC 50 value of about 10 µM in HeLa cells). Additionally, the benzophenone‐based amino acid motifs were screened for their ability to sense metal cations, and the preliminary results are shown. Generally, benzophenone motifs are prevalent in natural products and pharmacologically relevant or bioactive molecules, and Bpa is a well‐known photolabelling molecule. Accordingly, this work contributes to the libraries of benzophenones and benzophenone‐based noncanonical amino acid motifs.",
+          "authors": "Yashika Aggarwal, Deepika Khasa, Sivapriya Kirubakaran, Srinivasarao Arulananda Babu",
+          "authorDetails": [
+            {
+              "firstName": "Yashika",
+              "lastName": "Aggarwal",
+              "fullName": "Yashika Aggarwal"
+            },
+            {
+              "firstName": "Deepika",
+              "lastName": "Khasa",
+              "fullName": "Deepika Khasa"
+            },
+            {
+              "firstName": "Sivapriya",
+              "lastName": "Kirubakaran",
+              "fullName": "Sivapriya Kirubakaran"
+            },
+            {
+              "firstName": "Srinivasarao Arulananda",
+              "lastName": "Babu",
+              "fullName": "Srinivasarao Arulananda Babu"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1002/ejoc.71049",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1002/ejoc.71049",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "gce-core"
+          ],
+          "publicationDate": "2026-12-14",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-14",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "mammalian"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "application"
+            ],
+            "innovation": [],
+            "application": [
+              "therapeutics"
+            ]
+          }
+        },
+        {
+          "id": "DOI:10.1021/acs.biochem.6c00506",
+          "doi": "10.1021/acs.biochem.6c00506",
+          "title": "Discovery of a Fluoroacetamide Amino Acid Side Chain That Optimally Staples Peptides via Fluorine-Thiol Displacement Reaction",
+          "journal": "Biochemistry",
+          "abstract": "Abstract Stapled peptides are promising molecular probes and therapeutic candidates for targeting intracellular protein–protein interactions mediated by α-helical interfaces. Yet, many stapled peptides, including those prepared by traditional hydrocarbon ring-closing metathesis (RCM), exhibit limited membrane permeability and require metal catalysts during synthesis. To address these limitations, we previously developed a catalyst-free fluorine-thiol displacement reaction (FTDR)-based stapling strategy that improves peptide helicity, on-target affinity, and cellular uptake. Nevertheless, the previous FTDR-stapling focused on the fluoroacetamide amino acid with a side chain length of only one methylene unit (n = 1). In this study, we hypothesized that fluoroacetamide side-chain length affects FTDR stapling efficiency, the resulting peptides’ helical folding, as well as the related biological activities. Using Axin-derived peptides and the Notch inhibitory peptide SAHM1 as model systems, we systematically evaluated unnatural amino acids containing one to four methylene units (n = 1–4) between the amide and α-carbon. We found that peptides incorporating 2,4-diaminobutyric acid (DAB)-based fluoroacetamide residues (n = 2) consistently produced satisfactory macrocyclization and the strongest α-helicity among all variants tested. Compared with the previously used 2,3-diaminopropionate (DAP)-based design (n = 1), the extended DAB side chain significantly enhanced peptide folding and stapling performance. More importantly, these better-folded Axin peptide helices display potentially enhanced binding affinities with their targeted protein β-catenin and improved cellular uptake. These findings establish the amino acid side-chain length as a key determinant for optimizing FTDR-stapled peptides. The discovery of DAB-based side chain (n = 2) could guide future design and development of FTDR-stapled peptides for a diverse set of intracellular protein interactions that are important for human diseases.",
+          "authors": "Hailey Lightle, Pietro Chiarantoni, Nirvanie R. Singh, Jennifer Noorollah, Abigail L. E. Young, Femil Shajan, Vincenzo Carnevale, Rongsheng E. Wang",
+          "authorDetails": [
+            {
+              "firstName": "Hailey",
+              "lastName": "Lightle",
+              "fullName": "Hailey Lightle"
+            },
+            {
+              "firstName": "Pietro",
+              "lastName": "Chiarantoni",
+              "fullName": "Pietro Chiarantoni"
+            },
+            {
+              "firstName": "Nirvanie R.",
+              "lastName": "Singh",
+              "fullName": "Nirvanie R. Singh"
+            },
+            {
+              "firstName": "Jennifer",
+              "lastName": "Noorollah",
+              "fullName": "Jennifer Noorollah"
+            },
+            {
+              "firstName": "Abigail L. E.",
+              "lastName": "Young",
+              "fullName": "Abigail L. E. Young"
+            },
+            {
+              "firstName": "Femil",
+              "lastName": "Shajan",
+              "fullName": "Femil Shajan"
+            },
+            {
+              "firstName": "Vincenzo",
+              "lastName": "Carnevale",
+              "fullName": "Vincenzo Carnevale"
+            },
+            {
+              "firstName": "Rongsheng E.",
+              "lastName": "Wang",
+              "fullName": "Rongsheng E. Wang"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1021/acs.biochem.6c00506",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1021/acs.biochem.6c00506",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "gce-core"
+          ],
+          "publicationDate": "2026-12-15",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-15",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "application"
+            ],
+            "innovation": [
+              "efficiency"
+            ],
+            "application": [
+              "basic-tools"
+            ]
           }
         }
       ]
     },
     "directed-evolution": {
-      "lastAttempt": "2026-12-14T17:34:41.474012+00:00",
-      "fromDate": "2025-12-14",
-      "lastSuccess": "2026-12-14T17:34:41.474012+00:00",
+      "lastAttempt": "2026-12-15T21:46:45.692282+00:00",
+      "fromDate": "2025-12-15",
+      "lastSuccess": "2026-12-15T21:46:45.692282+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -18267,7 +18693,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 3,
+          "citations": 4,
           "url": "https://doi.org/10.1186/s12934-026-02996-x",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1186/s12934-026-02996-x",
@@ -21414,10 +21840,10 @@
       ]
     },
     "enzyme-engineering": {
-      "lastAttempt": "2026-12-14T17:34:41.474012+00:00",
-      "fromDate": "2025-12-14",
+      "lastAttempt": "2026-12-15T21:46:45.692282+00:00",
+      "fromDate": "2025-12-15",
       "status": "ok",
-      "lastSuccess": "2026-12-14T17:34:41.474012+00:00",
+      "lastSuccess": "2026-12-15T21:46:45.692282+00:00",
       "toDate": "2026-09-30",
       "papers": [
         {
@@ -22867,7 +23293,10 @@
             "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a799/13763027/8f2fc4588543/ijms-27-09682-g001.webp",
             "kind": "正文插图",
             "caption": "Figure 1 Schematic comparison of the molecular processes that form and maintain functional catalysts in four representative enzyme classes. In cytochrome P450s, heme incorporation forms the holoenzyme, while redox-partner interactions determine productive coupling or uncoupling. In zymogenic proteases, prodomain cleavage activates the zymogen, whereas autolysis causes self-digestion of the mature enzyme. In fungal cellulases, host-dependent site-specific post-translational modifications (PTMs) generate distinct proteoforms, whose modular organization supports coordinated enzyme function. In lytic polysaccharide monooxygenases (LPMOs), signal-peptide removal exposes the N-terminal histidine (H1), and copper loading establishes the histidine-brace active site. Histidine methylation can protect fungal LPMOs from oxidative damage. Productive turnover requires reduction in the copper center, whereas off-pathway oxidative chemistry can cause oxidative inactivation by damaging the histidine brace.",
-            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13763027/"
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13763027/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-14T17:50:44.091585+00:00"
           }
         },
         {
@@ -22952,7 +23381,7 @@
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13551031/",
             "provider": "pmc",
             "match": "pmcid",
-            "checkedAt": "2026-12-10T03:01:51.243480+00:00"
+            "checkedAt": "2026-12-14T17:50:44.091585+00:00"
           }
         },
         {
@@ -23193,7 +23622,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 0,
+          "citations": 1,
           "url": "https://doi.org/10.1021/acs.jafc.6c06419",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/acs.jafc.6c06419",
@@ -23410,7 +23839,10 @@
             "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3ebb/13741103/006b6fe7ba8f/ADMA-38-e75120-g001.webp",
             "kind": "摘要图",
             "caption": "Genetically encoded enzyme building blocks self‐assemble into monodisperse, carrier‐free protein beads via a droplet‐based formulation strategy. These programmable catalytic particles enable modular continuous‐flow biocatalysis, from single‐enzyme reactions to multi‐enzyme cascades and bead–bead coupled reactor systems.",
-            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13741103/"
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13741103/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-14T17:50:44.091585+00:00"
           }
         },
         {
@@ -24114,6 +24546,15 @@
             "application": [
               "protein-function"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1a71/12938175/9548612be0a5/biomolecules-16-00206-g001.jpg",
+            "kind": "正文插图",
+            "caption": "Figure 1 Sequences alignment analysis of CsCE and AGEs. (HcAGE GeneBank:  WP_066094377.1 , RhAGE GenBank: MBC7707085.1, PbAGE GenBank: HXI59021.1, BbAGE GenBank: MBC7380411.1).",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12938175/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -24714,6 +25155,15 @@
               "selectivity"
             ],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b64a/13497621/ac67cd55fc97/253_2026_13860_Fig1_HTML.webp",
+            "kind": "正文插图",
+            "caption": "Fig. 1 a  Formation of the transglycosylation product lacto- N -fucopentaose (LNFP II) and the hydrolysis product fucose (Fuc) catalyzed by WT  Sp GH29 C  in the reaction on 100 mM 3-fucosyllactose (3FL) and 100 mM lacto- N -tetraose (LNT) given as molar yields based on the starting donor substrate concentration.  b  Scheme of the reaction displaying the desired transglycosylation (T) reaction alongside the unwanted substrate (primary) and product (secondary) hydrolysis (H) reactions. Reactions are drawn for the LNT acceptor; equivalent reactions for the lacto- N -neotetraose (LNnT) acceptor result in formation of LNFP III",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13342150/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -24857,6 +25307,15 @@
             ],
             "innovation-ee": [],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4182/13497049/c526bc605d41/253_2026_13888_Fig1_HTML.webp",
+            "kind": "正文插图",
+            "caption": "Fig. 1 Schematic representation of different methods of industrial transamination. 1, batch production with whole cells in reaction medium; 2, improvement of approach 1 by employing smart amino donors; 3, improvement of approach 1 by switching to a continuous production",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13236833/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -24949,6 +25408,15 @@
             "application": [
               "basic-tools"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/aa8a/13361086/a163a86f8706/ijms-27-05695-g001a.jpg",
+            "kind": "正文插图",
+            "caption": "Figure 1 Synergistic Structural Determinants of Enzyme Thermostability ( A ) Internal structural view of thermophilic enzymes; ( B ) Comparative structural analysis; ( C ) Energetic topography.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13361086/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -25031,6 +25499,15 @@
               "catalytic-efficiency"
             ],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/20a3/13576216/e32ac0743d9b/12896_2026_1173_Fig1_HTML.webp",
+            "kind": "正文插图",
+            "caption": "Fig. 1 Scheme of the workflow used in the present study. A representation of the chemical reaction of PET hydrolysis is shown on the top panel. On the bottom panel, the protein engineering workflow used in this study is shown. Scheme created with BioRender.com",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13576216/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -25088,6 +25565,15 @@
             ],
             "innovation-ee": [],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d879/13363595/fd3649370531/molecules-31-02359-g001.jpg",
+            "kind": "正文插图",
+            "caption": "Figure 1 Current challenges in enzyme design for experiments, which can be sub-divided in for major categories: tailoring enzyme properties, computational methods, experimental validation, and data quality. The figure highlights that enzyme engineering is a multidisciplinary field where progress depends on balancing accurate data, advanced computational modeling, effective experimental validation, and the ability to tailor enzyme properties for specific applications. Overcoming these challenges is essential for developing robust enzymes for industrial, environmental, and biomedical applications. The data quality is important for training data sets for AI tools. Ideally, these data should include negative results. Based on the experimental data, transition state barriers could be calculated by MD or QM/MM methods. Protein or fold designs with increased stability and activity could be generated with AI-based tools such as AF3, ESMFold, or RoseTTAFold. The interaction with experimental biochemistry is important to validated to computer-based novel designs. This might include determination of the protein melting temperature to confirm an increased protein stability or for instance an e",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13363595/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -25183,6 +25669,15 @@
               "catalytic-efficiency"
             ],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/288d/13354739/2451efa265c4/40643_2026_1096_Fig1_HTML.jpg",
+            "kind": "正文插图",
+            "caption": "Fig. 1 Timeline of AI and automation technologies in enzyme engineering. Abbreviations: CNN, Convolutional Neural Network; CP, Colony Picking. FACS, Fluorescence-Activated Cell Sorter; GAN, Generative Adversarial Network; GBA, Global Biofoundry Alliance; GP, Gaussian Process; HPLC, High Performance Liquid Chromatography; LH, Liquid Handling; ML, Machine Learning; RF, Random Forest; SVM, Support Vector Machine; VAE, Variational Autoencoder; XGBoost, Extreme Gradient Boosting",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13354739/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           }
         },
         {
@@ -25952,9 +26447,9 @@
       ]
     },
     "ultrasound-prodrug": {
-      "lastAttempt": "2026-12-14T17:34:41.474012+00:00",
-      "fromDate": "2025-12-14",
-      "lastSuccess": "2026-12-14T17:34:41.474012+00:00",
+      "lastAttempt": "2026-12-15T21:46:45.692282+00:00",
+      "fromDate": "2025-12-15",
+      "lastSuccess": "2026-12-15T21:46:45.692282+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -33081,6 +33576,82 @@
             ],
             "application": [
               "imaging",
+              "therapeutics"
+            ]
+          }
+        },
+        {
+          "id": "DOI:10.1016/j.cclet.2026.113799",
+          "doi": "10.1016/j.cclet.2026.113799",
+          "title": "Ultrasound-triggered NO generation in copper-regulated ZIF nanoreactors for ferroptosis-amplified immunotherapy",
+          "journal": "Chinese Chemical Letters",
+          "abstract": "",
+          "authors": "Yao Meng, Yixin Wang, Jian Jiang, Chunyu Yang, Zhuoran Yang, Zhengbao Zha, Wei Guo",
+          "authorDetails": [
+            {
+              "firstName": "Yao",
+              "lastName": "Meng",
+              "fullName": "Yao Meng"
+            },
+            {
+              "firstName": "Yixin",
+              "lastName": "Wang",
+              "fullName": "Yixin Wang"
+            },
+            {
+              "firstName": "Jian",
+              "lastName": "Jiang",
+              "fullName": "Jian Jiang"
+            },
+            {
+              "firstName": "Chunyu",
+              "lastName": "Yang",
+              "fullName": "Chunyu Yang"
+            },
+            {
+              "firstName": "Zhuoran",
+              "lastName": "Yang",
+              "fullName": "Zhuoran Yang"
+            },
+            {
+              "firstName": "Zhengbao",
+              "lastName": "Zha",
+              "fullName": "Zhengbao Zha"
+            },
+            {
+              "firstName": "Wei",
+              "lastName": "Guo",
+              "fullName": "Wei Guo"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1016/j.cclet.2026.113799",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1016/j.cclet.2026.113799",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "ultrasound-prodrug"
+          ],
+          "publicationDate": "2026-12",
+          "datePrecision": "month",
+          "dateSource": "print",
+          "onlinePublicationDate": "",
+          "printPublicationDate": "2026-12",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "payload": [
+              "immuno"
+            ],
+            "mechanism": [],
+            "nature": [],
+            "application": [
               "therapeutics"
             ]
           }
