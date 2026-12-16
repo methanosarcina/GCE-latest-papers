@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-15T21:39:43.138103+00:00",
+  "updated": "2026-12-16T13:27:40.886784+00:00",
   "windowDays": 365,
-  "fromDate": "2025-12-15",
-  "toDate": "2026-12-15",
+  "fromDate": "2025-12-16",
+  "toDate": "2026-12-16",
   "topics": {
     "gce-core": {
       "papers": [
@@ -124,7 +124,6 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "access_restricted",
           "figure": {
             "url": "assets/publisher/e9e34dc544aa526dfc4325d94b856dd4.png",
             "kind": "期刊目录图",
@@ -139,7 +138,8 @@
             "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/achre4/pap/10.1021_acs.accounts.6c00714/1/ar6c00714_0007.png",
             "sha256": "e9e34dc544aa526dfc4325d94b856dd44986cf50a7ac542f11b6d83e1d7b27ad",
             "checkedAt": "2026-12-15T22:18:18.695255+00:00"
-          }
+          },
+          "publisherImageStatus": "access_restricted"
         },
         {
           "id": "MED:43183035",
@@ -307,7 +307,6 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "access_restricted",
           "figure": {
             "url": "assets/publisher/3982406b42da540db236da6e3aa04576.png",
             "kind": "期刊目录图",
@@ -322,7 +321,8 @@
             "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c23464/1/ja6c23464_0007.png",
             "sha256": "3982406b42da540db236da6e3aa04576b4ed2fd7a12d9d69495617937bea19f1",
             "checkedAt": "2026-12-15T22:18:18.695255+00:00"
-          }
+          },
+          "publisherImageStatus": "access_restricted"
         },
         {
           "id": "MED:43182891",
@@ -1699,7 +1699,6 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred",
           "figure": {
             "url": "assets/publisher/4d6c962d717c821967068ace7c9b2e86.png",
             "kind": "期刊目录图",
@@ -1714,7 +1713,8 @@
             "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/inocaj/65/49/10.1021_acs.inorgchem.6c04068/1/ic6c04068_0007.png",
             "sha256": "4d6c962d717c821967068ace7c9b2e8692ae43e86166278744e23aa8ca2a6ec5",
             "checkedAt": "2026-12-15T22:18:18.695255+00:00"
-          }
+          },
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:43117118",
@@ -13838,6 +13838,7 @@
           "topics": [
             "gce-core"
           ],
+          "figure": null,
           "publisherImageStatus": "no_graphic_detected"
         },
         {
@@ -13942,6 +13943,12 @@
           "topics": [
             "gce-core"
           ],
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/cc34/13425207/b64ac198dac9/D02FFD45-2F22-495e-BB54-886DD754ED5F-F001.jpg",
+            "kind": "正文插图",
+            "caption": "图1 天然产物活性成分筛选技术及不同生物亲和垂钓材料 Screening active components from natural products and different bioaffinity fishing materials MOFs： metal-organic frameworks. Fig. 1",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13425207/"
+          },
           "publisherImageStatus": "no_graphic_detected"
         },
         {
@@ -15438,6 +15445,12 @@
           "topics": [
             "gce-core"
           ],
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/fda8/13486785/1219ba865aba/41467_2026_75445_Fig1_HTML.jpg",
+            "kind": "正文插图",
+            "caption": "Fig. 1 Conceptual framework of the long-term field experiment assessing the impacts of pesticide diversity on soil antibiotic resistome. We established a long-term field trial applying four widely used pesticides to create a gradient of pesticide diversity. Soil samples were collected for properties characterization and total community metagenomic sequencing. In parallel, bioorthogonal non-canonical amino acid tagging coupled with fluorescence-activated cell sorting (BONCAT–FACS) was employed to isolate translationally active microbial populations for targeted metagenomic analysis. Both total and active metagenomes were used to profile antibiotic resistance genes (ARGs), bacterial community composition, and ecological risk indicators, including high-risk ARGs, mobile genetic elements (MGEs), and virulence factor genes (VFGs). To elucidate underlying mechanisms, we identified key taxa associated with ARG enrichment at low pesticide diversity, and validated horizontal gene transfer (HGT) as a dominant mechanism under high pesticide diversity through culture-based conjugation assays using model bacterial strains carrying resistance plasmids, alongside transcriptomic profiling of stres",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13486785/"
+          },
           "publisherImageStatus": "no_graphic_detected"
         },
         {
@@ -16194,6 +16207,7 @@
           "topics": [
             "gce-core"
           ],
+          "figure": null,
           "publisherImageStatus": "no_graphic_detected"
         },
         {
@@ -28104,7 +28118,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "access_restricted"
         },
         {
           "id": "MED:42948735",
@@ -32522,7 +32536,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:41558005",
@@ -35065,6 +35079,7 @@
           "onlinePublicationDate": "",
           "printPublicationDate": "2026-01",
           "pubTypes": [
+            "Research Support, Non-U.S. Gov't",
             "research-article",
             "Journal Article"
           ],
@@ -35316,7 +35331,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1230304",
@@ -35421,7 +35436,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:41436063",
@@ -36021,7 +36036,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42064605",
@@ -36509,7 +36524,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:41477210",
@@ -37745,7 +37760,7 @@
           "datePrecision": "day",
           "dateSource": "online",
           "onlinePublicationDate": "2026-11-04",
-          "printPublicationDate": "",
+          "printPublicationDate": "2026-12-16",
           "categories": {
             "type": [
               "research"
@@ -42322,7 +42337,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 2,
+          "citations": 3,
           "url": "https://doi.org/10.1021/acs.jmedchem.6c00202",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/acs.jmedchem.6c00202",
@@ -43862,17 +43877,32 @@
               "basic-tools"
             ]
           },
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "figure": {
+            "url": "assets/publisher/5147a625f3eb96c815253475989c66f9.png",
+            "kind": "期刊目录图",
+            "provider": "publisher-rss",
+            "source": "https://pubs.acs.org/bichaw/article/doi/10.1021/acs.biochem.6c00506/5494691/Discovery-of-a-Fluoroacetamide-Amino-Acid-Side",
+            "feedSource": "https://pubs.acs.org/rss/bichaw/asap.xml",
+            "doi": "10.1021/acs.biochem.6c00506",
+            "match": "exact-doi",
+            "evidence": "Publisher-designated RSS article image",
+            "caption": "出版社官方 RSS 为该 DOI 提供的期刊配图。",
+            "storage": "local",
+            "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/bichaw/pap/10.1021_acs.biochem.6c00506/1/bi6c00506_0007.png",
+            "sha256": "5147a625f3eb96c815253475989c66f98333361e878cd47501e6fa2ea1f20bf6",
+            "checkedAt": "2026-12-16T13:58:06.324492+00:00"
+          }
         }
       ],
       "total": 265,
       "cursor": null,
-      "query": "TITLE_ABS:(\"genetic code expansion\" OR \"non-canonical amino acid\" OR \"noncanonical amino acid\" OR \"unnatural amino acid\" OR \"amber suppression\" OR \"orthogonal translation\" OR \"orthogonal aminoacyl-tRNA synthetase\" OR \"orthogonal tRNA synthetase\") AND FIRST_PDATE:[2025-12-15 TO 2026-12-15]",
+      "query": "TITLE_ABS:(\"genetic code expansion\" OR \"non-canonical amino acid\" OR \"noncanonical amino acid\" OR \"unnatural amino acid\" OR \"amber suppression\" OR \"orthogonal translation\" OR \"orthogonal aminoacyl-tRNA synthetase\" OR \"orthogonal tRNA synthetase\") AND FIRST_PDATE:[2025-12-16 TO 2026-12-16]",
       "complete": true,
-      "updated": "2026-12-15T21:39:43.138103+00:00",
+      "updated": "2026-12-16T13:27:40.886784+00:00",
       "crossrefCount": 100,
-      "crossrefUpdated": "2026-12-15T21:46:45.692282+00:00",
-      "imageCount": 116
+      "crossrefUpdated": "2026-12-16T13:31:12.007641+00:00",
+      "imageCount": 119
     },
     "directed-evolution": {
       "papers": [
@@ -44207,7 +44237,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1388897",
@@ -44301,7 +44331,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:43156126",
@@ -45488,7 +45518,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:43111715",
@@ -45646,7 +45676,11 @@
               "fullName": "Reep D",
               "lastName": "Reep",
               "firstName": "Daniel",
-              "initials": "D"
+              "initials": "D",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0009-7638-9538"
+              }
             },
             {
               "fullName": "Zheng J",
@@ -49839,7 +49873,6 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "host_deferred",
           "figure": {
             "url": "assets/publisher/0e2dd875b545d228d6afa16ff65c5c32.png",
             "kind": "期刊目录图",
@@ -49854,7 +49887,8 @@
             "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/asbcd6/15/11/10.1021_acssynbio.6c00630/1/sb6c00630_abs.png",
             "sha256": "0e2dd875b545d228d6afa16ff65c5c32620b5abaebc5f7446ac73465b06cd342",
             "checkedAt": "2026-12-12T17:34:24.507137+00:00"
-          }
+          },
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:43013018",
@@ -52049,7 +52083,6 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "host_deferred",
           "figure": {
             "url": "assets/publisher/4eda95e0386a735a85a481b1aee06085.webp",
             "kind": "摘要图",
@@ -52066,7 +52099,8 @@
             "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13821786.1/ANIE-65-e8507021-g004.webp",
             "sha256": "4eda95e0386a735a85a481b1aee06085a2a60eb847f89a1059805dbdba5e52ef",
             "checkedAt": "2026-12-15T22:18:18.695255+00:00"
-          }
+          },
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42990603",
@@ -53861,6 +53895,7 @@
           "topics": [
             "directed-evolution"
           ],
+          "figure": null,
           "publisherImageStatus": "no_graphic_detected"
         },
         {
@@ -56767,6 +56802,12 @@
           "topics": [
             "directed-evolution"
           ],
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7c45/13715307/1f549917f9f6/gr1.webp",
+            "kind": "正文插图",
+            "caption": "Fig. 1 Schematic illustration of four major classes of CRISPR-derived molecular editing tools. a.  DSB-mediated editing. Wild-type Cas9 guided by sgRNA generates DNA double-strand breaks (DSBs) via its HNH and RuvC nuclease domains. DSB repair through endogenous cellular pathways enables targeted gene knock-out or exogenous sequence insertion.  b.  Transcriptional modulators. Catalytically dead Cas9 (dCas9) loses nuclease activity; fusion with effector domains such as VP64 (CRISPRa, transcriptional activation) or KRAB (CRISPRi, transcriptional inhibition) achieves programmable modulation of endogenous gene expression without DNA cleavage.  c.  Base editors (BEs). A nickase Cas9 (nCas9) is fused to a deaminase domain. Cytosine base editor (CBE) mediates C•G-to-T•A conversion, while adenine base editor (ABE) catalyzes A•T-to-G•C base conversion, enabling precise single-base substitution without inducing DSBs.  d.  Prime editor (PE). The complex consists of nCas9 and reverse transcriptase, together with pegRNA that encodes both target recognition and desired edit information. Prime editing supports flexible genetic modifications, including small insertions (∼40 bp), small deletions (∼",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13715307/"
+          },
           "publisherImageStatus": "host_deferred"
         },
         {
@@ -56927,6 +56968,12 @@
           "topics": [
             "directed-evolution"
           ],
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/bf4b/13665343/140edd5adc7e/ijms-27-08788-g001.webp",
+            "kind": "正文插图",
+            "caption": "Figure 1 Thermostable CAZymes for high-temperature biomanufacturing: an overview. Renewable starch-based and lignocellulosic biomasses are processed under high-temperature, high-solids, and inhibitor-rich conditions, defining stringent operational windows for industrial CAZymes. Molecular features such as improved core packing, extended ion-pair networks and metal-ion binding provide baseline thermostability, which is further refined by rational design, directed evolution, consensus/ancestral approaches, AI-assisted design–build–test–learn cycles, and synthetic-biology-enabled chassis engineering. Engineered thermophilic amylases enable efficient starch liquefaction at 90–105 °C with reduced enzyme loading, while modular thermostable cellulase systems (endoglucanases, cellobiohydrolases, β-glucosidases and lytic polysaccharide monooxygenases (LPMOs)) operate at ≥60 °C on pretreated, high-solids lignocellulosic slurries. Integration of these enzymes and systems into thermophilic processes supports programmable high-temperature biomanufacturing of fermentable sugars, platform chemicals, and bio-based fuels/materials with improved sugar titers, lower steam consumption, and reduced enz",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13665343/"
+          },
           "publisherImageStatus": "no_graphic_detected"
         },
         {
@@ -57751,7 +57798,6 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "host_deferred",
           "figure": {
             "url": "assets/publisher/8f51eba3fbfee3827a4ff2d2568dbbc2.webp",
             "kind": "摘要图",
@@ -57768,7 +57814,8 @@
             "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13663891.1/ga1.webp",
             "sha256": "8f51eba3fbfee3827a4ff2d2568dbbc25124387c68104477a6eea93757118107",
             "checkedAt": "2026-12-15T22:18:18.695255+00:00"
-          }
+          },
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1322714",
@@ -58801,6 +58848,12 @@
           "topics": [
             "directed-evolution"
           ],
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/37aa/13585340/50dedd89c6e2/pcbi.1014713.g002.webp",
+            "kind": "正文插图",
+            "caption": "10.1371/journal.pcbi.1014713.g002 Fig 2 Demonstration of landscape transformations. Examples of  A:  smooth and  B:  rugged landscapes.  C:  Example Fourier basis.  D–E:  Smooth and rugged landscapes transformed into Fourier space with the example basis.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13585340/"
+          },
           "publisherImageStatus": "no_graphic_detected"
         },
         {
@@ -60232,7 +60285,6 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "host_deferred",
           "figure": {
             "url": "assets/publisher/fc16000e25ac9e12214c41a02503a839.webp",
             "kind": "摘要图",
@@ -60249,7 +60301,8 @@
             "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13572967.1/CBIC-27-e70489-g011.webp",
             "sha256": "fc16000e25ac9e12214c41a02503a8395269f1bc36211adefd171f15b5504f5a",
             "checkedAt": "2026-12-15T22:18:18.695255+00:00"
-          }
+          },
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42715967",
@@ -61633,7 +61686,6 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "host_deferred",
           "figure": {
             "url": "assets/publisher/ce8e06ca0ed4419ab031e2b6091876df.webp",
             "kind": "摘要图",
@@ -61650,7 +61702,8 @@
             "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13531289.2/d6sc04510c-ga.webp",
             "sha256": "ce8e06ca0ed4419ab031e2b6091876df1fe04ba6be5e7897bbc89c701a73c313",
             "checkedAt": "2026-12-12T17:34:24.507137+00:00"
-          }
+          },
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42648289",
@@ -61886,7 +61939,6 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "host_deferred",
           "figure": {
             "url": "assets/publisher/8b9256f58c42ed416a489d826ecdd2df.webp",
             "kind": "摘要图",
@@ -61903,7 +61955,8 @@
             "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13857416.1/nihms-2216341-f0007.webp",
             "sha256": "8b9256f58c42ed416a489d826ecdd2df55cd6eb01eae2ecded2fa85a80ff176b",
             "checkedAt": "2026-12-15T22:18:18.695255+00:00"
-          }
+          },
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:43046182",
@@ -62498,7 +62551,6 @@
             "sha256": "1506c1af19be828b6feba1794acc6f50cfdf764e12d7f41a18cef45c33925adb",
             "checkedAt": "2026-12-12T17:34:24.507137+00:00"
           },
-          "publisherImageStatus": "host_deferred",
           "fallbackFigure": {
             "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9af4/13647067/d0bf5b9c9796/d6cb00180g-ga.webp",
             "kind": "正文插图",
@@ -62507,7 +62559,8 @@
             "provider": "pmc",
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
-          }
+          },
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42621778",
@@ -69013,7 +69066,6 @@
             "sha256": "58175b00252fe76600dbac2954226dc0a38a53b37526acbcb6c5da098eceb957",
             "checkedAt": "2026-12-12T17:34:24.507137+00:00"
           },
-          "publisherImageStatus": "host_deferred",
           "fallbackFigure": {
             "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2675/13423218/b081d500593d/d6ra03129c-ga.jpg",
             "kind": "正文插图",
@@ -69022,7 +69074,8 @@
             "provider": "pmc",
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
-          }
+          },
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42393358",
@@ -71587,7 +71640,6 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "host_deferred",
           "figure": {
             "url": "assets/publisher/6b045772e243f80a1d91c0fae4695855.jpg",
             "kind": "摘要图",
@@ -71604,7 +71656,8 @@
             "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13311991.1/ga1.jpg",
             "sha256": "6b045772e243f80a1d91c0fae46958555dcd533b2993936c0fbbfa6a48f25d97",
             "checkedAt": "2026-12-12T17:34:24.507137+00:00"
-          }
+          },
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42312546",
@@ -72600,7 +72653,6 @@
             "sha256": "a116b09bb7d85746ce901b3eede3ef3ed7847edb2984301e7adf73bf61728b74",
             "checkedAt": "2026-12-12T17:34:24.507137+00:00"
           },
-          "publisherImageStatus": "host_deferred",
           "fallbackFigure": {
             "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5de3/13170745/aac222a90d18/d5cs01387a-ga.jpg",
             "kind": "正文插图",
@@ -72609,7 +72661,8 @@
             "provider": "pmc",
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
-          }
+          },
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1248359",
@@ -78189,7 +78242,6 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "host_deferred",
           "figure": {
             "url": "assets/publisher/219de194bd35ec4625bc1757873789de.jpg",
             "kind": "摘要图",
@@ -78206,7 +78258,8 @@
             "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13231165.1/gkag517figgra1.jpg",
             "sha256": "219de194bd35ec4625bc1757873789de25e017afecfb77aa3804d9fb0e441ec3",
             "checkedAt": "2026-12-12T17:34:24.507137+00:00"
-          }
+          },
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42179094",
@@ -80837,7 +80890,6 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "host_deferred",
           "figure": {
             "url": "assets/publisher/e78724f6d8616399ae93b4790bf8398c.jpg",
             "kind": "摘要图",
@@ -80854,7 +80906,8 @@
             "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13108544.1/CBIC-27-e70351-g010.jpg",
             "sha256": "e78724f6d8616399ae93b4790bf8398c5aa56fb18521ea8d916959e47eeaed35",
             "checkedAt": "2026-12-12T17:34:24.507137+00:00"
-          }
+          },
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42011956",
@@ -84136,7 +84189,6 @@
             "sha256": "ca52f2dfa3d8e1b5163a45da389bda739027d3275d61b846f23caf13d7308078",
             "checkedAt": "2026-12-12T17:34:24.507137+00:00"
           },
-          "publisherImageStatus": "host_deferred",
           "fallbackFigure": {
             "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d917/13189185/10a8bae9f1ac/d5sc08010j-ga.jpg",
             "kind": "正文插图",
@@ -84145,7 +84197,8 @@
             "provider": "pmc",
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
-          }
+          },
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:41843138",
@@ -84430,7 +84483,6 @@
             "sha256": "2ca6e8d13075efa9215d7b2832ad0526c0a175031d6e4fcf75886fa8fc19c8cd",
             "checkedAt": "2026-12-12T17:34:24.507137+00:00"
           },
-          "publisherImageStatus": "host_deferred",
           "fallbackFigure": {
             "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e257/12954488/f3f4c1224c41/d5cc06861d-ga.jpg",
             "kind": "正文插图",
@@ -84439,7 +84491,8 @@
             "provider": "pmc",
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
-          }
+          },
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:41846215",
@@ -90494,7 +90547,7 @@
           "doi": "10.1038/s41587-026-03007-5",
           "pmcid": "",
           "oa": false,
-          "citations": 2,
+          "citations": 8,
           "license": "",
           "url": "https://europepmc.org/article/MED/41652223",
           "authorDetails": [
@@ -91722,7 +91775,6 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "host_deferred",
           "figure": {
             "url": "assets/publisher/8d805c9fc637f7e69103e4660e647f9d.jpg",
             "kind": "摘要图",
@@ -91739,7 +91791,8 @@
             "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12887937.1/cs5c08789_0010.jpg",
             "sha256": "8d805c9fc637f7e69103e4660e647f9da85572b8e486979d11ba0c0e00274f33",
             "checkedAt": "2026-12-13T16:25:13.946098+00:00"
-          }
+          },
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:41613171",
@@ -99204,7 +99257,7 @@
               "imaging"
             ]
           },
-          "publisherImageStatus": "http_error"
+          "publisherImageStatus": "no_graphic_detected"
         },
         {
           "id": "DOI:10.1002/ange.202524718",
@@ -100886,12 +100939,12 @@
       ],
       "total": 381,
       "cursor": null,
-      "query": "TITLE_ABS:\"directed evolution\" AND TITLE_ABS:(protein OR enzyme) AND FIRST_PDATE:[2025-12-15 TO 2026-12-15]",
+      "query": "TITLE_ABS:\"directed evolution\" AND TITLE_ABS:(protein OR enzyme) AND FIRST_PDATE:[2025-12-16 TO 2026-12-16]",
       "complete": true,
-      "updated": "2026-12-15T21:39:43.138103+00:00",
+      "updated": "2026-12-16T13:27:40.886784+00:00",
       "crossrefCount": 40,
-      "crossrefUpdated": "2026-12-15T21:46:45.692282+00:00",
-      "imageCount": 109
+      "crossrefUpdated": "2026-12-16T13:31:12.007641+00:00",
+      "imageCount": 112
     },
     "enzyme-engineering": {
       "papers": [
@@ -103362,7 +103415,7 @@
         {
           "id": "MED:43008863",
           "title": "High-level de novo biosynthesis of pyridoxal 5'-phosphate in Bacillus licheniformis by systems engineering.",
-          "year": "2026",
+          "year": "2027",
           "journal": "Bioresource technology",
           "abstract": "Pyridoxal 5'-phosphate (PLP), the active form of vitamin B6, is an essential cofactor with broad applications in the pharmaceutical and food industries. However, its microbial production is hindered by intracellular toxicity, tight metabolic regulation, degradation, and limited export. This study aimed to develop an efficient de novo PLP production platform in Bacillus licheniformis by integrating metabolic, transporter, and enzyme engineering strategies. We first assessed PLP tolerance and found that B. licheniformis tolerated exogenous PLP exposure, suggesting its potential as a production host. A xylose-inducible system was then introduced to dynamically control PLP synthase expression, thereby minimizing the adverse effects of early PLP accumulation. Subsequently, PLP biosynthesis was enhanced by improving the supply of ribose 5-phosphate, glyceraldehyde 3-phosphate, and glutamine through modular pathway optimization. In parallel, PLP degradation was reduced and a heterologous transporter was introduced to promote extracellular PLP accumulation. Furthermore, protein engineering of the PLP synthase complex was performed to improve its catalytic efficiency. The resulting strain produced 1.5 g/L PLP with a productivity of 20.8 mg/L/h in a 5-L bioreactor, the highest titer reported for microbial de novo PLP production. This work offers new insight into boosting microbial PLP production and holds considerable potential for industrial applications.",
           "authors": "Wang S, Mao S, Zhang D, He Y, Wang F, Hu J, Cai D, Li L, Wang D, Zhu J, Chen S.",
@@ -103521,7 +103574,7 @@
           "datePrecision": "day",
           "dateSource": "online",
           "onlinePublicationDate": "2026-11-10",
-          "printPublicationDate": "2026-11",
+          "printPublicationDate": "2027-02",
           "pubTypes": [
             "Journal Article"
           ],
@@ -103752,10 +103805,10 @@
           "abstract": "Quantifying enzyme kinetic parameter changes upon mutations is essential for accelerating enzyme evolution. Current methods focus on predicting absolute values of kinetic parameters (turnover numbers kcat and Michaelis constants Km), yet they fail to accurately capture mutation effects. To our knowledge, no method directly models mutation effects (Δkcat and ΔKm) due to the scarcity of such training data. Moreover, these methods haven't fully exploited protein structural geometry. Here, we establish a high-quality enzyme mutation effect dataset by pairing wild-type and mutant kinetic parameters measured under identical experimental conditions via a semi-automatic procedure combining language model-assisted parsing and manual verification. Leveraging this dataset, we develop DeltaCata, a Siamese geometric graph neural network to directly predict the changes in kinetic parameters induced by residue substitutions. DeltaCata demonstrates substantial performance improvements over existing methods, especially for enzymes unseen in the training sets. Its utility is further validated through in silico beneficial mutation screening experiments using deep mutational scanning datasets. Finally, we apply DeltaCata to engineer the methyltransferase sGmOMT2, achieving up to a 7.0-fold improvement in catalytic efficiency for in vitro icaritin synthesis. These results suggest the high potential of DeltaCata for industrial enzyme engineering.",
           "authors": "Yuan Q, Zhu M, Xu P, Rao J, Cao L, Liu J, Lu Y, Yang Y.",
           "doi": "10.1038/s41467-026-79287-x",
-          "pmcid": "",
-          "oa": false,
+          "pmcid": "PMC13870288",
+          "oa": true,
           "citations": 0,
-          "license": "",
+          "license": "cc by-nc-nd",
           "url": "https://europepmc.org/article/MED/43187601",
           "authorDetails": [
             {
@@ -103902,7 +103955,7 @@
           "onlinePublicationDate": "2026-11-05",
           "printPublicationDate": "2026-11",
           "pubTypes": [
-            "IM",
+            "research-article",
             "Journal Article"
           ],
           "categories": {
@@ -103924,6 +103977,15 @@
           "topics": [
             "enzyme-engineering"
           ],
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/59a4/13870288/d570cac68b54/41467_2026_79287_Fig1_HTML.webp",
+            "kind": "正文插图",
+            "caption": "Fig. 1 The DeltaCata-DB benchmark dataset of enzyme kinetic parameter changes upon mutations. a  The workflow to establish DeltaCata-DB.  k cat  and  K m  entries were collected from BRENDA and SABIO-RK, followed by a data filter for quality control. The Llama 3.1 language model and regular expressions were applied to extract buffer, pH, temperature and mutation information from unstructured texts, followed by careful manual review to ensure accuracy. A mutation effect entry was constructed by pairing wild-type and mutant kinetic parameters from the same enzymatic reaction conducted under identical experimental conditions.  b  The statistics of DeltaCata-DB.  c  Density plots of Δ k cat  and Δ K m  values in DeltaCata-DB.  d  Correlations between residue conservation changes of mutations and the resulting kinetic parameter changes (increased/decreased conservation:  k cat ,  n  = 382/10,308;  K m ,  n  = 459/13,469).  e  Correlations between structural locations of mutations and the resulting absolute values of kinetic parameter changes (buried/surface residues:  k cat ,  n  = 5944/4746;  K m ,  n  = 7708/6220). In each boxen plot in ( d ) and ( e ), the first (core) box spans from",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13870288/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-16T13:51:54.718585+00:00"
+          },
           "publisherImageStatus": "no_graphic_detected"
         },
         {
@@ -119028,7 +119090,7 @@
           "doi": "10.1039/d5cs00678c",
           "pmcid": "",
           "oa": false,
-          "citations": 0,
+          "citations": 1,
           "license": "",
           "url": "https://europepmc.org/article/MED/41773995",
           "authorDetails": [
@@ -128964,12 +129026,12 @@
       ],
       "total": 193,
       "cursor": null,
-      "query": "TITLE_ABS:\"enzyme engineering\" AND TITLE_ABS:(\"amino acid\" OR protein) AND FIRST_PDATE:[2025-12-15 TO 2026-12-15]",
+      "query": "TITLE_ABS:\"enzyme engineering\" AND TITLE_ABS:(\"amino acid\" OR protein) AND FIRST_PDATE:[2025-12-16 TO 2026-12-16]",
       "complete": true,
-      "updated": "2026-12-15T21:39:43.138103+00:00",
+      "updated": "2026-12-16T13:27:40.886784+00:00",
       "crossrefCount": 21,
-      "crossrefUpdated": "2026-12-15T21:46:45.692282+00:00",
-      "imageCount": 54
+      "crossrefUpdated": "2026-12-16T13:31:12.007641+00:00",
+      "imageCount": 55
     },
     "ultrasound-prodrug": {
       "papers": [
@@ -129369,7 +129431,6 @@
           "topics": [
             "ultrasound-prodrug"
           ],
-          "publisherImageStatus": "host_deferred",
           "figure": {
             "url": "assets/publisher/920290897f8438d756359b1d06852153.png",
             "kind": "期刊目录图",
@@ -129384,6 +129445,190 @@
             "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/abseba/12/12/10.1021_acsbiomaterials.6c01293/1/ab-2026-012937_0013.png",
             "sha256": "920290897f8438d756359b1d068521538d96cc1406af95d884e2236b85d1c2a6",
             "checkedAt": "2026-12-15T22:18:18.695255+00:00"
+          },
+          "publisherImageStatus": "host_deferred"
+        },
+        {
+          "id": "MED:43189941",
+          "title": "Protein mechanics drives dynamic remodelling in microbubble-embedded protein hydrogels.",
+          "year": "2026",
+          "journal": "RSC applied polymers",
+          "abstract": "Globular proteins possess robust and tuneable mechanical properties alongside inherent biological functionality, making them attractive building blocks for cross-linked protein hydrogels. These hydrogels are highly responsive materials whose properties can be modulated through protein unfolding within the cross-linked network. Here, we investigate the impact of increasing protein force lability through intramolecular disulphide bond reduction in a chemically cross-linked bovine serum albumin (BSA) hydrogel containing embedded microbubbles (MBs). The protein network provides a tunable scaffold with controllable stiffness and architecture, while the MBs offer a potential vehicle for ultrasound-triggered drug release. In this study, we investigate how increasing protein force lability affects the structure and mechanics of the resulting hydrogel-MB composite. Rheology and small-angle neutron scattering (SANS) were used to characterise both the mechanical properties and the network structure across nano and mesoscopic length scales. Optical microscopy shows that MBs remain stable within the hydrogel throughout the rheology and SANS experiments, with only a 5% reduction in MB number after 6 hours. Rheological measurements reveal that the reduction in BSA hydrogel stiffness is driven primarily by the transition of BSA from a mechanically robust to a force-labile state. Correspondingly, SANS demonstrates that increasing protein force lability through disulphide bond reduction remodels network architecture reducing the population of large fractal-like clusters and altering mesoscale organisation. The force-labile BSA network exhibits a lower population of large clusters than the native BSA hydrogel network, and the presence of MBs further decreases cluster number while increasing cluster size. Collectively, these findings demonstrate that force-induced protein unfolding drives dynamic remodelling of protein hydrogel architecture and mechanics, while embedded microbubbles provide an additional route for tuning network structure. Understanding how embedded MBs influence protein scaffold structure across multiple length scales is crucial for the rational design of next-generation materials for targeted and controlled therapeutic delivery.",
+          "authors": "Brown CP, Hughes MDG, Mahmoudi N, Coletta PL, Peyman S, Evans S, Dougan L.",
+          "doi": "10.1039/d6lp00360e",
+          "pmcid": "PMC13866107",
+          "oa": true,
+          "citations": 0,
+          "license": "cc by",
+          "url": "https://europepmc.org/article/MED/43189941",
+          "authorDetails": [
+            {
+              "fullName": "Brown CP",
+              "lastName": "Brown",
+              "firstName": "Christa P",
+              "initials": "CP",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6551-3953"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Physics and Astronomy, Faculty of Engineering and Physical Sciences, University of Leeds Leeds UK L.Dougan@leeds.ac.uk."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hughes MDG",
+              "lastName": "Hughes",
+              "firstName": "Matt D G",
+              "initials": "MDG",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5838-7939"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Physics and Astronomy, Faculty of Engineering and Physical Sciences, University of Leeds Leeds UK L.Dougan@leeds.ac.uk."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mahmoudi N",
+              "lastName": "Mahmoudi",
+              "firstName": "Najet",
+              "initials": "N",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4936-6911"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "ISIS Neutron and Muon Spallation Source, STFC Rutherford Appleton Laboratory Oxfordshire UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Coletta PL",
+              "lastName": "Coletta",
+              "firstName": "P Louise",
+              "initials": "PL",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Leeds Institute of Medical Research, Wellcome Trust Brenner Building, St James's University Hospital Leeds UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Peyman S",
+              "lastName": "Peyman",
+              "firstName": "Sally",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1600-5100"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Biological Chemistry, Biophysics and Bioengineering, Heriot Watt University UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Evans S",
+              "lastName": "Evans",
+              "firstName": "Stephen",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8342-5335"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Physics and Astronomy, Faculty of Engineering and Physical Sciences, University of Leeds Leeds UK L.Dougan@leeds.ac.uk."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Dougan L",
+              "lastName": "Dougan",
+              "firstName": "Lorna",
+              "initials": "L",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2620-5827"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Physics and Astronomy, Faculty of Engineering and Physical Sciences, University of Leeds Leeds UK L.Dougan@leeds.ac.uk."
+                  }
+                ]
+              }
+            }
+          ],
+          "publicationDate": "2026-11-30",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-11-30",
+          "printPublicationDate": "2026-11",
+          "pubTypes": [
+            "research-article",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "payload": [],
+            "mechanism": [
+              "nanocarrier",
+              "targeted"
+            ],
+            "nature": [
+              "application"
+            ],
+            "application": [
+              "therapeutics"
+            ]
+          },
+          "topics": [
+            "ultrasound-prodrug"
+          ],
+          "figure": {
+            "url": "assets/publisher/4294779520936ffb9d3afb8655fd66ee.webp",
+            "kind": "摘要图",
+            "provider": "pmc-cloud",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13866107/",
+            "doi": "10.1039/d6lp00360e",
+            "pmcid": "PMC13866107",
+            "match": "exact-doi-and-pmcid",
+            "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+            "license": "CC BY",
+            "datasetVersion": 1,
+            "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+            "storage": "local",
+            "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13866107.1/d6lp00360e-ga.webp",
+            "sha256": "4294779520936ffb9d3afb8655fd66eef6e825a462bb4906affeb809db4a5702",
+            "checkedAt": "2026-12-16T13:58:06.324492+00:00"
+          },
+          "publisherImageStatus": "host_deferred",
+          "fallbackFigure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2dfc/13866107/d93e430991c5/d6lp00360e-ga.webp",
+            "kind": "正文插图",
+            "caption": "Force-induced protein unfolding drives dynamic remodelling of protein hydrogel architecture and mechanics, while embedded microbubbles provide an additional route for tuning network structure.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13866107/"
           }
         },
         {
@@ -148532,16 +148777,16 @@
       ],
       "total": 122,
       "cursor": null,
-      "query": "TITLE_ABS:((ultrasound AND prodrug) OR (\"ultrasound-triggered\" AND (drug OR release)) OR (\"ultrasound triggered\" AND (drug OR release))) AND FIRST_PDATE:[2025-12-15 TO 2026-12-15]",
+      "query": "TITLE_ABS:((ultrasound AND prodrug) OR (\"ultrasound-triggered\" AND (drug OR release)) OR (\"ultrasound triggered\" AND (drug OR release))) AND FIRST_PDATE:[2025-12-16 TO 2026-12-16]",
       "complete": true,
-      "updated": "2026-12-15T21:39:43.138103+00:00",
+      "updated": "2026-12-16T13:27:40.886784+00:00",
       "crossrefCount": 51,
-      "crossrefUpdated": "2026-12-15T21:46:45.692282+00:00",
-      "imageCount": 46
+      "crossrefUpdated": "2026-12-16T13:31:12.007641+00:00",
+      "imageCount": 47
     }
   },
-  "crossrefUpdated": "2026-12-15T21:46:45.692282+00:00",
-  "enrichedAt": "2026-12-15T22:11:34.645172+00:00",
-  "publisherEnrichedAt": "2026-12-15T22:12:49.000157+00:00",
-  "automaticGraphicsAt": "2026-12-15T22:18:18.695255+00:00"
+  "crossrefUpdated": "2026-12-16T13:31:12.007641+00:00",
+  "enrichedAt": "2026-12-16T13:51:54.718585+00:00",
+  "publisherEnrichedAt": "2026-12-16T13:52:06.334556+00:00",
+  "automaticGraphicsAt": "2026-12-16T13:58:06.324492+00:00"
 }

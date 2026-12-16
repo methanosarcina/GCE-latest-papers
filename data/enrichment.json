@@ -2114,6 +2114,15 @@
       "provider": "pmc",
       "match": "pmcid",
       "checkedAt": "2026-12-15T22:11:34.645172+00:00"
+    },
+    "10.1038/s41467-026-79287-x": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/59a4/13870288/d570cac68b54/41467_2026_79287_Fig1_HTML.webp",
+      "kind": "正文插图",
+      "caption": "Fig. 1 The DeltaCata-DB benchmark dataset of enzyme kinetic parameter changes upon mutations. a  The workflow to establish DeltaCata-DB.  k cat  and  K m  entries were collected from BRENDA and SABIO-RK, followed by a data filter for quality control. The Llama 3.1 language model and regular expressions were applied to extract buffer, pH, temperature and mutation information from unstructured texts, followed by careful manual review to ensure accuracy. A mutation effect entry was constructed by pairing wild-type and mutant kinetic parameters from the same enzymatic reaction conducted under identical experimental conditions.  b  The statistics of DeltaCata-DB.  c  Density plots of Δ k cat  and Δ K m  values in DeltaCata-DB.  d  Correlations between residue conservation changes of mutations and the resulting kinetic parameter changes (increased/decreased conservation:  k cat ,  n  = 382/10,308;  K m ,  n  = 459/13,469).  e  Correlations between structural locations of mutations and the resulting absolute values of kinetic parameter changes (buried/surface residues:  k cat ,  n  = 5944/4746;  K m ,  n  = 7708/6220). In each boxen plot in ( d ) and ( e ), the first (core) box spans from",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13870288/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-16T13:51:54.718585+00:00"
     }
   },
   "attempts": {
@@ -3236,6 +3245,10 @@
     "MED:43046182": {
       "checkedAt": "2026-12-15T22:11:34.645172+00:00",
       "status": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "MED:43187601": {
+      "checkedAt": "2026-12-16T13:51:54.718585+00:00",
+      "status": "found"
     }
   }
 }

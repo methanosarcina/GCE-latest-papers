@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-12-15T21:46:45.692282+00:00",
+  "updated": "2026-12-16T13:31:12.007641+00:00",
   "topics": {
     "gce-core": {
-      "lastAttempt": "2026-12-15T21:46:45.692282+00:00",
-      "fromDate": "2025-12-15",
-      "lastSuccess": "2026-12-15T21:46:45.692282+00:00",
+      "lastAttempt": "2026-12-16T13:31:12.007641+00:00",
+      "fromDate": "2025-12-16",
+      "lastSuccess": "2026-12-16T13:31:12.007641+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -1293,6 +1293,21 @@
               "efficiency"
             ],
             "application": []
+          },
+          "figure": {
+            "url": "assets/publisher/4d6c962d717c821967068ace7c9b2e86.png",
+            "kind": "期刊目录图",
+            "provider": "publisher-rss",
+            "source": "https://pubs.acs.org/inocaj/article/65/49/28422/5480329/Probing-the-Electronic-Role-of-the-Tyr495-Ligand",
+            "feedSource": "https://pubs.acs.org/rss/inocaj/currentIssue.xml",
+            "doi": "10.1021/acs.inorgchem.6c04068",
+            "match": "exact-doi",
+            "evidence": "Publisher-designated RSS article image",
+            "caption": "出版社官方 RSS 为该 DOI 提供的期刊配图。",
+            "storage": "local",
+            "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/inocaj/65/49/10.1021_acs.inorgchem.6c04068/1/ic6c04068_0007.png",
+            "sha256": "4d6c962d717c821967068ace7c9b2e8692ae43e86166278744e23aa8ca2a6ec5",
+            "checkedAt": "2026-12-15T22:18:18.695255+00:00"
           }
         },
         {
@@ -1786,7 +1801,7 @@
           "datePrecision": "day",
           "dateSource": "online",
           "onlinePublicationDate": "2026-11-04",
-          "printPublicationDate": "",
+          "printPublicationDate": "2026-12-16",
           "categories": {
             "type": [
               "research"
@@ -10758,7 +10773,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 2,
+          "citations": 3,
           "url": "https://doi.org/10.1021/acs.jmedchem.6c00202",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/acs.jmedchem.6c00202",
@@ -13368,9 +13383,9 @@
       ]
     },
     "directed-evolution": {
-      "lastAttempt": "2026-12-15T21:46:45.692282+00:00",
-      "fromDate": "2025-12-15",
-      "lastSuccess": "2026-12-15T21:46:45.692282+00:00",
+      "lastAttempt": "2026-12-16T13:31:12.007641+00:00",
+      "fromDate": "2025-12-16",
+      "lastSuccess": "2026-12-16T13:31:12.007641+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -15627,10 +15642,7 @@
             "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/37aa/13585340/50dedd89c6e2/pcbi.1014713.g002.webp",
             "kind": "正文插图",
             "caption": "10.1371/journal.pcbi.1014713.g002 Fig 2 Demonstration of landscape transformations. Examples of  A:  smooth and  B:  rugged landscapes.  C:  Example Fourier basis.  D–E:  Smooth and rugged landscapes transformed into Fourier space with the example basis.",
-            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13585340/",
-            "provider": "pmc",
-            "match": "pmcid",
-            "checkedAt": "2026-12-10T03:01:51.243480+00:00"
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13585340/"
           }
         },
         {
@@ -21840,10 +21852,10 @@
       ]
     },
     "enzyme-engineering": {
-      "lastAttempt": "2026-12-15T21:46:45.692282+00:00",
-      "fromDate": "2025-12-15",
+      "lastAttempt": "2026-12-16T13:31:12.007641+00:00",
+      "fromDate": "2025-12-16",
       "status": "ok",
-      "lastSuccess": "2026-12-15T21:46:45.692282+00:00",
+      "lastSuccess": "2026-12-16T13:31:12.007641+00:00",
       "toDate": "2026-09-30",
       "papers": [
         {
@@ -25056,7 +25068,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 0,
+          "citations": 1,
           "url": "https://doi.org/10.1093/jxb/erag227",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1093/jxb/erag227",
@@ -25069,7 +25081,7 @@
           "datePrecision": "day",
           "dateSource": "online",
           "onlinePublicationDate": "2026-05-14",
-          "printPublicationDate": "",
+          "printPublicationDate": "2026-12-16",
           "categories": {
             "type": [
               "review"
@@ -26447,9 +26459,9 @@
       ]
     },
     "ultrasound-prodrug": {
-      "lastAttempt": "2026-12-15T21:46:45.692282+00:00",
-      "fromDate": "2025-12-15",
-      "lastSuccess": "2026-12-15T21:46:45.692282+00:00",
+      "lastAttempt": "2026-12-16T13:31:12.007641+00:00",
+      "fromDate": "2025-12-16",
+      "lastSuccess": "2026-12-16T13:31:12.007641+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -28775,6 +28787,21 @@
             "application": [
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "assets/publisher/920290897f8438d756359b1d06852153.png",
+            "kind": "期刊目录图",
+            "provider": "publisher-rss",
+            "source": "https://pubs.acs.org/abseba/article/12/12/7151/5461860/Ultrasound-Triggered-HSC-Membrane-Cloaked",
+            "feedSource": "https://pubs.acs.org/rss/abseba/currentIssue.xml",
+            "doi": "10.1021/acsbiomaterials.6c01293",
+            "match": "exact-doi",
+            "evidence": "Publisher-designated RSS article image",
+            "caption": "出版社官方 RSS 为该 DOI 提供的期刊配图。",
+            "storage": "local",
+            "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/abseba/12/12/10.1021_acsbiomaterials.6c01293/1/ab-2026-012937_0013.png",
+            "sha256": "920290897f8438d756359b1d068521538d96cc1406af95d884e2236b85d1c2a6",
+            "checkedAt": "2026-12-15T22:18:18.695255+00:00"
           }
         },
         {
