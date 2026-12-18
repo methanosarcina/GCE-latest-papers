@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-12-16T13:31:12.007641+00:00",
+  "updated": "2026-12-18T08:15:14.177411+00:00",
   "topics": {
     "gce-core": {
-      "lastAttempt": "2026-12-16T13:31:12.007641+00:00",
-      "fromDate": "2025-12-16",
-      "lastSuccess": "2026-12-16T13:31:12.007641+00:00",
+      "lastAttempt": "2026-12-18T08:15:14.177411+00:00",
+      "fromDate": "2025-12-18",
+      "lastSuccess": "2026-12-18T08:15:14.177411+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -2216,7 +2216,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 1,
+          "citations": 2,
           "url": "https://doi.org/10.1021/jacs.6c14950",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/jacs.6c14950",
@@ -3482,7 +3482,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 2,
+          "citations": 3,
           "url": "https://doi.org/10.1002/anie.202523959",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1002/anie.202523959",
@@ -4246,7 +4246,7 @@
           "datePrecision": "day",
           "dateSource": "online",
           "onlinePublicationDate": "2026-09-29",
-          "printPublicationDate": "",
+          "printPublicationDate": "2026-12",
           "categories": {
             "type": [
               "research"
@@ -4377,7 +4377,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 6,
+          "citations": 7,
           "url": "https://doi.org/10.1016/j.cclet.2025.111678",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1016/j.cclet.2025.111678",
@@ -7857,7 +7857,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 5,
+          "citations": 6,
           "url": "https://doi.org/10.1021/cbmi.6c00017",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/cbmi.6c00017",
@@ -9882,7 +9882,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 1,
+          "citations": 3,
           "url": "https://doi.org/10.1021/acs.bioconjchem.6c00010",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/acs.bioconjchem.6c00010",
@@ -13379,13 +13379,222 @@
               "basic-tools"
             ]
           }
+        },
+        {
+          "id": "DOI:10.1055/a-3000-5147",
+          "doi": "10.1055/a-3000-5147",
+          "title": "Unnatural Amino Acid Synthesis by General Asymmetric Strategies",
+          "journal": "Synfacts",
+          "abstract": "",
+          "authors": "",
+          "authorDetails": [],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1055/a-3000-5147",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1055/a-3000-5147",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "gce-core"
+          ],
+          "publicationDate": "2026-12-16",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-16",
+          "printPublicationDate": "2027-01",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
+        },
+        {
+          "id": "DOI:10.1021/jacs.6c22193",
+          "doi": "10.1021/jacs.6c22193",
+          "title": "Site-Selective Insertion of Amino Acids into Amide Bonds",
+          "journal": "Journal of the American Chemical Society",
+          "abstract": "Abstract Insertion of a fragment into an existing functional group offers a direct route to new chemical space without de novo synthesis. Amides are ideal substrates for this strategy because they are abundant, relatively stable, and easy to form, yet methods to insert fragments directly into amide bonds remain scarce. Here we report the site-selective insertion of amino acids and related molecules into amides via N-nitrosamide activation. Nitrosamide fragmentation and recombination convert peptides and amides directly into diversified depsipeptides and esters, inserting noncanonical amino acids and peptide fragments into peptides, pharmaceuticals, and lactams. Nitrosation site-selectivity dictates the site of insertion, and we developed a 2-feature model that predicts the site of nitrosation with 94% accuracy. Together, site-selective amide activation and whole-molecule insertion provide a general platform for late-stage diversification of amide-containing frameworks.",
+          "authors": "Alexander F. Müller, Katie Pelham, Jonathan Edward, Masha Elkin",
+          "authorDetails": [
+            {
+              "firstName": "Alexander F.",
+              "lastName": "Müller",
+              "fullName": "Alexander F. Müller"
+            },
+            {
+              "firstName": "Katie",
+              "lastName": "Pelham",
+              "fullName": "Katie Pelham"
+            },
+            {
+              "firstName": "Jonathan",
+              "lastName": "Edward",
+              "fullName": "Jonathan Edward"
+            },
+            {
+              "firstName": "Masha",
+              "lastName": "Elkin",
+              "fullName": "Masha Elkin"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1021/jacs.6c22193",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1021/jacs.6c22193",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "gce-core"
+          ],
+          "publicationDate": "2026-12-17",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-17",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology"
+            ],
+            "innovation": [],
+            "application": []
+          }
+        },
+        {
+          "id": "DOI:10.1021/jacsau.6c01051",
+          "doi": "10.1021/jacsau.6c01051",
+          "title": "Visible Light-Driven Platform for Noncanonical Amino Acid Synthesis and Peptide Diversification",
+          "journal": "JACS Au",
+          "abstract": "Abstract Noncanonical amino acids (ncAAs) are indispensable building blocks for peptide engineering and medicinal chemistry, yet their direct stereoselective synthesis from readily available amines remains challenging. Herein, we establish a unified visible light-driven platform that harnesses native α-amino C(sp3)−H bonds for the stereoselective construction of structurally diverse ncAAs. By integrating complementary acridinium- and decatungstate-mediated activation strategies with chiral N-sulfinyl imines, the methodology enables direct C−C bond formation across electronically and structurally distinct amine classes, providing broad substrate scope, excellent functional-group tolerance, and high stereocontrol without requiring prefunctionalized radical precursors. The resulting ncAAs undergo facile auxiliary removal and further diversification without compromising stereochemical integrity. Beyond small-molecule synthesis, decatungstate-mediated C−H activation enables direct molecular editing of assembled peptides, exhibiting remarkable residue- and site-selectivity toward proline and providing access to modified peptide architectures without preinstalled reactive handles. Both catalytic protocols are readily translated to continuous-flow conditions, demonstrating their preparative utility. Mechanistic investigations support complementary radical-generation pathways and suggest that decatungstate-mediated α-amino C−H activation can proceed through a stepwise electron transfer−proton transfer (ETPT) pathway rather than exclusively through conventional hydrogen atom transfer (HAT). Together, these findings establish a versatile strategy for stereoselective ncAA synthesis and peptide diversification while providing new insight into the mechanistic versatility of decatungstate photocatalysis.",
+          "authors": "Gregory R. Alvey, Lucas M. P. Kusch, David L. Avetian, Andrey Shatskiy, Elena V. Stepanova, Marco Bormetti, Moritz Schepp, Till Kalkuhl, Chang Ho Lee, Ludwig Wåhlin, Peter Dinér, Markus D. Kärkäs",
+          "authorDetails": [
+            {
+              "firstName": "Gregory R.",
+              "lastName": "Alvey",
+              "fullName": "Gregory R. Alvey"
+            },
+            {
+              "firstName": "Lucas M. P.",
+              "lastName": "Kusch",
+              "fullName": "Lucas M. P. Kusch"
+            },
+            {
+              "firstName": "David L.",
+              "lastName": "Avetian",
+              "fullName": "David L. Avetian"
+            },
+            {
+              "firstName": "Andrey",
+              "lastName": "Shatskiy",
+              "fullName": "Andrey Shatskiy"
+            },
+            {
+              "firstName": "Elena V.",
+              "lastName": "Stepanova",
+              "fullName": "Elena V. Stepanova"
+            },
+            {
+              "firstName": "Marco",
+              "lastName": "Bormetti",
+              "fullName": "Marco Bormetti"
+            },
+            {
+              "firstName": "Moritz",
+              "lastName": "Schepp",
+              "fullName": "Moritz Schepp"
+            },
+            {
+              "firstName": "Till",
+              "lastName": "Kalkuhl",
+              "fullName": "Till Kalkuhl"
+            },
+            {
+              "firstName": "Chang Ho",
+              "lastName": "Lee",
+              "fullName": "Chang Ho Lee"
+            },
+            {
+              "firstName": "Ludwig",
+              "lastName": "Wåhlin",
+              "fullName": "Ludwig Wåhlin"
+            },
+            {
+              "firstName": "Peter",
+              "lastName": "Dinér",
+              "fullName": "Peter Dinér"
+            },
+            {
+              "firstName": "Markus D.",
+              "lastName": "Kärkäs",
+              "fullName": "Markus D. Kärkäs"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1021/jacsau.6c01051",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1021/jacsau.6c01051",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "gce-core"
+          ],
+          "publicationDate": "2026-12-17",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-17",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology"
+            ],
+            "innovation": [],
+            "application": []
+          }
         }
       ]
     },
     "directed-evolution": {
-      "lastAttempt": "2026-12-16T13:31:12.007641+00:00",
-      "fromDate": "2025-12-16",
-      "lastSuccess": "2026-12-16T13:31:12.007641+00:00",
+      "lastAttempt": "2026-12-18T08:15:14.177411+00:00",
+      "fromDate": "2025-12-18",
+      "lastSuccess": "2026-12-18T08:15:14.177411+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -21852,10 +22061,10 @@
       ]
     },
     "enzyme-engineering": {
-      "lastAttempt": "2026-12-16T13:31:12.007641+00:00",
-      "fromDate": "2025-12-16",
+      "lastAttempt": "2026-12-18T08:15:14.177411+00:00",
+      "fromDate": "2025-12-18",
       "status": "ok",
-      "lastSuccess": "2026-12-16T13:31:12.007641+00:00",
+      "lastSuccess": "2026-12-18T08:15:14.177411+00:00",
       "toDate": "2026-09-30",
       "papers": [
         {
@@ -26459,9 +26668,9 @@
       ]
     },
     "ultrasound-prodrug": {
-      "lastAttempt": "2026-12-16T13:31:12.007641+00:00",
-      "fromDate": "2025-12-16",
-      "lastSuccess": "2026-12-16T13:31:12.007641+00:00",
+      "lastAttempt": "2026-12-18T08:15:14.177411+00:00",
+      "fromDate": "2025-12-18",
+      "lastSuccess": "2026-12-18T08:15:14.177411+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -27915,7 +28124,7 @@
               "fullName": "Weian Zhang"
             }
           ],
-          "year": "2026",
+          "year": "2027",
           "oa": false,
           "pmcid": "",
           "license": "",
@@ -27928,11 +28137,11 @@
           "topics": [
             "ultrasound-prodrug"
           ],
-          "publicationDate": "2026-11",
+          "publicationDate": "2027-01",
           "datePrecision": "month",
           "dateSource": "print",
           "onlinePublicationDate": "",
-          "printPublicationDate": "2026-11",
+          "printPublicationDate": "2027-01",
           "categories": {
             "type": [
               "research"
@@ -29683,7 +29892,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 1,
+          "citations": 3,
           "url": "https://doi.org/10.1021/acsmacrolett.5c00650",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/acsmacrolett.5c00650",
@@ -32270,7 +32479,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 0,
+          "citations": 1,
           "url": "https://doi.org/10.1126/sciadv.aed0666",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1126/sciadv.aed0666",
@@ -33678,6 +33887,292 @@
             ],
             "mechanism": [],
             "nature": [],
+            "application": [
+              "therapeutics"
+            ]
+          }
+        },
+        {
+          "id": "DOI:10.34133/bmr.0441",
+          "doi": "10.34133/bmr.0441",
+          "title": "Low-Intensity Pulsed Ultrasound Synergizes with Hollow BaTiO 3 Piezoelectric Hydrogel to Amplify Bone Regeneration via an Electroactive Microenvironment",
+          "journal": "Biomaterials Research",
+          "abstract": "To address the clinical challenge of critical-sized bone defects, an injectable and biocompatible piezoelectric hydrogel was developed by incorporating hollow-structured barium titanate (hBT) nanoparticles into a gelatin methacryloyl (GelMA) matrix. The hollow architecture of the hBT nanoparticles, with a shell thickness of approximately 15 nm, enhanced the piezoelectric response, producing an open-circuit voltage 3.7-fold higher than that of the solid t-BT counterpart under matched periodic mechanical compression. In vitro, the combination of GelMA + hBT and low-intensity pulsed ultrasound (LIPUS) promoted MC3T3-E1 preosteoblast proliferation and osteogenic differentiation. Mechanistically, transcriptomic analysis revealed alterations in voltage-gated calcium-channel-associated genes, including the up-regulation of CACNA1A and CACNA1G. Consistently, Western blotting demonstrated increased protein abundance of Ca V 2.1 and Ca V 3.1 in the GelMA + hBT/US group, together with increased Ca V 1.2 expression. Calcium imaging further showed an enhanced intracellular Ca 2+ response following ultrasound stimulation, whereas verapamil treatment attenuated the Ca 2+ response and RUNX2 expression. Collectively, these findings support the involvement of voltage-gated calcium-channel-associated signaling in the osteogenic response induced by ultrasound-triggered piezoelectric stimulation, rather than selective activation of a single calcium-channel subtype. In vivo, the GelMA + hBT/US group showed increased bone volume fraction (BV/TV) and enhanced defect filling at 8 weeks while maintaining a favorable systemic safety profile. Collectively, these findings support LIPUS-responsive GelMA + hBT as a promising minimally invasive platform for bone regeneration.",
+          "authors": "Zechuan Xu, Hongjie Huang, Gaojing Gong, Yang Jiang, Qiang Zhou",
+          "authorDetails": [
+            {
+              "firstName": "Zechuan",
+              "lastName": "Xu",
+              "fullName": "Zechuan Xu"
+            },
+            {
+              "firstName": "Hongjie",
+              "lastName": "Huang",
+              "fullName": "Hongjie Huang"
+            },
+            {
+              "firstName": "Gaojing",
+              "lastName": "Gong",
+              "fullName": "Gaojing Gong"
+            },
+            {
+              "firstName": "Yang",
+              "lastName": "Jiang",
+              "fullName": "Yang Jiang"
+            },
+            {
+              "firstName": "Qiang",
+              "lastName": "Zhou",
+              "fullName": "Qiang Zhou"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.34133/bmr.0441",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.34133/bmr.0441",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "ultrasound-prodrug"
+          ],
+          "publicationDate": "2026-12-16",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-16",
+          "printPublicationDate": "2026-01-01",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "payload": [
+              "imaging"
+            ],
+            "mechanism": [
+              "nanocarrier"
+            ],
+            "nature": [
+              "application"
+            ],
+            "application": [
+              "protein-function",
+              "imaging",
+              "therapeutics"
+            ]
+          }
+        },
+        {
+          "id": "DOI:10.2147/ijn.s658906",
+          "doi": "10.2147/ijn.s658906",
+          "title": "Anti-MUC16-Functionalized Cu–Based Nanoplatform Potentiates Ultrasound-Triggered Sonodynamic–Chemodynamic Therapy and Cuproptosis to Enhance Antitumor Immunity in Ovarian Cancer",
+          "journal": "International Journal of Nanomedicine",
+          "abstract": "",
+          "authors": "Yue Pei, Zhiyuan Wang, Huan Yi, Xiangqin Zheng",
+          "authorDetails": [
+            {
+              "firstName": "Yue",
+              "lastName": "Pei",
+              "fullName": "Yue Pei"
+            },
+            {
+              "firstName": "Zhiyuan",
+              "lastName": "Wang",
+              "fullName": "Zhiyuan Wang"
+            },
+            {
+              "firstName": "Huan",
+              "lastName": "Yi",
+              "fullName": "Huan Yi"
+            },
+            {
+              "firstName": "Xiangqin",
+              "lastName": "Zheng",
+              "fullName": "Xiangqin Zheng"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.2147/ijn.s658906",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.2147/ijn.s658906",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "ultrasound-prodrug"
+          ],
+          "publicationDate": "2026-12",
+          "datePrecision": "month",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "payload": [
+              "sonodynamic"
+            ],
+            "mechanism": [],
+            "nature": [
+              "application"
+            ],
+            "application": [
+              "therapeutics"
+            ]
+          }
+        },
+        {
+          "id": "DOI:10.5414/cp205011",
+          "doi": "10.5414/cp205011",
+          "title": "Targeted breast cancer therapy using ultrasound-triggered and pH-sensitive paclitaxel-loaded poly(lactic acid)/lecithin microbubbles",
+          "journal": "Int. Journal of Clinical Pharmacology and Therapeutics",
+          "abstract": "",
+          "authors": "Xing Li, Weiyang Lv, Chunxin Huang, Wei Dou, Jiayi Qian, Zihe Chen, Huilin Liu",
+          "authorDetails": [
+            {
+              "firstName": "Xing",
+              "lastName": "Li",
+              "fullName": "Xing Li"
+            },
+            {
+              "firstName": "Weiyang",
+              "lastName": "Lv",
+              "fullName": "Weiyang Lv"
+            },
+            {
+              "firstName": "Chunxin",
+              "lastName": "Huang",
+              "fullName": "Chunxin Huang"
+            },
+            {
+              "firstName": "Wei",
+              "lastName": "Dou",
+              "fullName": "Wei Dou"
+            },
+            {
+              "firstName": "Jiayi",
+              "lastName": "Qian",
+              "fullName": "Jiayi Qian"
+            },
+            {
+              "firstName": "Zihe",
+              "lastName": "Chen",
+              "fullName": "Zihe Chen"
+            },
+            {
+              "firstName": "Huilin",
+              "lastName": "Liu",
+              "fullName": "Huilin Liu"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.5414/cp205011",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.5414/cp205011",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "ultrasound-prodrug"
+          ],
+          "publicationDate": "2026-12-17",
+          "datePrecision": "day",
+          "dateSource": "print",
+          "onlinePublicationDate": "",
+          "printPublicationDate": "2026-12-17",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "payload": [
+              "chemo"
+            ],
+            "mechanism": [
+              "nanocarrier",
+              "targeted"
+            ],
+            "nature": [
+              "application"
+            ],
+            "application": [
+              "therapeutics"
+            ]
+          }
+        },
+        {
+          "id": "DOI:10.2174/0131173640531188261130045804",
+          "doi": "10.2174/0131173640531188261130045804",
+          "title": "Ultrasound-triggered Drug Delivery: Design Strategies and Performance of Nanobubbles and Phase-change Nanodroplets",
+          "journal": "Progress in Nanoscience and Nanotechnology",
+          "abstract": "Introduction: Passive accumulation into tissues limits the precision of drug release for nanoparticle-based drugs. Core-shell composition, Particle Size Distribution (PSD), payload selection, surface modification, manufacturing method, and characterization methodology may all be used to optimize drug delivery with ultrasound-activated phase-change materials, such as nanobubble and phase-change nanodroplet formulations. Methods: This mini-review evaluates the existing literature on nanobubbles, phase-change nanodroplets, Acoustic Droplet Vaporization (ADV), cavitation, sonoporation, focused ultrasound, blood-brain barrier modification for delivery, biologic and gene delivery, and translation. The search was conducted through 21 September 2026. Studies that directly investigated nanobubbles and/or phase-change nanodroplets were prioritized. Microbubble or other focused-ultrasound research was retained as a secondary source only when it provided clear mechanistic, safety, and/or translational data. Results: Baseline echogenicity of nanobubbles and the pre-activation stability of phase-change nanodroplets are formulation- and measurement-dependent. Across the literature, particle size and concentration, core and shell composition, drug loading and leakage, sterility, shelf life, acoustic activation, biological response, and tissue injury jointly influence product performance. Discussion: Current evidence indicates that formulation variables and acoustic exposure must be interpreted together. Direct clinical evidence for nanobubble and phase-change nanodroplet drug products remains limited compared with the broader microbubble and focused-ultrasound literature, so platform-specific evidence should be distinguished from mechanistic extrapolation. Conclusion: This mini-review contributes a formulation-to-performance framework that links critical material attributes and critical process parameters to physical and acoustic critical quality attributes, triggered release, biological performance, safety, manufacturability, and clinical translation while distinguishing direct nanobubble/phase-change nanodroplet evidence from microbubble- and focused-ultrasound-derived evidence.",
+          "authors": "Mittal Bhadiyadra, Ekta Patel, Srushti Shukla, Mansi Vekariya, Vatsal Shah",
+          "authorDetails": [
+            {
+              "firstName": "Mittal",
+              "lastName": "Bhadiyadra",
+              "fullName": "Mittal Bhadiyadra"
+            },
+            {
+              "firstName": "Ekta",
+              "lastName": "Patel",
+              "fullName": "Ekta Patel"
+            },
+            {
+              "firstName": "Srushti",
+              "lastName": "Shukla",
+              "fullName": "Srushti Shukla"
+            },
+            {
+              "firstName": "Mansi",
+              "lastName": "Vekariya",
+              "fullName": "Mansi Vekariya"
+            },
+            {
+              "firstName": "Vatsal",
+              "lastName": "Shah",
+              "fullName": "Vatsal Shah"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.2174/0131173640531188261130045804",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.2174/0131173640531188261130045804",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "ultrasound-prodrug"
+          ],
+          "publicationDate": "2026-12-11",
+          "datePrecision": "day",
+          "dateSource": "print",
+          "onlinePublicationDate": "",
+          "printPublicationDate": "2026-12-11",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "payload": [],
+            "mechanism": [
+              "nanocarrier",
+              "cavitation-ros",
+              "controlled-release"
+            ],
+            "nature": [
+              "application"
+            ],
             "application": [
               "therapeutics"
             ]
