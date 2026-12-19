@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-12-18T08:15:14.177411+00:00",
+  "updated": "2026-12-19T08:13:35.670177+00:00",
   "topics": {
     "gce-core": {
-      "lastAttempt": "2026-12-18T08:15:14.177411+00:00",
-      "fromDate": "2025-12-18",
-      "lastSuccess": "2026-12-18T08:15:14.177411+00:00",
+      "lastAttempt": "2026-12-19T08:13:35.670177+00:00",
+      "fromDate": "2025-12-19",
+      "lastSuccess": "2026-12-19T08:13:35.670177+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -772,7 +772,7 @@
           "datePrecision": "day",
           "dateSource": "online",
           "onlinePublicationDate": "2026-11-17",
-          "printPublicationDate": "",
+          "printPublicationDate": "2026-12-18",
           "categories": {
             "type": [
               "research"
@@ -1295,6 +1295,23 @@
             "application": []
           },
           "figure": {
+            "url": "assets/publisher/7b7bd64d2c2a1abdded1a386be619bdb.webp",
+            "kind": "摘要图",
+            "provider": "pmc-cloud",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13876201/",
+            "doi": "10.1021/acs.inorgchem.6c04068",
+            "pmcid": "PMC13876201",
+            "match": "exact-doi-and-pmcid",
+            "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+            "license": "CC BY-NC-ND",
+            "datasetVersion": 1,
+            "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+            "storage": "local",
+            "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13876201.1/ic6c04068_0009.webp",
+            "sha256": "7b7bd64d2c2a1abdded1a386be619bdb429fd9c6d677ee8a5afd3d707b27d02b",
+            "checkedAt": "2026-12-18T08:26:07.040672+00:00"
+          },
+          "fallbackFigure": {
             "url": "assets/publisher/4d6c962d717c821967068ace7c9b2e86.png",
             "kind": "期刊目录图",
             "provider": "publisher-rss",
@@ -1381,7 +1398,7 @@
           "datePrecision": "day",
           "dateSource": "online",
           "onlinePublicationDate": "2026-12-03",
-          "printPublicationDate": "",
+          "printPublicationDate": "2026-12-18",
           "categories": {
             "type": [
               "research"
@@ -1540,7 +1557,7 @@
           "datePrecision": "day",
           "dateSource": "online",
           "onlinePublicationDate": "2026-12-03",
-          "printPublicationDate": "",
+          "printPublicationDate": "2026-12-18",
           "categories": {
             "type": [
               "research"
@@ -13045,7 +13062,7 @@
           "datePrecision": "day",
           "dateSource": "online",
           "onlinePublicationDate": "2026-12-09",
-          "printPublicationDate": "",
+          "printPublicationDate": "2026-12-18",
           "categories": {
             "type": [
               "research"
@@ -13592,9 +13609,9 @@
       ]
     },
     "directed-evolution": {
-      "lastAttempt": "2026-12-18T08:15:14.177411+00:00",
-      "fromDate": "2025-12-18",
-      "lastSuccess": "2026-12-18T08:15:14.177411+00:00",
+      "lastAttempt": "2026-12-19T08:13:35.670177+00:00",
+      "fromDate": "2025-12-19",
+      "lastSuccess": "2026-12-19T08:13:35.670177+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -14128,7 +14145,7 @@
           "datePrecision": "day",
           "dateSource": "online",
           "onlinePublicationDate": "2026-11-27",
-          "printPublicationDate": "",
+          "printPublicationDate": "2026-12-18",
           "categories": {
             "type": [
               "research"
@@ -15752,7 +15769,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 13,
+          "citations": 14,
           "url": "https://doi.org/10.1126/science.aee1792",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1126/science.aee1792",
@@ -17315,7 +17332,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 6,
+          "citations": 7,
           "url": "https://doi.org/10.1021/acscentsci.5c01746",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/acscentsci.5c01746",
@@ -17580,7 +17597,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 61,
+          "citations": 63,
           "url": "https://doi.org/10.1126/science.aea1820",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1126/science.aea1820",
@@ -22057,14 +22074,128 @@
               "basic-tools"
             ]
           }
+        },
+        {
+          "id": "DOI:10.1055/a-3000-6438",
+          "doi": "10.1055/a-3000-6438",
+          "title": "Directed Evolution of Enzymes for Asymmetric Enzymatic Hydrophosphorylation via Oxygen Activation",
+          "journal": "Synfacts",
+          "abstract": "",
+          "authors": "",
+          "authorDetails": [],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1055/a-3000-6438",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1055/a-3000-6438",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "directed-evolution"
+          ],
+          "publicationDate": "2026-12-16",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-16",
+          "printPublicationDate": "2027-01",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "evolution-method": [],
+            "nature": [],
+            "innovation-de": [],
+            "application": []
+          }
+        },
+        {
+          "id": "DOI:10.1021/acsappcat.6c00123",
+          "doi": "10.1021/acsappcat.6c00123",
+          "title": "Multiplexed Optimization of Enzyme Performance via ML-Guided Directed Evolution",
+          "journal": "ACS Applied Catalysis",
+          "abstract": "Abstract Industrial enzymes are required to possess various properties such as high stability, increased activity, and elevated expression levels. These characteristics are often improved through directed evolution. However, directed evolution explores vast sequence spaces, making the optimization of even a single characteristic to an optimal level inherently challenging. Co-optimizing two or more characteristics simultaneously is more difficult. Trichoderma reesei cellulase has long been used as an industrial enzyme; thus, improving its stability and expression while maintaining its activity would enable prolonged usage and reduced cost at the industrial scale. In this study, we used the low molecular weight endoglucanase III from T. reesei, expressed in Escherichia coli as a model enzyme for machine learning-assisted evolutionary engineering to co-optimize its expression levels, heat resistance, and pH resistance. Consequently, this ML-guided approach successfully yielded eight multiobjective optimized variants in a single iteration.",
+          "authors": "Hikaru Nakazawa, Tomoyuki Ito, Yuri Ishigaki, Ryo Yamazaki, Shiro Kataoka, Mitsuo Umetsu",
+          "authorDetails": [
+            {
+              "firstName": "Hikaru",
+              "lastName": "Nakazawa",
+              "fullName": "Hikaru Nakazawa"
+            },
+            {
+              "firstName": "Tomoyuki",
+              "lastName": "Ito",
+              "fullName": "Tomoyuki Ito"
+            },
+            {
+              "firstName": "Yuri",
+              "lastName": "Ishigaki",
+              "fullName": "Yuri Ishigaki"
+            },
+            {
+              "firstName": "Ryo",
+              "lastName": "Yamazaki",
+              "fullName": "Ryo Yamazaki"
+            },
+            {
+              "firstName": "Shiro",
+              "lastName": "Kataoka",
+              "fullName": "Shiro Kataoka"
+            },
+            {
+              "firstName": "Mitsuo",
+              "lastName": "Umetsu",
+              "fullName": "Mitsuo Umetsu"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1021/acsappcat.6c00123",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1021/acsappcat.6c00123",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "directed-evolution"
+          ],
+          "publicationDate": "2026-12-18",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-18",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "ecoli"
+            ],
+            "evolution-method": [
+              "ml-computational"
+            ],
+            "nature": [],
+            "innovation-de": [
+              "stability",
+              "activity"
+            ],
+            "application": []
+          }
         }
       ]
     },
     "enzyme-engineering": {
-      "lastAttempt": "2026-12-18T08:15:14.177411+00:00",
-      "fromDate": "2025-12-18",
+      "lastAttempt": "2026-12-19T08:13:35.670177+00:00",
+      "fromDate": "2025-12-19",
       "status": "ok",
-      "lastSuccess": "2026-12-18T08:15:14.177411+00:00",
+      "lastSuccess": "2026-12-19T08:13:35.670177+00:00",
       "toDate": "2026-09-30",
       "papers": [
         {
@@ -24734,7 +24865,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 2,
+          "citations": 3,
           "url": "https://doi.org/10.3390/biom16020206",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.3390/biom16020206",
@@ -26664,13 +26795,155 @@
             ],
             "application": []
           }
+        },
+        {
+          "id": "DOI:10.1021/acs.accounts.6c00832",
+          "doi": "10.1021/acs.accounts.6c00832",
+          "title": "Remake a Key or Rekey a Lock? Engineering of Substrate–Enzyme Anchoring for P450 Reaction Space Expansion",
+          "journal": "Accounts of Chemical Research",
+          "abstract": "Conspectus Cytochrome P450 enzymes (P450s or CYPs) are among the most versatile biocatalysts in nature and are capable of mediating a broad range of C–H functionalization and many other oxidative transformations with remarkable activity and selectivity under mild conditions. Their fascinating substrate scope and catalytic versatility have attracted long-standing and extensive interest in exploiting these metalloenzymes for diverse synthetic, pharmaceutical, and biotechnological applications. However, translating the natural versatility into predictable non-native reactivity remains challenging because the current engineering of P450s still largely relies on directed evolution involving heavy mutagenesis and screening efforts and laborious case-by-case optimization. In particular, a successful approach developed for one enzyme or substrate class is often not transferable to others. Our continuing studies of P450s in the past two decades have revealed a recurring observation: productive P450 catalysis often depends on a limited number of substrate–enzyme anchoring-like interactions that can position and orient the substrate within the active site ready for reaction(s) at the heme-iron reactive center. Herein, “anchoring” refers to specific interaction(s) between a small portion of substrate structure (anchor) and a number of key enzyme residues at a partial substrate binding site (anchoring object). In some cases, these anchoring elements are spatially remote from the oxidation site(s) yet exert strong control over substrate binding, regioselectivity, stereoselectivity, and hence overall catalytic outcome. This insight has led us to formulate Engineering of Substrate–Enzyme Anchoring (ESEA) as a conceptual strategy for expanding P450 reaction space through the manipulation of productive substrate recognition, positioning, and oxidation. In this Account, we demonstrate how ESEA emerged from functional, structural, and mechanistic studies of native P450 catalysis and how the anchoring principle can be harnessed to access non-native substrates and reactivities. We first discuss representative P450s in which native anchoring groups, such as amino deoxysugar, phosphate, and carboxylate, govern productive substrate recognition within P450 active sites. We then highlight substrate engineering in which anchoring groups are retained, replaced, simplified, or repositioned to engage existing enzymatic anchors while substantially altering the remainder of the substrate scaffold. We call this “Remake a key” strategy that can redirect native P450 machinery toward structurally diverse non-native substrates, enabling both common and uncommon reactions. Enzyme engineering, in turn, remodels the complementary anchoring microenvironment using canonical or noncanonical amino acids to enable productive recognition of new substrates. This so-called “Rekey a lock” strategy provides an alternative route when native substrate anchoring motifs are difficult to manipulate. Notably, these key-and-lock analogies represent complementary engineering strategies rather than a rigid model of enzyme–substrate recognition. Together, these complementary approaches illustrate how productive anchoring interactions can be engineered from either side of the substrate–enzyme interface to reshape substrate recognition and positioning, and catalytic outcome. Beyond generating non-native reactivity, these studies also provide mechanistic insights into how substrate–enzyme anchoring controls P450 catalysis. With continuing advances in artificial intelligence (AI)-based protein structure and function prediction and multiscale simulations, ESEA is poised to become an increasingly effective strategy for manipulating P450 catalysis and bridging mechanistic understanding with practical biocatalyst development.",
+          "authors": "Yuanyuan Jiang, Zhong Li, Shengying Li",
+          "authorDetails": [
+            {
+              "firstName": "Yuanyuan",
+              "lastName": "Jiang",
+              "fullName": "Yuanyuan Jiang"
+            },
+            {
+              "firstName": "Zhong",
+              "lastName": "Li",
+              "fullName": "Zhong Li"
+            },
+            {
+              "firstName": "Shengying",
+              "lastName": "Li",
+              "fullName": "Shengying Li"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1021/acs.accounts.6c00832",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1021/acs.accounts.6c00832",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "enzyme-engineering"
+          ],
+          "publicationDate": "2026-12-18",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-18",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "strategy": [
+              "directed-evolution",
+              "active-site"
+            ],
+            "nature": [
+              "methodology"
+            ],
+            "innovation-ee": [
+              "selectivity"
+            ],
+            "application": []
+          }
+        },
+        {
+          "id": "DOI:10.3390/biom16121854",
+          "doi": "10.3390/biom16121854",
+          "title": "A Novel Metagenome-Derived Lignostilene-α,β-Dioxygenase-like Enzyme from Decaying Birch Wood with High Activity Toward Isoeugenol and 4-Vinylguaiacol",
+          "journal": "Biomolecules",
+          "abstract": "A gene encoding a lignostilbene-α,β-dioxygenase-like enzyme, designated Lsd-MG13, was identified in a metagenome from decaying birch wood, and the recombinant enzyme was characterized. Phylogenetic analysis placed Lsd-MG13 on a distinct branch within the bacterial LSD/CCO group, adjacent to a clade comprising LsdA/LsdB from Sphingomonas paucimobilis TMY1009 and LSD1–LSD4 from Sphingobium sp. SYK-6. The lsd_MG13 gene was cloned into pET28a and expressed in Escherichia coli BL21(DE3) pLysS, yielding approximately 44 mg of purified protein per liter of culture. Size-exclusion chromatography suggested a dimeric assembly. Maximal activity was observed at pH 9.5 and 30 °C. The enzyme converted both isoeugenol and 4-vinylguaiacol to vanillin, with apparent Km values of 0.288 ± 0.043 and 0.962 ± 0.106 mM, respectively; only trace activity was reported toward eugenol and 4-vinylphenol. Conversion of 4-vinylguaiacol, an intermediate in the CoA-independent conversion of ferulic acid to vanillin, supports further evaluation of Lsd-MG13 as a component of a decarboxylase/oxygenase cascade. These findings expand the known functional diversity of CCO/LSD-like oxygenases and identify a candidate for further biochemical characterization and enzyme engineering.",
+          "authors": "Artemiy Y. Sukhanov, Emil E. Valiakhmetov, Esperant E. Agboigba, Galim A. Kungurov, Alexey M. Chernykh, Marina P. Kolomytseva, Alexander V. Laikov, Natalia V. Trachtmann",
+          "authorDetails": [
+            {
+              "firstName": "Artemiy Y.",
+              "lastName": "Sukhanov",
+              "fullName": "Artemiy Y. Sukhanov"
+            },
+            {
+              "firstName": "Emil E.",
+              "lastName": "Valiakhmetov",
+              "fullName": "Emil E. Valiakhmetov"
+            },
+            {
+              "firstName": "Esperant E.",
+              "lastName": "Agboigba",
+              "fullName": "Esperant E. Agboigba"
+            },
+            {
+              "firstName": "Galim A.",
+              "lastName": "Kungurov",
+              "fullName": "Galim A. Kungurov"
+            },
+            {
+              "firstName": "Alexey M.",
+              "lastName": "Chernykh",
+              "fullName": "Alexey M. Chernykh"
+            },
+            {
+              "firstName": "Marina P.",
+              "lastName": "Kolomytseva",
+              "fullName": "Marina P. Kolomytseva"
+            },
+            {
+              "firstName": "Alexander V.",
+              "lastName": "Laikov",
+              "fullName": "Alexander V. Laikov"
+            },
+            {
+              "firstName": "Natalia V.",
+              "lastName": "Trachtmann",
+              "fullName": "Natalia V. Trachtmann"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.3390/biom16121854",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.3390/biom16121854",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "enzyme-engineering"
+          ],
+          "publicationDate": "2026-12-18",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-18",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "ecoli"
+            ],
+            "strategy": [],
+            "nature": [],
+            "innovation-ee": [],
+            "application": []
+          }
         }
       ]
     },
     "ultrasound-prodrug": {
-      "lastAttempt": "2026-12-18T08:15:14.177411+00:00",
-      "fromDate": "2025-12-18",
-      "lastSuccess": "2026-12-18T08:15:14.177411+00:00",
+      "lastAttempt": "2026-12-19T08:13:35.670177+00:00",
+      "fromDate": "2025-12-19",
+      "lastSuccess": "2026-12-19T08:13:35.670177+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -30958,7 +31231,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 14,
+          "citations": 15,
           "url": "https://doi.org/10.1021/jacs.6c00735",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/jacs.6c00735",
