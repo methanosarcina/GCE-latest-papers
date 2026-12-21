@@ -3249,6 +3249,10 @@
     "MED:43187601": {
       "checkedAt": "2026-12-16T13:51:54.718585+00:00",
       "status": "found"
+    },
+    "MED:43214045": {
+      "checkedAt": "2026-12-21T09:08:25.720979+00:00",
+      "status": "HTTP Error 500: Internal Server Error"
     }
   }
 }

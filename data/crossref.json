@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-12-19T08:13:35.670177+00:00",
+  "updated": "2026-12-21T08:53:06.121048+00:00",
   "topics": {
     "gce-core": {
-      "lastAttempt": "2026-12-19T08:13:35.670177+00:00",
-      "fromDate": "2025-12-19",
-      "lastSuccess": "2026-12-19T08:13:35.670177+00:00",
+      "lastAttempt": "2026-12-21T08:53:06.121048+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:06.121048+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -788,6 +788,21 @@
               "efficiency"
             ],
             "application": []
+          },
+          "figure": {
+            "url": "assets/publisher/cd5284e962ffabe71568ecbd1a0b49b0.png",
+            "kind": "期刊目录图",
+            "provider": "publisher-rss",
+            "source": "https://pubs.acs.org/asbcd6/article/15/12/5242/5471889/Design-of-Covalent-Nanobodies-Containing-Latent",
+            "feedSource": "https://pubs.acs.org/rss/asbcd6/currentIssue.xml",
+            "doi": "10.1021/acssynbio.6c00683",
+            "match": "exact-doi",
+            "evidence": "Publisher-designated RSS article image",
+            "caption": "出版社官方 RSS 为该 DOI 提供的期刊配图。",
+            "storage": "local",
+            "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/asbcd6/15/12/10.1021_acssynbio.6c00683/1/sb6c00683_abs.png",
+            "sha256": "cd5284e962ffabe71568ecbd1a0b49b022569febe5ef8a86e2e8c0c35e5b4e51",
+            "checkedAt": "2026-12-19T08:33:42.160462+00:00"
           }
         },
         {
@@ -973,7 +988,7 @@
           "datePrecision": "day",
           "dateSource": "online",
           "onlinePublicationDate": "2026-11-24",
-          "printPublicationDate": "",
+          "printPublicationDate": "2026-12-17",
           "categories": {
             "type": [
               "research"
@@ -1032,7 +1047,7 @@
           "datePrecision": "day",
           "dateSource": "online",
           "onlinePublicationDate": "2026-11-25",
-          "printPublicationDate": "",
+          "printPublicationDate": "2026-12-17",
           "categories": {
             "type": [
               "research"
@@ -9899,7 +9914,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 3,
+          "citations": 4,
           "url": "https://doi.org/10.1021/acs.bioconjchem.6c00010",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/acs.bioconjchem.6c00010",
@@ -13605,13 +13620,105 @@
             "innovation": [],
             "application": []
           }
+        },
+        {
+          "id": "DOI:10.1002/anie.8217962",
+          "doi": "10.1002/anie.8217962",
+          "title": "Site‐Specific Introduction of Noncanonical Amino Acids Into Natural and Engineered Non‐Ribosomal Peptides",
+          "journal": "Angewandte Chemie International Edition",
+          "abstract": "ABSTRACT The incorporation of noncanonical amino acids (ncAAs) into proteins, developed in the past 20 years, has opened new avenues with respect to protein structure, protein modification, protein‐protein interaction, or enzyme catalysis beyond what is possible with the 20 proteinogenic AAs. Here we describe the incorporation of ncAAs into non‐ribosomal peptides (NRPs) by natural, non‐ribosomal peptide synthetases (NRPSs), at incorporation rates equal to or even much higher than the original AAs. In a systematic screening, nine of 10 tested natural NRPSs were able to incorporate at least one of 18 tested ncAAs. The responsible NRPS parts could be used to engineer novel NRPS systems and allowed the subsequent chemical modification of some of these ncAA‐containing peptides in post‐enzymatic chemical synthesis reactions directly in bacterial culture extracts.",
+          "authors": "Max Schreiber, Maryam Dehghan, Shadrack Kibet, Marie Tvilum, Carsten Kegler, Kevin Hoffmann, Peter Grün, Sven Balluff, Karsten Siems, Helge B. Bode",
+          "authorDetails": [
+            {
+              "firstName": "Max",
+              "lastName": "Schreiber",
+              "fullName": "Max Schreiber"
+            },
+            {
+              "firstName": "Maryam",
+              "lastName": "Dehghan",
+              "fullName": "Maryam Dehghan"
+            },
+            {
+              "firstName": "Shadrack",
+              "lastName": "Kibet",
+              "fullName": "Shadrack Kibet"
+            },
+            {
+              "firstName": "Marie",
+              "lastName": "Tvilum",
+              "fullName": "Marie Tvilum"
+            },
+            {
+              "firstName": "Carsten",
+              "lastName": "Kegler",
+              "fullName": "Carsten Kegler"
+            },
+            {
+              "firstName": "Kevin",
+              "lastName": "Hoffmann",
+              "fullName": "Kevin Hoffmann"
+            },
+            {
+              "firstName": "Peter",
+              "lastName": "Grün",
+              "fullName": "Peter Grün"
+            },
+            {
+              "firstName": "Sven",
+              "lastName": "Balluff",
+              "fullName": "Sven Balluff"
+            },
+            {
+              "firstName": "Karsten",
+              "lastName": "Siems",
+              "fullName": "Karsten Siems"
+            },
+            {
+              "firstName": "Helge B.",
+              "lastName": "Bode",
+              "fullName": "Helge B. Bode"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1002/anie.8217962",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1002/anie.8217962",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "gce-core"
+          ],
+          "publicationDate": "2026-12-19",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-19",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          }
         }
       ]
     },
     "directed-evolution": {
-      "lastAttempt": "2026-12-19T08:13:35.670177+00:00",
-      "fromDate": "2025-12-19",
-      "lastSuccess": "2026-12-19T08:13:35.670177+00:00",
+      "lastAttempt": "2026-12-21T08:53:06.121048+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:06.121048+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -22188,14 +22295,146 @@
             ],
             "application": []
           }
+        },
+        {
+          "id": "DOI:10.1038/s41467-026-80874-1",
+          "doi": "10.1038/s41467-026-80874-1",
+          "title": "Directed evolution of multimeric proteins is enabled by dual-compensatory gene duplication",
+          "journal": "Nature Communications",
+          "abstract": "",
+          "authors": "Rezwan Siddiquee, Felicia Lie, Taylor N. Szyszka, Alex Loustau, Michael P. Andreas, Tobias W. Giessen, Yu Heng Lau",
+          "authorDetails": [
+            {
+              "firstName": "Rezwan",
+              "lastName": "Siddiquee",
+              "fullName": "Rezwan Siddiquee"
+            },
+            {
+              "firstName": "Felicia",
+              "lastName": "Lie",
+              "fullName": "Felicia Lie"
+            },
+            {
+              "firstName": "Taylor N.",
+              "lastName": "Szyszka",
+              "fullName": "Taylor N. Szyszka"
+            },
+            {
+              "firstName": "Alex",
+              "lastName": "Loustau",
+              "fullName": "Alex Loustau"
+            },
+            {
+              "firstName": "Michael P.",
+              "lastName": "Andreas",
+              "fullName": "Michael P. Andreas"
+            },
+            {
+              "firstName": "Tobias W.",
+              "lastName": "Giessen",
+              "fullName": "Tobias W. Giessen"
+            },
+            {
+              "firstName": "Yu Heng",
+              "lastName": "Lau",
+              "fullName": "Yu Heng Lau"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1038/s41467-026-80874-1",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1038/s41467-026-80874-1",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "directed-evolution"
+          ],
+          "publicationDate": "2026-12-20",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-20",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "evolution-method": [],
+            "nature": [],
+            "innovation-de": [],
+            "application": []
+          }
+        },
+        {
+          "id": "DOI:10.1002/anie.2818500",
+          "doi": "10.1002/anie.2818500",
+          "title": "Magnetic Ultra‐High‐Throughput Screening for Genuine Directed Evolution in a Test Tube (GENie)",
+          "journal": "Angewandte Chemie International Edition",
+          "abstract": "ABSTRACT Directed evolution has been constrained by complex screening hardware and labor‐intensive workflows. Here, we report a magnetic ultrahigh‐throughput screening (uHTS) platform that enables genuine test tube screening using His 6 ‐tagged peptide–functionalized iron oxide nanoparticles (SPIONs) and Fe 3 + ‐deposited E. coli cells to establish a phenotype–genotype linkage, thereby decoupling uHTS from specialized instrumentation and democratizing directed evolution. The platform enables parallel screening with a throughput exceeding 10 7 events s −1 via simple magnetic separation. Using galactose oxidase as a model, we identified variants with up to a 26‐fold increase in catalytic efficiency. Extensions to D‐amino acid oxidase and alcohol oxidase yielded variants with 3.5‐ and 26‐fold improvements over their respective parental enzymes after a single round of screening. By converting enzymatic activity into a magnetically capturable property, this strategy provides a simple and scalable alternative to conventional uHTS platforms, enabling rapid engineering of H 2 O 2 ‐generating enzymes.",
+          "authors": "Lilin Feng, Maochao Mao, Ulrich Schwaneberg",
+          "authorDetails": [
+            {
+              "firstName": "Lilin",
+              "lastName": "Feng",
+              "fullName": "Lilin Feng"
+            },
+            {
+              "firstName": "Maochao",
+              "lastName": "Mao",
+              "fullName": "Maochao Mao"
+            },
+            {
+              "firstName": "Ulrich",
+              "lastName": "Schwaneberg",
+              "fullName": "Ulrich Schwaneberg"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1002/anie.2818500",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1002/anie.2818500",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "directed-evolution"
+          ],
+          "publicationDate": "2026-12-20",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-20",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "ecoli"
+            ],
+            "evolution-method": [],
+            "nature": [
+              "methodology"
+            ],
+            "innovation-de": [],
+            "application": []
+          }
         }
       ]
     },
     "enzyme-engineering": {
-      "lastAttempt": "2026-12-19T08:13:35.670177+00:00",
-      "fromDate": "2025-12-19",
+      "lastAttempt": "2026-12-21T08:53:06.121048+00:00",
+      "fromDate": "2025-12-21",
       "status": "ok",
-      "lastSuccess": "2026-12-19T08:13:35.670177+00:00",
+      "lastSuccess": "2026-12-21T08:53:06.121048+00:00",
       "toDate": "2026-09-30",
       "papers": [
         {
@@ -24656,7 +24895,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 64,
+          "citations": 65,
           "url": "https://doi.org/10.3390/molecules31010045",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.3390/molecules31010045",
@@ -26856,6 +27095,21 @@
               "selectivity"
             ],
             "application": []
+          },
+          "figure": {
+            "url": "assets/publisher/2806b4b57e9373a6f09d0253cbcdf452.png",
+            "kind": "期刊目录图",
+            "provider": "publisher-rss",
+            "source": "https://pubs.acs.org/achre4/article/doi/10.1021/acs.accounts.6c00832/5496453/Remake-a-Key-or-Rekey-a-Lock-Engineering-of",
+            "feedSource": "https://pubs.acs.org/rss/achre4/asap.xml",
+            "doi": "10.1021/acs.accounts.6c00832",
+            "match": "exact-doi",
+            "evidence": "Publisher-designated RSS article image",
+            "caption": "出版社官方 RSS 为该 DOI 提供的期刊配图。",
+            "storage": "local",
+            "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/achre4/pap/10.1021_acs.accounts.6c00832/1/ar6c00832_0008.png",
+            "sha256": "2806b4b57e9373a6f09d0253cbcdf452e073fb93a13e104e718b42d12fa21461",
+            "checkedAt": "2026-12-19T08:33:42.160462+00:00"
           }
         },
         {
@@ -26941,9 +27195,9 @@
       ]
     },
     "ultrasound-prodrug": {
-      "lastAttempt": "2026-12-19T08:13:35.670177+00:00",
-      "fromDate": "2025-12-19",
-      "lastSuccess": "2026-12-19T08:13:35.670177+00:00",
+      "lastAttempt": "2026-12-21T08:53:06.121048+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:06.121048+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
