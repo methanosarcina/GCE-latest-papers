@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-21T08:51:46.599483+00:00",
+  "updated": "2026-12-22T08:51:50.679704+00:00",
   "windowDays": 365,
-  "fromDate": "2025-12-21",
-  "toDate": "2026-12-21",
+  "fromDate": "2025-12-22",
+  "toDate": "2026-12-22",
   "topics": {
     "gce-core": {
       "papers": [
@@ -86,7 +86,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "access_restricted"
         },
         {
           "id": "MED:43204883",
@@ -244,7 +244,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:43183394",
@@ -3942,7 +3942,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42872603",
@@ -5374,7 +5374,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42952372",
@@ -5759,7 +5759,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1348453",
@@ -5832,7 +5832,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42902028",
@@ -6171,7 +6171,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1345214",
@@ -6367,7 +6367,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:43022620",
@@ -6821,7 +6821,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42863605",
@@ -7344,7 +7344,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42916578",
@@ -9085,7 +9085,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42786784",
@@ -12642,7 +12642,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42360871",
@@ -13867,7 +13867,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1293180",
@@ -13941,7 +13941,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42559916",
@@ -15234,7 +15234,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1283463",
@@ -15318,7 +15318,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1281837",
@@ -15379,7 +15379,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1281018",
@@ -15503,7 +15503,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42461699",
@@ -16006,7 +16006,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1277334",
@@ -16102,7 +16102,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42423217",
@@ -16554,7 +16554,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42420316",
@@ -16769,7 +16769,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42979438",
@@ -17256,7 +17256,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42397263",
@@ -18273,7 +18273,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42372135",
@@ -18540,7 +18540,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42350807",
@@ -18775,7 +18775,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42345497",
@@ -19149,7 +19149,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42370304",
@@ -20646,7 +20646,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1242520",
@@ -20822,7 +20822,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42206964",
@@ -21428,7 +21428,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1239320",
@@ -21497,7 +21497,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42177189",
@@ -22232,7 +22232,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42140832",
@@ -23079,7 +23079,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1211088",
@@ -23159,7 +23159,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42085977",
@@ -24635,7 +24635,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42034944",
@@ -24817,7 +24817,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42031168",
@@ -25241,7 +25241,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42294036",
@@ -26294,7 +26294,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42306176",
@@ -26756,7 +26756,12 @@
           "topics": [
             "gce-core"
           ],
-          "figure": null,
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7267/13140281/953270f2e137/PRO-35-e70520-g002.jpg",
+            "kind": "正文插图",
+            "caption": "FIGURE 1 Schematic of GCE‐based site‐specific installation of phosphoserine (pS) and its non‐hydrolyzable analog (nhpS) into IDPs in  E. coli . Step 1: PS or nhpS are biosynthesized in  E. coli . Step 2: An orthogonal aminoacyl tRNA synthetase charges its cognate tRNA CUA  with either pS or nhpS. Step 3: The charged tRNA CUA  is delivered to the ribosome to incorporate the phospho‐amino acids into proteins at UAG codons. Step 4: Phosphorylated recombinant proteins are generated. IDPs, due to their lack of tertiary structure, are susceptible to proteolysis and the encoded pS is susceptible to hydrolysis by endogenous phosphatases.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140281/"
+          },
           "publisherImageStatus": "host_deferred"
         },
         {
@@ -28183,7 +28188,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:41818415",
@@ -28590,7 +28595,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42948735",
@@ -30223,7 +30228,12 @@
           "topics": [
             "gce-core"
           ],
-          "figure": null,
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4e44/12922729/5f469e4d0846/sciadv.aeb5106-f1.jpg",
+            "kind": "正文插图",
+            "caption": "Fig. 1. Chemical basis and experimental strategy for Kacac investigation. ( A ) Chemical structure of Kacac. ( B ) Designing of the probe for the detection of Kacac. ( C ) Integrated technical platform combining chemoproteomic profiling and GCE for comprehensive characterization of Kacac.  m/z , mass-to-charge ratio. WB, Western Blot.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12922729/"
+          },
           "publisherImageStatus": "access_restricted"
         },
         {
@@ -33252,7 +33262,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:41558005",
@@ -36047,7 +36057,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1230304",
@@ -36152,7 +36162,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:41436063",
@@ -36505,187 +36515,6 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
-        },
-        {
-          "id": "MED:41423872",
-          "title": "Harnessing Photoenzymatic Systems for Intermolecular C-H Fluorination.",
-          "year": "2026",
-          "journal": "Angewandte Chemie (International ed. in English)",
-          "abstract": "Organofluorine compounds are vital in pharmaceuticals, and enzymes, nature's most efficient catalysts, offer tremendous potential for precise fluorination. However, no enzymatic strategies for intermolecular C-H fluorination have been realized-until now. We present the first radical photoenzymatic system enabling intermolecular C-H fluorination using an unnatural amino acid within a robust de novo protein scaffold. This system achieves chemoselective benzylic monofluorination in aqueous solutions with Selectfluor, driven by hydrogen atom transfer from the photoexcited amino acid. It successfully fluorinated various aromatic compounds and enabled biosynthesis of fluorinated polyketides and chiral fluorinated alcohols. These results establish radical photoenzymatic systems as a powerful new approach for efficient, selective biocatalytic fluorination, with direct relevance to pharmaceuticals.",
-          "authors": "Zhou Y, Lawson D, Zhang Z, Deng Y, Deng H, J O'Dea C, Page ZA, Lu Y.",
-          "doi": "10.1002/anie.202524744",
-          "pmcid": "PMC12851014",
-          "oa": true,
-          "citations": 2,
-          "license": "cc by-nc-nd",
-          "url": "https://europepmc.org/article/MED/41423872",
-          "authorDetails": [
-            {
-              "fullName": "Zhou Y",
-              "lastName": "Zhou",
-              "firstName": "Yu",
-              "initials": "Y",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0000-0002-1882-9891"
-              },
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Chemistry, The University of Texas at Austin, Austin, TX, 78712, USA."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Lawson D",
-              "lastName": "Lawson",
-              "firstName": "Danielle",
-              "initials": "D",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Molecular Bioscience, The University of Texas at Austin, Austin, TX, 78712, USA."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Zhang Z",
-              "lastName": "Zhang",
-              "firstName": "Zihan",
-              "initials": "Z",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0009-0005-3218-4849"
-              },
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Chemistry, The University of Texas at Austin, Austin, TX, 78712, USA."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Deng Y",
-              "lastName": "Deng",
-              "firstName": "Yunling",
-              "initials": "Y",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0000-0001-7157-144X"
-              },
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Chemistry, The University of Texas at Austin, Austin, TX, 78712, USA."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Deng H",
-              "lastName": "Deng",
-              "firstName": "Hejun",
-              "initials": "H",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Biochemistry, UT Southwestern Medical Center, Dallas, TX, 75390, USA."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "J O'Dea C",
-              "lastName": "J O'Dea",
-              "firstName": "Connor",
-              "initials": "C",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Chemistry, The University of Texas at Austin, Austin, TX, 78712, USA."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Page ZA",
-              "lastName": "Page",
-              "firstName": "Zachariah A",
-              "initials": "ZA",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0000-0002-1013-5422"
-              },
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Chemistry, The University of Texas at Austin, Austin, TX, 78712, USA."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Lu Y",
-              "lastName": "Lu",
-              "firstName": "Yi",
-              "initials": "Y",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0000-0003-1221-6709"
-              },
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Chemistry, The University of Texas at Austin, Austin, TX, 78712, USA."
-                  },
-                  {
-                    "affiliation": "Department of Molecular Bioscience, The University of Texas at Austin, Austin, TX, 78712, USA."
-                  }
-                ]
-              }
-            }
-          ],
-          "publicationDate": "2025-12-21",
-          "datePrecision": "day",
-          "dateSource": "online",
-          "onlinePublicationDate": "2025-12-21",
-          "printPublicationDate": "2026-01",
-          "pubTypes": [
-            "Research Support, Non-U.S. Gov't",
-            "research-article",
-            "Journal Article",
-            "Research Support, N.I.H., Extramural"
-          ],
-          "categories": {
-            "type": [
-              "research"
-            ],
-            "host": [
-              "unknown"
-            ],
-            "synthetase": [
-              "unknown"
-            ],
-            "nature": [],
-            "innovation": [],
-            "application": []
-          },
-          "topics": [
-            "gce-core"
-          ],
-          "figure": {
-            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a158/12851014/969d8aff5401/ANIE-65-e24744-g004.jpg",
-            "kind": "摘要图",
-            "caption": "Despite the remarkable versatility of enzymes for catalyzing complex organic transformations under mild aqueous conditions, no biocatalytic system has been reported for intermolecular C–H fluorination. A radical photoenzymatic approach is introduced that leverages a designed de novo protein scaffold with an unnatural amino acid to achieve precise benzylic monofluorination by a hydrogen atom transfer mechanism.",
-            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12851014/",
-            "provider": "pmc",
-            "match": "pmcid",
-            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
-          },
           "publisherImageStatus": "host_deferred"
         },
         {
@@ -44351,16 +44180,88 @@
             "application": []
           },
           "publisherImageStatus": "host_deferred"
+        },
+        {
+          "id": "DOI:10.3390/molecules31244713",
+          "doi": "10.3390/molecules31244713",
+          "title": "Comparative Evaluation of Non-Canonical Amino Acid Substitutions at GLP-1 Ala8: Proteolytic Stability, GLP-1R Activation, and Metabolic Effects in Diabetic Mice",
+          "journal": "Molecules",
+          "abstract": "Substitution at Ala8 is an established approach to improving the proteolytic stability of glucagon-like peptide-1 (GLP-1). Here, ten structurally diverse non-canonical amino acids were introduced at this position to compare their effects on dipeptidyl peptidase-IV (DPP-IV) resistance, plasma stability, GLP-1 receptor (GLP-1R) activation, and metabolic responses in diabetic mice. All ten analogs exhibited increased resistance to DPP-IV-mediated degradation and plasma proteolysis under the tested conditions. However, their GLP-1R agonistic potencies differed markedly: dTyr8-, dPro8-, dSer8-, and dAbu8-GLP-1 retained or increased receptor potency relative to native GLP-1, whereas other substitutions reduced potency. In STZ-induced diabetic mice, dSer8-GLP-1 and dAbu8-GLP-1 reduced fasting blood glucose by 40.5% and 37.6%, respectively, after 21 days of treatment, compared with 49.2% for semaglutide. Notably, higher in vitro GLP-1R potency did not consistently correspond to greater in vivo metabolic efficacy. These findings provide comparative structure–activity relationship information on Ala8 substitution and identify dSer8-GLP-1 and dAbu8-GLP-1 as analogs warranting further investigation.",
+          "authors": "Kun Deng, Caixia Lu, Zhuorui Li, Yanyan Qu, Wei Jiang",
+          "authorDetails": [
+            {
+              "firstName": "Kun",
+              "lastName": "Deng",
+              "fullName": "Kun Deng"
+            },
+            {
+              "firstName": "Caixia",
+              "lastName": "Lu",
+              "fullName": "Caixia Lu"
+            },
+            {
+              "firstName": "Zhuorui",
+              "lastName": "Li",
+              "fullName": "Zhuorui Li"
+            },
+            {
+              "firstName": "Yanyan",
+              "lastName": "Qu",
+              "fullName": "Yanyan Qu"
+            },
+            {
+              "firstName": "Wei",
+              "lastName": "Jiang",
+              "fullName": "Wei Jiang"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.3390/molecules31244713",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.3390/molecules31244713",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "gce-core"
+          ],
+          "publicationDate": "2026-12-21",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-21",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "mammalian"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "application"
+            ],
+            "innovation": [],
+            "application": [
+              "therapeutics"
+            ]
+          },
+          "publisherImageStatus": "no_graphic_detected"
         }
       ],
-      "total": 264,
+      "total": 263,
       "cursor": null,
-      "query": "TITLE_ABS:(\"genetic code expansion\" OR \"non-canonical amino acid\" OR \"noncanonical amino acid\" OR \"unnatural amino acid\" OR \"amber suppression\" OR \"orthogonal translation\" OR \"orthogonal aminoacyl-tRNA synthetase\" OR \"orthogonal tRNA synthetase\") AND FIRST_PDATE:[2025-12-21 TO 2026-12-21]",
+      "query": "TITLE_ABS:(\"genetic code expansion\" OR \"non-canonical amino acid\" OR \"noncanonical amino acid\" OR \"unnatural amino acid\" OR \"amber suppression\" OR \"orthogonal translation\" OR \"orthogonal aminoacyl-tRNA synthetase\" OR \"orthogonal tRNA synthetase\") AND FIRST_PDATE:[2025-12-22 TO 2026-12-22]",
       "complete": true,
-      "updated": "2026-12-21T08:51:46.599483+00:00",
-      "crossrefCount": 106,
-      "crossrefUpdated": "2026-12-21T08:53:06.121048+00:00",
-      "imageCount": 123
+      "updated": "2026-12-22T08:51:50.679704+00:00",
+      "crossrefCount": 107,
+      "crossrefUpdated": "2026-12-22T08:55:38.600299+00:00",
+      "imageCount": 124
     },
     "directed-evolution": {
       "papers": [
@@ -45330,7 +45231,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1388897",
@@ -45424,7 +45325,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:43156126",
@@ -46611,7 +46512,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:43111715",
@@ -46845,7 +46746,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:43109147",
@@ -47161,7 +47062,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:43103877",
@@ -47763,7 +47664,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:43072479",
@@ -69313,7 +69214,12 @@
           "topics": [
             "directed-evolution"
           ],
-          "figure": null,
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3a9a/13369945/d0d28455cb9b/41467_2026_75141_Fig1_HTML.jpg",
+            "kind": "正文插图",
+            "caption": "Fig. 1 Discovery of glycine oxidase homologs with activity on peptidyl-CML. A  CML oxidase reaction catalyzes oxidation of the epsilon nitrogen of CML forming lysine with hydrogen peroxide and glyoxylic acid as byproducts. A box is drawn around the substructure glycine moiety within CML.  B  Various glycine oxidase homologs were tested for activity on CML (proteins harboring CML oxidase activity highlighted in green). Sequences were identified by sequence similarity search using BsGO (orange) or Bs1GO (red) as queries in the databases UniProt and NCBI. Structural searches led to the identification of CrGO (blue). Phylogenetic tree was generated in ClustalW alignment, visualized in iToL.  C  Overlay of AlphaFold models of Bs1GO (red) and CrGO (blue) with CML docked into the active site (yellow). Cutout displays helix α9 in Bs1GO, conserved across the majority of enzymes tested, and the deletion of helix α9 in CrGO.  D  Michaelis–Menten plots of CML oxidase enzymes on CML and  E  CML peptide substrates (AA-CML-AA). Kinetics were measured in triplicate by continuous assay, coupling H 2 O 2  byproduct of the oxidation reaction to a fluorometric readout using horseradish peroxidase. BsG",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13369945/"
+          },
           "publisherImageStatus": "no_graphic_detected"
         },
         {
@@ -72602,7 +72508,12 @@
           "topics": [
             "directed-evolution"
           ],
-          "figure": null,
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/626d/13434774/354f3e92874e/41467_2026_74796_Fig1_HTML.jpg",
+            "kind": "正文插图",
+            "caption": "Fig. 1 Enzymatic hydrolytic dehalogenation reactions. a  Canonical dehalogenative hydroxylation catalyzed by hydrolytic dehalogenases.  b  Established dehalogenative cyclization catalyzed by HHDHs.  c  Remote enantiocontrolled dehalogenative hydroxylation catalyzed by engineered HHDHs.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434774/"
+          },
           "publisherImageStatus": "no_graphic_detected"
         },
         {
@@ -97503,148 +97414,6 @@
           "publisherImageStatus": "host_deferred"
         },
         {
-          "id": "MED:41422407",
-          "title": "EvoZymePro-Cat: A Protein-Ligand-Aware Deep Learning Framework for Predicting Mutation Effects in Enzyme Function.",
-          "year": "2026",
-          "journal": "ACS synthetic biology",
-          "abstract": "Enzymes are biological catalysts that speed up chemical reactions in an eco-friendly way. Precise enzyme design is hindered by vast sequence space and intricate sequence-structure-function interdependencies. To address these challenges, we developed EvoZymePro-Cat (EZPro-Cat), a deep learning platform for enzyme mutant screening. Conventional methods for predicting absolute mutant activities suffer from systematic errors and limited generalizability. Our pairwise comparison framework directly models relative activity superiority between variants, eliminating dependence on absolute value predictions. The framework integrates full sequence and local structure semantics of protein and ligand information using bilinear attention mechanisms. Protein sequences are encoded using the ESM1b transformer model. Ligands are represented through MolT5 embeddings and MACCS molecular fingerprints. The adaptability of protein residues to their microenvironments is captured by integrating structural features and site-specific evolutionary characteristics. Bilinear attention mechanisms capture long-range intermolecular interactions during catalysis by bidirectional projection and weighted fusion of protein-ligand features. Compared to existing methods, our model exhibits superior performance in identifying improved enzyme mutants through comparative prediction of mutation effects on activity, such as Km and kcat. For deep mutation scanning data sets, a few-shot learning strategy combined with the EZPro-Cat framework boosts prediction precision (AUC 0.908). By using integrated multimodal representations, EZPro-Cat offers a mechanistic and practical solution for functional profiling of intraprotein variants, driving paradigm shifts in highly efficient enzyme discovery and directed evolution.",
-          "authors": "Xu R, Li X, Sui J, Wu L, Ling C, Zheng L, Guo J.",
-          "doi": "10.1021/acssynbio.5c00755",
-          "pmcid": "",
-          "oa": false,
-          "citations": 2,
-          "license": "",
-          "url": "https://europepmc.org/article/MED/41422407",
-          "authorDetails": [
-            {
-              "fullName": "Xu R",
-              "lastName": "Xu",
-              "firstName": "Ran",
-              "initials": "R",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Centre in Artificial Intelligence Driven Drug Discovery, Faculty of Applied Sciences, Macao Polytechnic University, Macao 999078, China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Li X",
-              "lastName": "Li",
-              "firstName": "Xinkang",
-              "initials": "X",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Centre in Artificial Intelligence Driven Drug Discovery, Faculty of Applied Sciences, Macao Polytechnic University, Macao 999078, China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Sui J",
-              "lastName": "Sui",
-              "firstName": "Jianan",
-              "initials": "J",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Centre in Artificial Intelligence Driven Drug Discovery, Faculty of Applied Sciences, Macao Polytechnic University, Macao 999078, China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Wu L",
-              "lastName": "Wu",
-              "firstName": "Lei",
-              "initials": "L",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "College of Mechanical and Electronic Engineering, China University of Petroleum (East China), Qingdao 266580, China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Ling C",
-              "lastName": "Ling",
-              "firstName": "Chen",
-              "initials": "C",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "State Key Laboratory of Genetics and Development of Complex Phenotypes and Engineering Research Center of Gene Technology (Ministry of Education), School of Life Sciences, Zhongshan Hospital, Fudan University, Shanghai 200438, China."
-                  },
-                  {
-                    "affiliation": "Shanghai Key Laboratory of Gene Editing and Cell Therapy for Rare Diseases, Fudan University, Shanghai 200031, China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Zheng L",
-              "lastName": "Zheng",
-              "firstName": "Liangzhen",
-              "initials": "L",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Shenzhen Zelixir Biotech Company Ltd., Shenzhen 518107, China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Guo J",
-              "lastName": "Guo",
-              "firstName": "Jingjing",
-              "initials": "J",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0000-0002-4632-4364"
-              },
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Centre in Artificial Intelligence Driven Drug Discovery, Faculty of Applied Sciences, Macao Polytechnic University, Macao 999078, China."
-                  }
-                ]
-              }
-            }
-          ],
-          "publicationDate": "2025-12-21",
-          "datePrecision": "day",
-          "dateSource": "online",
-          "onlinePublicationDate": "2025-12-21",
-          "printPublicationDate": "2026-01",
-          "pubTypes": [
-            "Journal Article"
-          ],
-          "categories": {
-            "type": [
-              "research"
-            ],
-            "host": [
-              "unknown"
-            ],
-            "evolution-method": [
-              "ml-computational"
-            ],
-            "nature": [
-              "methodology"
-            ],
-            "innovation-de": [],
-            "application": []
-          },
-          "topics": [
-            "directed-evolution"
-          ],
-          "publisherImageStatus": "host_deferred"
-        },
-        {
           "id": "DOI:10.1021/acscatal.6c06579",
           "doi": "10.1021/acscatal.6c06579",
           "title": "Directed Evolution of an α-2,3-Sialyltransferase Enables Efficient Sialylation of Glycoproteins",
@@ -101062,14 +100831,14 @@
           "publisherImageStatus": "host_deferred"
         }
       ],
-      "total": 378,
+      "total": 377,
       "cursor": null,
-      "query": "TITLE_ABS:\"directed evolution\" AND TITLE_ABS:(protein OR enzyme) AND FIRST_PDATE:[2025-12-21 TO 2026-12-21]",
+      "query": "TITLE_ABS:\"directed evolution\" AND TITLE_ABS:(protein OR enzyme) AND FIRST_PDATE:[2025-12-22 TO 2026-12-22]",
       "complete": true,
-      "updated": "2026-12-21T08:51:46.599483+00:00",
+      "updated": "2026-12-22T08:51:50.679704+00:00",
       "crossrefCount": 45,
-      "crossrefUpdated": "2026-12-21T08:53:06.121048+00:00",
-      "imageCount": 113
+      "crossrefUpdated": "2026-12-22T08:55:38.600299+00:00",
+      "imageCount": 115
     },
     "enzyme-engineering": {
       "papers": [
@@ -127417,214 +127186,6 @@
           "publisherImageStatus": "host_deferred"
         },
         {
-          "id": "MED:41423741",
-          "title": "Multiplexed Metabolic and Protein Engineering for D-Limonene Overproduction in Saccharomyces cerevisiae.",
-          "year": "2026",
-          "journal": "Biotechnology and bioengineering",
-          "abstract": "d-limonene, a monocyclic monoterpene compound, is widely used in biopesticides, food additives, and pharmaceuticals. In this study, we integrated metabolic and enzyme engineering approaches to develop a high-producing Saccharomyces cerevisiae platform for d-limonene biosynthesis. Initial analysis showed that the previously used d-limonene synthase (LS) from Mentha spicata exhibited insufficient catalytic efficiency for effective conversion of geranyl pyrophosphate into d-limonene. To overcome this limitation, we reconstructed the biosynthetic pathway by screening a more efficient LS from Citrus limon (ClLS), thereby producing 2.80 mg/L of d-limonene. Subsequently, metabolic engineering strategies, including precursor flux optimization, downregulation of the squalene pathway, and modification of off-pathway genes, redirected carbon flux toward monoterpene biosynthesis, achieving a d-limonene titer of 888.27 mg/L. Further enhancement was obtained through semi-rational protein engineering of CltLS, generating the mutant CltLSH520F/Q471K, which increased d-limonene production by 0.84-fold relative to the parental enzyme. To improve substrate channeling, the previously reported ERG20F96W/N127W/K197G variant was co-assembled with CltLSH520F/Q471K using a protein scaffold, resulting in 2080.47 mg/L of d-limonene in shake-flask fermentation. Finally, scale-up fed-batch fermentation in a 5 L bioreactor produced 5.96 g/L of d-limonene. Collectively, these results establish a robust and scalable microbial platform for industrial d-limonene production and provide a versatile framework for the biosynthesis of other valuable monoterpenes.",
-          "authors": "Hua R, Li Y, Xu X, Liu Y, Li J, Du G, Li Z, Chen J, Liu L, Lv X.",
-          "doi": "10.1002/bit.70133",
-          "pmcid": "",
-          "oa": false,
-          "citations": 1,
-          "license": "",
-          "url": "https://europepmc.org/article/MED/41423741",
-          "authorDetails": [
-            {
-              "fullName": "Hua R",
-              "lastName": "Hua",
-              "firstName": "Ruowei",
-              "initials": "R",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Science Center for Future Foods, Jiangnan University, Wuxi, China."
-                  },
-                  {
-                    "affiliation": "Key Laboratory of Carbohydrate Chemistry and Biotechnology, Ministry of Education, Jiangnan University, Wuxi, China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Li Y",
-              "lastName": "Li",
-              "firstName": "Yangyang",
-              "initials": "Y",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Science Center for Future Foods, Jiangnan University, Wuxi, China."
-                  },
-                  {
-                    "affiliation": "Key Laboratory of Carbohydrate Chemistry and Biotechnology, Ministry of Education, Jiangnan University, Wuxi, China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Xu X",
-              "lastName": "Xu",
-              "firstName": "Xianhao",
-              "initials": "X",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Science Center for Future Foods, Jiangnan University, Wuxi, China."
-                  },
-                  {
-                    "affiliation": "Key Laboratory of Carbohydrate Chemistry and Biotechnology, Ministry of Education, Jiangnan University, Wuxi, China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Liu Y",
-              "lastName": "Liu",
-              "firstName": "Yanfeng",
-              "initials": "Y",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0000-0002-0562-9647"
-              },
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Science Center for Future Foods, Jiangnan University, Wuxi, China."
-                  },
-                  {
-                    "affiliation": "Key Laboratory of Carbohydrate Chemistry and Biotechnology, Ministry of Education, Jiangnan University, Wuxi, China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Li J",
-              "lastName": "Li",
-              "firstName": "Jianghua",
-              "initials": "J",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Science Center for Future Foods, Jiangnan University, Wuxi, China."
-                  },
-                  {
-                    "affiliation": "Key Laboratory of Carbohydrate Chemistry and Biotechnology, Ministry of Education, Jiangnan University, Wuxi, China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Du G",
-              "lastName": "Du",
-              "firstName": "Guocheng",
-              "initials": "G",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0000-0002-3269-3476"
-              },
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Science Center for Future Foods, Jiangnan University, Wuxi, China."
-                  },
-                  {
-                    "affiliation": "Key Laboratory of Carbohydrate Chemistry and Biotechnology, Ministry of Education, Jiangnan University, Wuxi, China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Li Z",
-              "lastName": "Li",
-              "firstName": "Zhendong",
-              "initials": "Z",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Yixing Institute of Food Biotechnology Co., Ltd., Yixing, China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Chen J",
-              "lastName": "Chen",
-              "firstName": "Jian",
-              "initials": "J",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Science Center for Future Foods, Jiangnan University, Wuxi, China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Liu L",
-              "lastName": "Liu",
-              "firstName": "Long",
-              "initials": "L",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Science Center for Future Foods, Jiangnan University, Wuxi, China."
-                  },
-                  {
-                    "affiliation": "Key Laboratory of Carbohydrate Chemistry and Biotechnology, Ministry of Education, Jiangnan University, Wuxi, China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Lv X",
-              "lastName": "Lv",
-              "firstName": "Xueqin",
-              "initials": "X",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Science Center for Future Foods, Jiangnan University, Wuxi, China."
-                  },
-                  {
-                    "affiliation": "Key Laboratory of Carbohydrate Chemistry and Biotechnology, Ministry of Education, Jiangnan University, Wuxi, China."
-                  }
-                ]
-              }
-            }
-          ],
-          "publicationDate": "2025-12-21",
-          "datePrecision": "day",
-          "dateSource": "online",
-          "onlinePublicationDate": "2025-12-21",
-          "printPublicationDate": "2026-04",
-          "pubTypes": [
-            "Journal Article"
-          ],
-          "categories": {
-            "type": [
-              "research"
-            ],
-            "host": [
-              "yeast"
-            ],
-            "strategy": [],
-            "nature": [
-              "methodology"
-            ],
-            "innovation-ee": [
-              "catalytic-efficiency"
-            ],
-            "application": [
-              "protein-function"
-            ]
-          },
-          "topics": [
-            "enzyme-engineering"
-          ],
-          "publisherImageStatus": "host_deferred"
-        },
-        {
           "id": "DOI:10.1021/acscatal.6c06176",
           "doi": "10.1021/acscatal.6c06176",
           "title": "Ancestral Sequence Reconstruction as an Emerging Strategy for AI-Integrated Enzyme Engineering",
@@ -128445,6 +128006,103 @@
             "application": [
               "protein-function",
               "basic-tools"
+            ]
+          },
+          "publisherImageStatus": "host_deferred"
+        },
+        {
+          "id": "DOI:10.1002/bit.70133",
+          "doi": "10.1002/bit.70133",
+          "title": "Multiplexed Metabolic and Protein Engineering for D‐Limonene Overproduction in Saccharomyces cerevisiae",
+          "journal": "Biotechnology and Bioengineering",
+          "abstract": "ABSTRACT d ‐limonene, a monocyclic monoterpene compound, is widely used in biopesticides, food additives, and pharmaceuticals. In this study, we integrated metabolic and enzyme engineering approaches to develop a high‐producing Saccharomyces cerevisiae platform for d ‐limonene biosynthesis. Initial analysis showed that the previously used d ‐limonene synthase (LS) from Mentha spicata exhibited insufficient catalytic efficiency for effective conversion of geranyl pyrophosphate into d ‐limonene. To overcome this limitation, we reconstructed the biosynthetic pathway by screening a more efficient LS from Citrus limon (ClLS), thereby producing 2.80 mg/L of d ‐limonene. Subsequently, metabolic engineering strategies, including precursor flux optimization, downregulation of the squalene pathway, and modification of off‐pathway genes, redirected carbon flux toward monoterpene biosynthesis, achieving a d ‐limonene titer of 888.27 mg/L. Further enhancement was obtained through semi‐rational protein engineering of CltLS, generating the mutant CltLS H520F/Q471K , which increased d ‐limonene production by 0.84‐fold relative to the parental enzyme. To improve substrate channeling, the previously reported ERG20 F96W/N127W/K197G variant was co‐assembled with CltLS H520F/Q471K using a protein scaffold, resulting in 2080.47 mg/L of d ‐limonene in shake‐flask fermentation. Finally, scale‐up fed‐batch fermentation in a 5 L bioreactor produced 5.96 g/L of d ‐limonene. Collectively, these results establish a robust and scalable microbial platform for industrial d ‐limonene production and provide a versatile framework for the biosynthesis of other valuable monoterpenes.",
+          "authors": "Ruowei Hua, Yangyang Li, Xianhao Xu, Yanfeng Liu, Jianghua Li, Guocheng Du, Zhendong Li, Jian Chen, Long Liu, Xueqin Lv",
+          "authorDetails": [
+            {
+              "firstName": "Ruowei",
+              "lastName": "Hua",
+              "fullName": "Ruowei Hua"
+            },
+            {
+              "firstName": "Yangyang",
+              "lastName": "Li",
+              "fullName": "Yangyang Li"
+            },
+            {
+              "firstName": "Xianhao",
+              "lastName": "Xu",
+              "fullName": "Xianhao Xu"
+            },
+            {
+              "firstName": "Yanfeng",
+              "lastName": "Liu",
+              "fullName": "Yanfeng Liu"
+            },
+            {
+              "firstName": "Jianghua",
+              "lastName": "Li",
+              "fullName": "Jianghua Li"
+            },
+            {
+              "firstName": "Guocheng",
+              "lastName": "Du",
+              "fullName": "Guocheng Du"
+            },
+            {
+              "firstName": "Zhendong",
+              "lastName": "Li",
+              "fullName": "Zhendong Li"
+            },
+            {
+              "firstName": "Jian",
+              "lastName": "Chen",
+              "fullName": "Jian Chen"
+            },
+            {
+              "firstName": "Long",
+              "lastName": "Liu",
+              "fullName": "Long Liu"
+            },
+            {
+              "firstName": "Xueqin",
+              "lastName": "Lv",
+              "fullName": "Xueqin Lv"
+            }
+          ],
+          "year": "2025",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 2,
+          "url": "https://doi.org/10.1002/bit.70133",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1002/bit.70133",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "enzyme-engineering"
+          ],
+          "publicationDate": "2025-12-21",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2025-12-21",
+          "printPublicationDate": "2026-04",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "yeast"
+            ],
+            "strategy": [],
+            "nature": [
+              "methodology"
+            ],
+            "innovation-ee": [
+              "catalytic-efficiency"
+            ],
+            "application": [
+              "protein-function"
             ]
           },
           "publisherImageStatus": "host_deferred"
@@ -129367,13 +129025,13 @@
           "publisherImageStatus": "no_graphic_detected"
         }
       ],
-      "total": 195,
+      "total": 194,
       "cursor": null,
-      "query": "TITLE_ABS:\"enzyme engineering\" AND TITLE_ABS:(\"amino acid\" OR protein) AND FIRST_PDATE:[2025-12-21 TO 2026-12-21]",
+      "query": "TITLE_ABS:\"enzyme engineering\" AND TITLE_ABS:(\"amino acid\" OR protein) AND FIRST_PDATE:[2025-12-22 TO 2026-12-22]",
       "complete": true,
-      "updated": "2026-12-21T08:51:46.599483+00:00",
-      "crossrefCount": 23,
-      "crossrefUpdated": "2026-12-21T08:53:06.121048+00:00",
+      "updated": "2026-12-22T08:51:50.679704+00:00",
+      "crossrefCount": 24,
+      "crossrefUpdated": "2026-12-22T08:55:38.600299+00:00",
       "imageCount": 54
     },
     "ultrasound-prodrug": {
@@ -148345,7 +148003,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 3,
+          "citations": 4,
           "url": "https://doi.org/10.1186/s12951-026-04694-7",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1186/s12951-026-04694-7",
@@ -149407,16 +149065,16 @@
       ],
       "total": 124,
       "cursor": null,
-      "query": "TITLE_ABS:((ultrasound AND prodrug) OR (\"ultrasound-triggered\" AND (drug OR release)) OR (\"ultrasound triggered\" AND (drug OR release))) AND FIRST_PDATE:[2025-12-21 TO 2026-12-21]",
+      "query": "TITLE_ABS:((ultrasound AND prodrug) OR (\"ultrasound-triggered\" AND (drug OR release)) OR (\"ultrasound triggered\" AND (drug OR release))) AND FIRST_PDATE:[2025-12-22 TO 2026-12-22]",
       "complete": true,
-      "updated": "2026-12-21T08:51:46.599483+00:00",
+      "updated": "2026-12-22T08:51:50.679704+00:00",
       "crossrefCount": 54,
-      "crossrefUpdated": "2026-12-21T08:53:06.121048+00:00",
+      "crossrefUpdated": "2026-12-22T08:55:38.600299+00:00",
       "imageCount": 46
     }
   },
-  "crossrefUpdated": "2026-12-21T08:53:06.121048+00:00",
-  "enrichedAt": "2026-12-21T09:08:25.720979+00:00",
-  "publisherEnrichedAt": "2026-12-21T09:08:30.583165+00:00",
-  "automaticGraphicsAt": "2026-12-21T09:13:56.150499+00:00"
+  "crossrefUpdated": "2026-12-22T08:55:38.600299+00:00",
+  "enrichedAt": "2026-12-22T09:17:54.623382+00:00",
+  "publisherEnrichedAt": "2026-12-22T09:17:55.043560+00:00",
+  "automaticGraphicsAt": "2026-12-22T09:25:00.536445+00:00"
 }

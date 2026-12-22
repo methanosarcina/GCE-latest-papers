@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-12-21T08:53:06.121048+00:00",
+  "updated": "2026-12-22T08:55:38.600299+00:00",
   "topics": {
     "gce-core": {
-      "lastAttempt": "2026-12-21T08:53:06.121048+00:00",
-      "fromDate": "2025-12-21",
-      "lastSuccess": "2026-12-21T08:53:06.121048+00:00",
+      "lastAttempt": "2026-12-22T08:55:38.600299+00:00",
+      "fromDate": "2025-12-22",
+      "lastSuccess": "2026-12-22T08:55:38.600299+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -6837,6 +6837,12 @@
             "application": [
               "imaging"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4e44/12922729/5f469e4d0846/sciadv.aeb5106-f1.jpg",
+            "kind": "正文插图",
+            "caption": "Fig. 1. Chemical basis and experimental strategy for Kacac investigation. ( A ) Chemical structure of Kacac. ( B ) Designing of the probe for the detection of Kacac. ( C ) Integrated technical platform combining chemoproteomic profiling and GCE for comprehensive characterization of Kacac.  m/z , mass-to-charge ratio. WB, Western Blot.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12922729/"
           }
         },
         {
@@ -7889,7 +7895,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 6,
+          "citations": 7,
           "url": "https://doi.org/10.1021/cbmi.6c00017",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/cbmi.6c00017",
@@ -10677,7 +10683,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 1,
+          "citations": 2,
           "url": "https://doi.org/10.3390/bioengineering13070767",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.3390/bioengineering13070767",
@@ -13712,13 +13718,84 @@
             "innovation": [],
             "application": []
           }
+        },
+        {
+          "id": "DOI:10.3390/molecules31244713",
+          "doi": "10.3390/molecules31244713",
+          "title": "Comparative Evaluation of Non-Canonical Amino Acid Substitutions at GLP-1 Ala8: Proteolytic Stability, GLP-1R Activation, and Metabolic Effects in Diabetic Mice",
+          "journal": "Molecules",
+          "abstract": "Substitution at Ala8 is an established approach to improving the proteolytic stability of glucagon-like peptide-1 (GLP-1). Here, ten structurally diverse non-canonical amino acids were introduced at this position to compare their effects on dipeptidyl peptidase-IV (DPP-IV) resistance, plasma stability, GLP-1 receptor (GLP-1R) activation, and metabolic responses in diabetic mice. All ten analogs exhibited increased resistance to DPP-IV-mediated degradation and plasma proteolysis under the tested conditions. However, their GLP-1R agonistic potencies differed markedly: dTyr8-, dPro8-, dSer8-, and dAbu8-GLP-1 retained or increased receptor potency relative to native GLP-1, whereas other substitutions reduced potency. In STZ-induced diabetic mice, dSer8-GLP-1 and dAbu8-GLP-1 reduced fasting blood glucose by 40.5% and 37.6%, respectively, after 21 days of treatment, compared with 49.2% for semaglutide. Notably, higher in vitro GLP-1R potency did not consistently correspond to greater in vivo metabolic efficacy. These findings provide comparative structure–activity relationship information on Ala8 substitution and identify dSer8-GLP-1 and dAbu8-GLP-1 as analogs warranting further investigation.",
+          "authors": "Kun Deng, Caixia Lu, Zhuorui Li, Yanyan Qu, Wei Jiang",
+          "authorDetails": [
+            {
+              "firstName": "Kun",
+              "lastName": "Deng",
+              "fullName": "Kun Deng"
+            },
+            {
+              "firstName": "Caixia",
+              "lastName": "Lu",
+              "fullName": "Caixia Lu"
+            },
+            {
+              "firstName": "Zhuorui",
+              "lastName": "Li",
+              "fullName": "Zhuorui Li"
+            },
+            {
+              "firstName": "Yanyan",
+              "lastName": "Qu",
+              "fullName": "Yanyan Qu"
+            },
+            {
+              "firstName": "Wei",
+              "lastName": "Jiang",
+              "fullName": "Wei Jiang"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.3390/molecules31244713",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.3390/molecules31244713",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "gce-core"
+          ],
+          "publicationDate": "2026-12-21",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-21",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "mammalian"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "application"
+            ],
+            "innovation": [],
+            "application": [
+              "therapeutics"
+            ]
+          }
         }
       ]
     },
     "directed-evolution": {
-      "lastAttempt": "2026-12-21T08:53:06.121048+00:00",
-      "fromDate": "2025-12-21",
-      "lastSuccess": "2026-12-21T08:53:06.121048+00:00",
+      "lastAttempt": "2026-12-22T08:55:38.600299+00:00",
+      "fromDate": "2025-12-22",
+      "lastSuccess": "2026-12-22T08:55:38.600299+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -22431,10 +22508,10 @@
       ]
     },
     "enzyme-engineering": {
-      "lastAttempt": "2026-12-21T08:53:06.121048+00:00",
-      "fromDate": "2025-12-21",
+      "lastAttempt": "2026-12-22T08:55:38.600299+00:00",
+      "fromDate": "2025-12-22",
       "status": "ok",
-      "lastSuccess": "2026-12-21T08:53:06.121048+00:00",
+      "lastSuccess": "2026-12-22T08:55:38.600299+00:00",
       "toDate": "2026-09-30",
       "papers": [
         {
@@ -27195,9 +27272,9 @@
       ]
     },
     "ultrasound-prodrug": {
-      "lastAttempt": "2026-12-21T08:53:06.121048+00:00",
-      "fromDate": "2025-12-21",
-      "lastSuccess": "2026-12-21T08:53:06.121048+00:00",
+      "lastAttempt": "2026-12-22T08:55:38.600299+00:00",
+      "fromDate": "2025-12-22",
+      "lastSuccess": "2026-12-22T08:55:38.600299+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -33118,7 +33195,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 3,
+          "citations": 4,
           "url": "https://doi.org/10.1186/s12951-026-04694-7",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1186/s12951-026-04694-7",
