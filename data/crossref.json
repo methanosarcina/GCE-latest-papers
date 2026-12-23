@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-12-22T08:55:38.600299+00:00",
+  "updated": "2026-12-23T08:48:51.376030+00:00",
   "topics": {
     "gce-core": {
-      "lastAttempt": "2026-12-22T08:55:38.600299+00:00",
-      "fromDate": "2025-12-22",
-      "lastSuccess": "2026-12-22T08:55:38.600299+00:00",
+      "lastAttempt": "2026-12-23T08:48:51.376030+00:00",
+      "fromDate": "2025-12-23",
+      "lastSuccess": "2026-12-23T08:48:51.376030+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -13793,9 +13793,9 @@
       ]
     },
     "directed-evolution": {
-      "lastAttempt": "2026-12-22T08:55:38.600299+00:00",
-      "fromDate": "2025-12-22",
-      "lastSuccess": "2026-12-22T08:55:38.600299+00:00",
+      "lastAttempt": "2026-12-23T08:48:51.376030+00:00",
+      "fromDate": "2025-12-23",
+      "lastSuccess": "2026-12-23T08:48:51.376030+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -17781,7 +17781,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 63,
+          "citations": 64,
           "url": "https://doi.org/10.1126/science.aea1820",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1126/science.aea1820",
@@ -20169,6 +20169,12 @@
             "application": [
               "basic-tools"
             ]
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1c00/13247561/dcc9505f7293/fbioe-14-1827071-g001.jpg",
+            "kind": "正文插图",
+            "caption": "FIGURE 1 Schematic representation of astaxanthin biosynthesis in recombinant  Corynebacterium glutamicum  beginning with pyruvate and GAP. The corresponding genes encoding the catalyzing enzymes are shown next to the respective reactions. Native genes are assigned  Corynebacterium glutamicum  locus identifiers, while heterologous genes are marked with strain-specific abbreviations (Pa:  Pantoea ananatis ; Fp:  Fulvimarina pelagi ). Overexpressed genes are highlighted in green, whereas the reactions catalyzed by gene products of deleted genes are crossed out in red. Enzymes being encoded by the corresponding genes are as the following:  dxs  (cg2083): 1-deoxy-D-xylulose-5-phosphate (DXP) synthase;  dxr  (cg2208): DXP reductoisomerase;  ispD  (cg2945): 2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase;  ispE  (cg1039): 4-(cytidine 5′-diphospho)-2-C-methyl-D-erythritol kinase;  ispF  (cg2944): 2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase;  ispG  (cg2206): 4-hydroxy-3-methylbut-2-enyl diphosphate synthase (HMBPP) synthase;  ispH  (cg1164): HMBPP reductase;  idi  (cg2531): isopentenyl pyrophosphate isomerase;  idsA  (cg2384)/ crtE  (cg0723): geranylgeranyl pyrophosphate ",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13247561/"
           }
         },
         {
@@ -20423,7 +20429,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 1,
+          "citations": 2,
           "url": "https://doi.org/10.1093/protein/gzag013",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1093/protein/gzag013",
@@ -22508,10 +22514,10 @@
       ]
     },
     "enzyme-engineering": {
-      "lastAttempt": "2026-12-22T08:55:38.600299+00:00",
-      "fromDate": "2025-12-22",
+      "lastAttempt": "2026-12-23T08:48:51.376030+00:00",
+      "fromDate": "2025-12-23",
       "status": "ok",
-      "lastSuccess": "2026-12-22T08:55:38.600299+00:00",
+      "lastSuccess": "2026-12-23T08:48:51.376030+00:00",
       "toDate": "2026-09-30",
       "papers": [
         {
@@ -27272,9 +27278,9 @@
       ]
     },
     "ultrasound-prodrug": {
-      "lastAttempt": "2026-12-22T08:55:38.600299+00:00",
-      "fromDate": "2025-12-22",
-      "lastSuccess": "2026-12-22T08:55:38.600299+00:00",
+      "lastAttempt": "2026-12-23T08:48:51.376030+00:00",
+      "fromDate": "2025-12-23",
+      "lastSuccess": "2026-12-23T08:48:51.376030+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -30717,7 +30723,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 24,
+          "citations": 25,
           "url": "https://doi.org/10.1021/jacs.5c15389",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/jacs.5c15389",
@@ -34775,6 +34781,161 @@
               "controlled-release"
             ],
             "nature": [
+              "application"
+            ],
+            "application": [
+              "therapeutics"
+            ]
+          }
+        },
+        {
+          "id": "DOI:10.1016/j.ultras.2026.108423",
+          "doi": "10.1016/j.ultras.2026.108423",
+          "title": "Stability of holmium microspheres during ultrasound-triggered microbubble destruction: Implications for transarterial radioembolization",
+          "journal": "Ultrasonics",
+          "abstract": "",
+          "authors": "Shannen Gerarda Agnieta Ubbink, Milou Boswinkel, Erik Groot Jebbink, Johannes Frank Wilhelmus Nijsen",
+          "authorDetails": [
+            {
+              "firstName": "Shannen Gerarda",
+              "lastName": "Agnieta Ubbink",
+              "fullName": "Shannen Gerarda Agnieta Ubbink"
+            },
+            {
+              "firstName": "Milou",
+              "lastName": "Boswinkel",
+              "fullName": "Milou Boswinkel"
+            },
+            {
+              "firstName": "Erik Groot",
+              "lastName": "Jebbink",
+              "fullName": "Erik Groot Jebbink"
+            },
+            {
+              "firstName": "Johannes Frank",
+              "lastName": "Wilhelmus Nijsen",
+              "fullName": "Johannes Frank Wilhelmus Nijsen"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1016/j.ultras.2026.108423",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1016/j.ultras.2026.108423",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "ultrasound-prodrug"
+          ],
+          "publicationDate": "2026-12",
+          "datePrecision": "month",
+          "dateSource": "print",
+          "onlinePublicationDate": "",
+          "printPublicationDate": "2026-12",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "payload": [],
+            "mechanism": [
+              "nanocarrier"
+            ],
+            "nature": [],
+            "application": []
+          }
+        },
+        {
+          "id": "DOI:10.1021/acsnanomed.6c00298",
+          "doi": "10.1021/acsnanomed.6c00298",
+          "title": "Macrophage-Packaged Phase-Change Nanoparticles Enable Low-Pressure Ultrasound Activation and Image-Guided Drug Delivery to Brain Tumors",
+          "journal": "ACS Nano Medicine",
+          "abstract": "Abstract Phase-change nanoparticles enable ultrasound-triggered drug delivery to brain tumors, but high acoustic activation pressure thresholds and limited intracranial monitoring constrain their clinical translation. Here, we developed macrophage-packaged phase-change nanoparticles integrating tumor-directed cellular transport, focused-ultrasound (FUS)-triggered drug release, and acoustic monitoring. Maleimide-functionalized poly(lactic-co-glycolic acid)–poly(ethylene glycol) nanoparticles coencapsulated perfluorooctyl bromide and hydrophobic drugs. Maleimide functionalization increased the fraction of nanoparticle-positive macrophages approximately 5- to 6-fold relative to nonfunctionalized and maleimide-blocked controls, reaching 82.6%. FUS triggered pressure- and burst-duration-dependent release of curcumin and propofol. Macrophage-packaged nanoparticles exhibited enhanced acoustic responsiveness compared with free nanoparticles, generating nonlinear ultrasound contrast and detectable cavitation emissions at approximately 0.6 MPa at 500 kHz, within an acoustic pressure and frequency range relevant to clinical transcranial FUS applications. FUS activation of curcumin nanoparticle-loaded macrophages enhanced glioma-cell killing in vitro, while engineered macrophages retained tumor-associated accumulation in a vascularized three-dimensional blood–brain barrier/blood–tumor barrier-on-a-chip model. In mice bearing orthotopic GL261 gliomas, systemically administered engineered macrophages were detected in tumor tissue, and MRI-guided FUS generated cavitation localized to the targeted tumor. Ultraharmonic and broadband emissions correlated with the proportion of curcumin-positive engineered macrophages recovered from tumor tissue, while FUS-treated tumors exhibited increased gadolinium contrast enhancement. Together, these findings demonstrate that macrophage packaging enhances nanoparticle acoustic responsiveness while integrating cellular delivery, low-pressure ultrasound activation, and acoustic monitoring for image-guided drug delivery to brain tumors.",
+          "authors": "Poulami Mondal, Krunal Sanjay Patel, Chanikarn Power, Nathan Caso, Christina Velez, Zhiyuan Qu, Mohammad Albuhssin, Abdulrahman Kobayter, Guohao Dai, Tao Sun",
+          "authorDetails": [
+            {
+              "firstName": "Poulami",
+              "lastName": "Mondal",
+              "fullName": "Poulami Mondal"
+            },
+            {
+              "firstName": "Krunal Sanjay",
+              "lastName": "Patel",
+              "fullName": "Krunal Sanjay Patel"
+            },
+            {
+              "firstName": "Chanikarn",
+              "lastName": "Power",
+              "fullName": "Chanikarn Power"
+            },
+            {
+              "firstName": "Nathan",
+              "lastName": "Caso",
+              "fullName": "Nathan Caso"
+            },
+            {
+              "firstName": "Christina",
+              "lastName": "Velez",
+              "fullName": "Christina Velez"
+            },
+            {
+              "firstName": "Zhiyuan",
+              "lastName": "Qu",
+              "fullName": "Zhiyuan Qu"
+            },
+            {
+              "firstName": "Mohammad",
+              "lastName": "Albuhssin",
+              "fullName": "Mohammad Albuhssin"
+            },
+            {
+              "firstName": "Abdulrahman",
+              "lastName": "Kobayter",
+              "fullName": "Abdulrahman Kobayter"
+            },
+            {
+              "firstName": "Guohao",
+              "lastName": "Dai",
+              "fullName": "Guohao Dai"
+            },
+            {
+              "firstName": "Tao",
+              "lastName": "Sun",
+              "fullName": "Tao Sun"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1021/acsnanomed.6c00298",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1021/acsnanomed.6c00298",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "ultrasound-prodrug"
+          ],
+          "publicationDate": "2026-12-22",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-22",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "payload": [],
+            "mechanism": [
+              "nanocarrier",
+              "cavitation-ros",
+              "targeted"
+            ],
+            "nature": [
+              "methodology",
               "application"
             ],
             "application": [
