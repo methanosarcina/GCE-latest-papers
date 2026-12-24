@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-12-23T08:48:51.376030+00:00",
+  "updated": "2026-12-24T08:52:06.655822+00:00",
   "topics": {
     "gce-core": {
-      "lastAttempt": "2026-12-23T08:48:51.376030+00:00",
-      "fromDate": "2025-12-23",
-      "lastSuccess": "2026-12-23T08:48:51.376030+00:00",
+      "lastAttempt": "2026-12-24T08:52:06.655822+00:00",
+      "fromDate": "2025-12-24",
+      "lastSuccess": "2026-12-24T08:52:06.655822+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -932,11 +932,11 @@
           "topics": [
             "gce-core"
           ],
-          "publicationDate": "2026-11-25",
+          "publicationDate": "2026-11-24",
           "datePrecision": "day",
           "dateSource": "online",
-          "onlinePublicationDate": "2026-11-25",
-          "printPublicationDate": "",
+          "onlinePublicationDate": "2026-11-24",
+          "printPublicationDate": "2026-12-23",
           "categories": {
             "type": [
               "research"
@@ -9604,7 +9604,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 0,
+          "citations": 1,
           "url": "https://doi.org/10.1002/advs.75501",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1002/advs.75501",
@@ -13104,9 +13104,9 @@
         {
           "id": "DOI:10.1093/bioinformatics/btag910",
           "doi": "10.1093/bioinformatics/btag910",
-          "title": "CyclicBoltz1, structural prediction and design model of cyclic peptides and complexes containing non-canonical amino acids using AlphaFold 3 Framework",
+          "title": "CyclicBoltz1, structural prediction and design model of cyclic peptides and complexes containing non-canonical amino acids using AlphaFold 3 framework",
           "journal": "Bioinformatics",
-          "abstract": "Abstract Motivation Cyclic peptides are promising candidates as therapeutics. While the design and modeling of peptides in general have seen rapid advances since the advent of modern machine learning methods, existing deep learning models cannot effectively predict cyclic peptide structures containing non-canonical amino acids (ncAAs), which are often crucial for peptide therapeutics. Results To address this limitation, we extend the AlphaFold3-style model Boltz1 to cyclic peptides with ncAAs. In this paper, we modify the positional offset encoding, using a simple yet effective extension of the cyclic offset encoding based on AlphaFold3’s tokenization scheme that allows the modeling of cyclic peptides with modified residues. On a benchmark of 17 ncAA-containing cyclic peptides, CyclicBoltz1 achieved the lowest mean Cα-RMSD of 2.132 Å and the best Cα-RMSD in 9 of 17 cases, while substantially improving upon the original Boltz1 across Cα, backbone, and all-atom RMSD metrics. Furthermore, by integrating the protein language model ProteinMPNN, we develop a cyclic peptide binder design pipeline capable of incorporating ncAAs. In benchmarking against Evobind2, our method achieves lower ligand RMSD in 4 out of 6 test cases. Molecular dynamics simulations of MDM2-targeting designs suggest that the generated cyclic peptides are structurally stable and compatible with known binding interfaces. Together, these results establish CyclicBoltz1 as an effective framework for structure prediction and structure-guided design of cyclic peptides with non-canonical amino acids, providing a foundation for future integration with optimization strategies. Availability The source code is available at github (https://github.com/xxiexuezhi/CyclicBoltz1). Supplementary information Supplementary data are available at Bioinformatics online.",
+          "abstract": "Abstract Motivation Cyclic peptides are promising candidates as therapeutics. While the design and modeling of peptides in general have seen rapid advances since the advent of modern machine learning methods, existing deep learning models cannot effectively predict cyclic peptide structures containing non-canonical amino acids (ncAAs), which are often crucial for peptide therapeutics. Results To address this limitation, we extend the AlphaFold3-style model Boltz1 to cyclic peptides with ncAAs. In this paper, we modify the positional offset encoding, using a simple yet effective extension of the cyclic offset encoding based on AlphaFold3’s tokenization scheme that allows the modeling of cyclic peptides with modified residues. On a benchmark of 17 ncAA-containing cyclic peptides, CyclicBoltz1 achieved the lowest mean Cα-RMSD of 2.132 Å and the best Cα-RMSD in 9 of 17 cases, while substantially improving upon the original Boltz1 across Cα, backbone, and all-atom root mean square deviation (RMSD) metrics. Furthermore, by integrating the protein language model ProteinMPNN, we develop a cyclic peptide binder design pipeline capable of incorporating ncAAs. In benchmarking against Evobind2, our method achieves lower ligand RMSD in 4 out of 6 test cases. Molecular dynamics simulations of MDM2-targeting designs suggest that the generated cyclic peptides are structurally stable and compatible with known binding interfaces. Together, these results establish CyclicBoltz1 as an effective framework for structure prediction and structure-guided design of cyclic peptides with non-canonical amino acids, providing a foundation for future integration with optimization strategies. Availability and implementation The source code is available at github (https://github.com/xxiexuezhi/CyclicBoltz1).",
           "authors": "Xuezhi Xie, Christina Z Li, Jin Sub Lee, Dhanya Jagannathan, Philip M Kim",
           "authorDetails": [
             {
@@ -13152,7 +13152,7 @@
           "datePrecision": "day",
           "dateSource": "online",
           "onlinePublicationDate": "2026-12-11",
-          "printPublicationDate": "",
+          "printPublicationDate": "2026-11-30",
           "categories": {
             "type": [
               "research"
@@ -13789,13 +13789,120 @@
               "therapeutics"
             ]
           }
+        },
+        {
+          "id": "DOI:10.1126/scitranslmed.aeb6273",
+          "doi": "10.1126/scitranslmed.aeb6273",
+          "title": "Repurposing human mitochondrial translation components enables oral control of gene and cell therapies via a noncanonical amino acid",
+          "journal": "Science Translational Medicine",
+          "abstract": "Orthogonal, externally controllable gene and cell therapy systems based on human-derived components are desired to enable precise and safe regulation. Here, we developed a human-derived genetic code expansion (hGCE) system for oral control of gene and cell therapies using a noncanonical amino acid (ncAA). Exploiting the evolutionary differences between mitochondrial and cytosolic translation, we repurposed human mitochondrial translation components to function in the cytosol without disrupting endogenous protein synthesis. The system combines an engineered mitochondrial aminoacyl–transfer RNA (tRNA) synthetase with a suppressor tRNA to read through an introduced stop codon and enable full-length protein synthesis in response to the ncAA. The hGCE components exhibited minimal immunogenicity in assays using human peripheral blood mononuclear cells and primary T cells. In mammalian cells, the hGCE system induced dose-dependent protein expression upon addition of ncAA that was reversed by ncAA withdrawal. After intraperitoneal delivery of adeno-associated virus serotype 2/DJ vectors encoding hGCE and a luciferase reporter in mice, oral administration of the ncAA 2-aminocaprylic acid (AMOA) enabled dose-dependent and inducible control of transgene expression. As proof of concept, oral AMOA administration induced insulin production in mice with streptozotocin-induced type 1 diabetes, reducing fasting blood glucose in a 12-week study and improving glucose tolerance, and it controlled chimeric antigen receptor T cell activity to reduce tumor burden in a systemic xenograft mouse model of human B cell acute lymphoblastic leukemia. In conclusion, these experiments provide proof of concept for a human-compatible synthetic biology platform that may have broad applications for oral control of gene and cell therapies.",
+          "authors": "Xuewen Qin, Yi Zuo, Yang Zhou, Xue Wang, Handan Yan, Fangdi Yang, Yingao Gao, Jiawei Zhao, Dan Wu, Yujia Huang, Haifeng Ye, Tao Liu",
+          "authorDetails": [
+            {
+              "firstName": "Xuewen",
+              "lastName": "Qin",
+              "fullName": "Xuewen Qin"
+            },
+            {
+              "firstName": "Yi",
+              "lastName": "Zuo",
+              "fullName": "Yi Zuo"
+            },
+            {
+              "firstName": "Yang",
+              "lastName": "Zhou",
+              "fullName": "Yang Zhou"
+            },
+            {
+              "firstName": "Xue",
+              "lastName": "Wang",
+              "fullName": "Xue Wang"
+            },
+            {
+              "firstName": "Handan",
+              "lastName": "Yan",
+              "fullName": "Handan Yan"
+            },
+            {
+              "firstName": "Fangdi",
+              "lastName": "Yang",
+              "fullName": "Fangdi Yang"
+            },
+            {
+              "firstName": "Yingao",
+              "lastName": "Gao",
+              "fullName": "Yingao Gao"
+            },
+            {
+              "firstName": "Jiawei",
+              "lastName": "Zhao",
+              "fullName": "Jiawei Zhao"
+            },
+            {
+              "firstName": "Dan",
+              "lastName": "Wu",
+              "fullName": "Dan Wu"
+            },
+            {
+              "firstName": "Yujia",
+              "lastName": "Huang",
+              "fullName": "Yujia Huang"
+            },
+            {
+              "firstName": "Haifeng",
+              "lastName": "Ye",
+              "fullName": "Haifeng Ye"
+            },
+            {
+              "firstName": "Tao",
+              "lastName": "Liu",
+              "fullName": "Tao Liu"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1126/scitranslmed.aeb6273",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1126/scitranslmed.aeb6273",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "gce-core"
+          ],
+          "publicationDate": "2026-12-23",
+          "datePrecision": "day",
+          "dateSource": "print",
+          "onlinePublicationDate": "",
+          "printPublicationDate": "2026-12-23",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "mammalian"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology",
+              "application"
+            ],
+            "innovation": [],
+            "application": [
+              "therapeutics"
+            ]
+          }
         }
       ]
     },
     "directed-evolution": {
-      "lastAttempt": "2026-12-23T08:48:51.376030+00:00",
-      "fromDate": "2025-12-23",
-      "lastSuccess": "2026-12-23T08:48:51.376030+00:00",
+      "lastAttempt": "2026-12-24T08:52:06.655822+00:00",
+      "fromDate": "2025-12-24",
+      "lastSuccess": "2026-12-24T08:52:06.655822+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -22514,10 +22621,10 @@
       ]
     },
     "enzyme-engineering": {
-      "lastAttempt": "2026-12-23T08:48:51.376030+00:00",
-      "fromDate": "2025-12-23",
+      "lastAttempt": "2026-12-24T08:52:06.655822+00:00",
+      "fromDate": "2025-12-24",
       "status": "ok",
-      "lastSuccess": "2026-12-23T08:48:51.376030+00:00",
+      "lastSuccess": "2026-12-24T08:52:06.655822+00:00",
       "toDate": "2026-09-30",
       "papers": [
         {
@@ -27278,9 +27385,9 @@
       ]
     },
     "ultrasound-prodrug": {
-      "lastAttempt": "2026-12-23T08:48:51.376030+00:00",
-      "fromDate": "2025-12-23",
-      "lastSuccess": "2026-12-23T08:48:51.376030+00:00",
+      "lastAttempt": "2026-12-24T08:52:06.655822+00:00",
+      "fromDate": "2025-12-24",
+      "lastSuccess": "2026-12-24T08:52:06.655822+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -33089,7 +33196,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 1,
+          "citations": 2,
           "url": "https://doi.org/10.1126/sciadv.aed0666",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1126/sciadv.aed0666",

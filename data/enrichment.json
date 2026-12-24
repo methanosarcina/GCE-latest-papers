@@ -2123,6 +2123,15 @@
       "provider": "pmc",
       "match": "pmcid",
       "checkedAt": "2026-12-16T13:51:54.718585+00:00"
+    },
+    "10.1038/s41467-026-80407-w": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1207/13893756/8707da84a55b/41467_2026_80407_Fig1_HTML.webp",
+      "kind": "正文插图",
+      "caption": "Fig. 1 Neutralizing positive charges of PI(4,5)P 2  binding sites confers sensitivity to PI(4,5)P 2  depletion. a  GABA A R α1 topology (left) with PI(4,5)P 2  sites (yellow hexagons). Right: α1–α6 alignment; binding sites highlighted (yellow), non-conserved M3 residues and experimental mutations (gray).  b  Ci-VSP/TEVC schematic showing membrane potential (red), GABA A R state (green), and Ci-VSP state (blue).  c  Representative α1K311N GABA A R co-expressed with either Ci-VSP WT  (left) or Ci-VSP C363S  (right) traces; arrow indicates peak outward I GABA .  d  Normalized outward I GABA  time course during 10-s depolarization. Plot represents mean ± SEM (shaded).  e  Percent current reduction. Statistical significance was assessed by Kruskal-Wallis test followed by Dunn’s post hoc test (WT vs. α1R248Q,  p  = 0.167; WT vs. α1K311N,  p    0.9999). Data represents mean ± SEM. Data for ( d ,  e ) were collected from WT,  n  = 11 oocytes; α1R248Q,  n  = 5 oocytes; α1K311N,  n  = 11 oocytes; α1R312L,  n  = 13 oocytes; and α1K390Q,  n  = 13 oocytes; from 2–3 batches. Figure demonstrates how PI(4,5)P2 depletion by Ci-VSP reduces GABA receptor current most strongly in the alpha 1 K311N mut",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13893756/",
+      "provider": "pmc",
+      "match": "pmcid",
+      "checkedAt": "2026-12-24T09:00:23.449221+00:00"
     }
   },
   "attempts": {
@@ -3253,6 +3262,10 @@
     "MED:43214045": {
       "checkedAt": "2026-12-21T09:08:25.720979+00:00",
       "status": "HTTP Error 500: Internal Server Error"
+    },
+    "MED:43223944": {
+      "checkedAt": "2026-12-24T09:00:23.449221+00:00",
+      "status": "found"
     }
   }
 }

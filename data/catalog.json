@@ -1,11 +1,59 @@
 {
-  "updated": "2026-12-23T08:45:56.774854+00:00",
+  "updated": "2026-12-24T08:50:10.178870+00:00",
   "windowDays": 365,
-  "fromDate": "2025-12-23",
-  "toDate": "2026-12-23",
+  "fromDate": "2025-12-24",
+  "toDate": "2026-12-24",
   "topics": {
     "gce-core": {
       "papers": [
+        {
+          "id": "PPR:PPR1401589",
+          "title": "Structural basis for dopamine transporter regulation by G-protein βγ-subunits",
+          "year": "2026",
+          "journal": "",
+          "abstract": "Abstract    The human dopamine transporter (hDAT) regulates dopaminergic neurotransmission by rapid reuptake of extracellular dopamine into presynaptic neurons, thereby terminating its signalling1. It has a critical role in reward-related behaviour and is a key target of addictive psychostimulants, including cocaine and amphetamine2-5. G-protein βγ subunits (Gβγ) have been reported to associate with hDAT and to modulate its activity6-8, but the molecular basis has remained unknown. Here we show that hDAT interacts directly with Gβγ. Single-molecule localization microscopy places hDAT and Gβγ within 40 nm in cells, an association disrupted by cocaine, and Gβγ co-expression increases hDAT surface expression. Cryogenic electron microscopy structures at 2.93 Å and 3.17 Å reveal Gβγ bound to hDAT in two inward-facing states. The interface centres on the Arg60–Tyr335–Asp436 intracellular gating network9-11, where Gβ Arg42 occupies the position of hDAT Arg60. Using purified hDAT carrying the fluorescent non-canonical amino acid Anap, we measure an affinity of 2.7 µM and show that cocaine drives a conformation incompatible with Gβγ. Single-molecule tracking on supported lipid bilayers shows that untagged Gβγ self-associates within the membrane, indicating that the Gβγ dimer resolved in our structures can form under native-like conditions.",
+          "authors": "Loland C.",
+          "doi": "10.21203/rs.3.rs-12096231/v1",
+          "pmcid": "",
+          "oa": false,
+          "citations": 0,
+          "license": "",
+          "url": "https://europepmc.org/article/PPR/PPR1401589",
+          "authorDetails": [
+            {
+              "fullName": "Loland C",
+              "lastName": "Loland",
+              "firstName": "Claus",
+              "initials": "C"
+            }
+          ],
+          "publicationDate": "2026",
+          "datePrecision": "year",
+          "dateSource": "",
+          "onlinePublicationDate": "",
+          "printPublicationDate": "",
+          "pubTypes": [
+            "Preprint"
+          ],
+          "categories": {
+            "type": [
+              "unknown"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          },
+          "topics": [
+            "gce-core"
+          ],
+          "publisherImageStatus": "no_graphic_detected"
+        },
         {
           "id": "MED:43223944",
           "title": "PI(4,5)P2-dependence of GABAA receptor channel function revealed by optogenetic manipulation of a binding site.",
@@ -14,10 +62,10 @@
           "abstract": "Ionotropic GABAA receptors (GABAARs) mediate fast inhibitory neurotransmission in brains. While recent structural studies have identified that phosphatidylinositol 4,5-bisphosphate [PI(4,5)P2], a well-established regulator of numerous ion channels, binds to the α1 subunits of GABAARs, the functional relevance of this binding has remained elusive. Here, we combine electrophysiology, molecular dynamics simulations, and caged lysine technology to define the role of PI(4,5)P2 in GABAARs. We show that GABAARs are insensitive to acute PI(4,5)P2 depletions, but sensitivity can be conferred by neutralizing the K311 binding site, suggesting PI(4,5)P2 binds tightly to the binding site. Caging of K311 by use of genetic code expansion recapitulated phenotypes of K311 mutant, conferring sensitivity to PI(4,5)P2 depletion, whereas uncaging restored insensitivity. Furthermore, caging K311 revealed decelerated activation, which then can be accelerated by uncaging. Additionally, PI(4,5)P2-dependence extends to glycine receptors, suggesting PI(4,5)P2 is an important endogenous phospholipid modulator of inhibitory receptor channels.",
           "authors": "Mori-Kreiner R, Andriani RT, Strasdeit T, Zhou J, Miyashita N, Yonezawa Y, Kawai T, Klöcker N, Okamura Y.",
           "doi": "10.1038/s41467-026-80407-w",
-          "pmcid": "",
-          "oa": false,
+          "pmcid": "PMC13893756",
+          "oa": true,
           "citations": 0,
-          "license": "",
+          "license": "cc by-nc-nd",
           "url": "https://europepmc.org/article/MED/43223944",
           "authorDetails": [
             {
@@ -196,6 +244,7 @@
           "printPublicationDate": "2026-12",
           "pubTypes": [
             "Research Support, Non-U.S. Gov't",
+            "research-article",
             "Journal Article"
           ],
           "categories": {
@@ -217,6 +266,15 @@
           "topics": [
             "gce-core"
           ],
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1207/13893756/8707da84a55b/41467_2026_80407_Fig1_HTML.webp",
+            "kind": "正文插图",
+            "caption": "Fig. 1 Neutralizing positive charges of PI(4,5)P 2  binding sites confers sensitivity to PI(4,5)P 2  depletion. a  GABA A R α1 topology (left) with PI(4,5)P 2  sites (yellow hexagons). Right: α1–α6 alignment; binding sites highlighted (yellow), non-conserved M3 residues and experimental mutations (gray).  b  Ci-VSP/TEVC schematic showing membrane potential (red), GABA A R state (green), and Ci-VSP state (blue).  c  Representative α1K311N GABA A R co-expressed with either Ci-VSP WT  (left) or Ci-VSP C363S  (right) traces; arrow indicates peak outward I GABA .  d  Normalized outward I GABA  time course during 10-s depolarization. Plot represents mean ± SEM (shaded).  e  Percent current reduction. Statistical significance was assessed by Kruskal-Wallis test followed by Dunn’s post hoc test (WT vs. α1R248Q,  p  = 0.167; WT vs. α1K311N,  p    0.9999). Data represents mean ± SEM. Data for ( d ,  e ) were collected from WT,  n  = 11 oocytes; α1R248Q,  n  = 5 oocytes; α1K311N,  n  = 11 oocytes; α1R312L,  n  = 13 oocytes; and α1K390Q,  n  = 13 oocytes; from 2–3 batches. Figure demonstrates how PI(4,5)P2 depletion by Ci-VSP reduces GABA receptor current most strongly in the alpha 1 K311N mut",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13893756/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-24T09:00:23.449221+00:00"
+          },
           "publisherImageStatus": "no_graphic_detected"
         },
         {
@@ -380,7 +438,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "access_restricted"
         },
         {
           "id": "MED:43204883",
@@ -538,7 +596,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:43183394",
@@ -4236,7 +4294,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42872603",
@@ -5601,7 +5659,7 @@
           "authors": "Paramasivam S, Even Hen O, Kass I, Wu F, Arbely E.",
           "doi": "10.64898/2026.10.29.762733",
           "pmcid": "",
-          "oa": false,
+          "oa": true,
           "citations": 0,
           "license": "cc by-nc-nd",
           "url": "https://europepmc.org/article/PPR/PPR1354209",
@@ -5610,19 +5668,40 @@
               "fullName": "Paramasivam S",
               "lastName": "Paramasivam",
               "firstName": "Santhosh",
-              "initials": "S"
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Chemistry, , , ,"
+                  }
+                ]
+              }
             },
             {
               "fullName": "Even Hen O",
               "lastName": "Even Hen",
               "firstName": "Omer",
-              "initials": "O"
+              "initials": "O",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Chemistry, , , ,"
+                  }
+                ]
+              }
             },
             {
               "fullName": "Kass I",
               "lastName": "Kass",
               "firstName": "Itamar",
-              "initials": "I"
+              "initials": "I",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Ilse Katz Institute for Nano-Science and Technology, , , ,"
+                  }
+                ]
+              }
             },
             {
               "fullName": "Wu F",
@@ -5632,13 +5711,27 @@
               "authorId": {
                 "type": "ORCID",
                 "value": "0000-0003-0975-811X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Chemistry, , , ,"
+                  }
+                ]
               }
             },
             {
               "fullName": "Arbely E",
               "lastName": "Arbely",
               "firstName": "Eyal",
-              "initials": "E"
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Chemistry, , , ,"
+                  }
+                ]
+              }
             }
           ],
           "publicationDate": "2026",
@@ -5668,7 +5761,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42952372",
@@ -6053,7 +6146,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1348453",
@@ -6126,7 +6219,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42902028",
@@ -6465,7 +6558,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1345214",
@@ -6661,7 +6754,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:43022620",
@@ -7115,7 +7208,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42863605",
@@ -7638,7 +7731,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42916578",
@@ -9379,7 +9472,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42786784",
@@ -12936,7 +13029,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42360871",
@@ -14161,7 +14254,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1293180",
@@ -14235,7 +14328,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42559916",
@@ -15533,7 +15626,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1283463",
@@ -15617,7 +15710,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1281837",
@@ -15678,7 +15771,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1281018",
@@ -15802,7 +15895,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42461699",
@@ -16305,7 +16398,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1277334",
@@ -16401,7 +16494,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42423217",
@@ -16853,7 +16946,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42420316",
@@ -17073,7 +17166,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42979438",
@@ -17560,7 +17653,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42397263",
@@ -18577,7 +18670,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42372135",
@@ -18844,7 +18937,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42350807",
@@ -19079,7 +19172,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42345497",
@@ -19453,7 +19546,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42370304",
@@ -20950,7 +21043,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1242520",
@@ -21126,7 +21219,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42206964",
@@ -21732,7 +21825,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1239320",
@@ -21801,7 +21894,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42177189",
@@ -22536,7 +22629,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42140832",
@@ -23383,7 +23476,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1211088",
@@ -23463,7 +23556,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42085977",
@@ -24939,7 +25032,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42034944",
@@ -25121,7 +25214,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42031168",
@@ -25545,7 +25638,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42294036",
@@ -26598,7 +26691,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42306176",
@@ -28492,7 +28585,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:41818415",
@@ -28899,7 +28992,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42948735",
@@ -31367,7 +31460,7 @@
           "doi": "10.1038/s41589-025-02135-4",
           "pmcid": "PMC13612227",
           "oa": true,
-          "citations": 2,
+          "citations": 4,
           "license": "cc by",
           "url": "https://europepmc.org/article/MED/41667655",
           "authorDetails": [
@@ -33572,7 +33665,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:41558005",
@@ -36368,248 +36461,6 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "access_restricted"
-        },
-        {
-          "id": "PPR:PPR1230304",
-          "title": "Defining bottlenecks and physiological impact of an orthogonal translation initiation system",
-          "year": "2025",
-          "journal": "",
-          "abstract": "Summary   Reengineering translation initiation provides a powerful route to develop new translation systems that enable precise control of protein synthesis. While many engineered translation systems show promise, their orthogonality and impact on host physiology is largely uncharacterized, limiting broader application. Here, we develop an initiator-tRNA with an AAC anticodon mutation (i-tRNA-AAC), enabling translation initiation at a GUU start codon. Using fluorescence assays, proteomics, and tRNA sequencing, we assess the i-tRNA-AAC initiation orthogonality and effects on the host, guiding the optimization of its translational efficiency. We find the i-tRNA-AAC mutant initiates translation exclusively from its GUU start codon and is improved by overexpression of valyl-tRNA synthetase and methionyl-tRNA formyltransferase. However, this intervention perturbs aminoacylation and base modifications of endogenous tRNAs along with proteome-wide changes likely due to increased valine demand. Our findings demonstrate how an orthogonal translation initiation system reshapes host physiology and reveals the adaptive responses that accompany translational reprogramming.",
-          "authors": "Scopelliti D, Vincent RM, Hutvagner A, Whelan F, Klare WP, Pang I, Church GM, Jaschke PR.",
-          "doi": "10.64898/2025.12.21.695813",
-          "pmcid": "",
-          "oa": false,
-          "citations": 0,
-          "license": "",
-          "url": "https://europepmc.org/article/PPR/PPR1230304",
-          "authorDetails": [
-            {
-              "fullName": "Scopelliti D",
-              "lastName": "Scopelliti",
-              "firstName": "Dominic",
-              "initials": "D"
-            },
-            {
-              "fullName": "Vincent RM",
-              "lastName": "Vincent",
-              "firstName": "Russel",
-              "initials": "RM",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0000-0002-6976-2295"
-              }
-            },
-            {
-              "fullName": "Hutvagner A",
-              "lastName": "Hutvagner",
-              "firstName": "Andras",
-              "initials": "A"
-            },
-            {
-              "fullName": "Whelan F",
-              "lastName": "Whelan",
-              "firstName": "Fiona",
-              "initials": "F",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0000-0002-0791-6850"
-              }
-            },
-            {
-              "fullName": "Klare WP",
-              "lastName": "Klare",
-              "firstName": "William",
-              "initials": "WP"
-            },
-            {
-              "fullName": "Pang I",
-              "lastName": "Pang",
-              "firstName": "Ignatius",
-              "initials": "I"
-            },
-            {
-              "fullName": "Church GM",
-              "lastName": "Church",
-              "firstName": "George",
-              "initials": "GM"
-            },
-            {
-              "fullName": "Jaschke PR",
-              "lastName": "Jaschke",
-              "firstName": "Paul",
-              "initials": "PR"
-            }
-          ],
-          "publicationDate": "2025",
-          "datePrecision": "year",
-          "dateSource": "",
-          "onlinePublicationDate": "",
-          "printPublicationDate": "",
-          "pubTypes": [
-            "Preprint"
-          ],
-          "categories": {
-            "type": [
-              "unknown"
-            ],
-            "host": [
-              "unknown"
-            ],
-            "synthetase": [
-              "other-aars"
-            ],
-            "nature": [
-              "methodology",
-              "application"
-            ],
-            "innovation": [
-              "efficiency"
-            ],
-            "application": [
-              "protein-function"
-            ]
-          },
-          "topics": [
-            "gce-core"
-          ],
-          "publisherImageStatus": "host_deferred"
-        },
-        {
-          "id": "MED:41436063",
-          "title": "Recoded Bacteriophage Genome for Bio-Orthogonal-Enabled Concentration and Detection of E. coli in Drinking Water.",
-          "year": "2026",
-          "journal": "ACS synthetic biology",
-          "abstract": "Modern genome editing methods permit the flexible modification of organisms at the genome level. However, bacteriophages, despite their small genomes, pose unique challenges due to the need to edit during their infection cycle, then select/screen for the modified genomes against a background of the wild type phage. Direct genome synthesis enabled by High-Complexity Golden Gate Assembly (HC-GGA) offers an alternative approach that permits rapid, accurate, and flexible genome modification. Here, we demonstrate HC-GGA's bacteriophage engineering potential, particularly in addressing the public health challenge of detecting hazardous pathogens and nonpathogenic bacteria as indicators of fecal contamination (indicator organisms) in water supplies. A bacteriophage-based biosensor was developed by recoding the genome to enable in vivo incorporation of the alkyne-modified noncanonical amino acid L-homopropargylglycine into the capsid. The modification enabled a bio-orthogonal cycloaddition reaction with azide-conjugated magnetic nanoparticles resulting in magnetized phages which were able to bind, capture, and concentrate their host E. coli. In parallel, the engineered phage expressed luciferase during infection, allowing detection of E. coli at concentrations below 10 CFU per 100 mL in drinking water samples. The approach significantly reduces assay time and cost associated with such assays, particularly in field-based applications, thereby illustrating the practical benefits of synthetic biology in environmental monitoring and public health initiatives.",
-          "authors": "Parker DR, Sikkema AP, Anderson RK, Lohman GJS, Nugen SR.",
-          "doi": "10.1021/acssynbio.5c00665",
-          "pmcid": "PMC12814771",
-          "oa": true,
-          "citations": 3,
-          "license": "cc by-nc-nd",
-          "url": "https://europepmc.org/article/MED/41436063",
-          "authorDetails": [
-            {
-              "fullName": "Parker DR",
-              "lastName": "Parker",
-              "firstName": "David R",
-              "initials": "DR",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0000-0002-0025-3919"
-              },
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Food Science, Cornell University, Ithaca, New York 14853, United States."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Sikkema AP",
-              "lastName": "Sikkema",
-              "firstName": "Andrew P",
-              "initials": "AP",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0000-0003-0968-1845"
-              },
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "New England Biolabs, Ipswich, Massachusetts 01938, United States."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Anderson RK",
-              "lastName": "Anderson",
-              "firstName": "Ranee K",
-              "initials": "RK",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Food Science, Cornell University, Ithaca, New York 14853, United States."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Lohman GJS",
-              "lastName": "Lohman",
-              "firstName": "Gregory J S",
-              "initials": "GJS",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0000-0002-0638-7555"
-              },
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "New England Biolabs, Ipswich, Massachusetts 01938, United States."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Nugen SR",
-              "lastName": "Nugen",
-              "firstName": "Sam R",
-              "initials": "SR",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0000-0003-3638-1776"
-              },
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Food Science, Cornell University, Ithaca, New York 14853, United States."
-                  }
-                ]
-              }
-            }
-          ],
-          "publicationDate": "2025-12-23",
-          "datePrecision": "day",
-          "dateSource": "online",
-          "onlinePublicationDate": "2025-12-23",
-          "printPublicationDate": "2026-01",
-          "pubTypes": [
-            "research-article",
-            "Journal Article"
-          ],
-          "categories": {
-            "type": [
-              "research"
-            ],
-            "host": [
-              "ecoli"
-            ],
-            "synthetase": [
-              "unknown"
-            ],
-            "nature": [],
-            "innovation": [
-              "new-strategy"
-            ],
-            "application": [
-              "imaging"
-            ]
-          },
-          "topics": [
-            "gce-core"
-          ],
-          "figure": {
-            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/bf28/12814771/a9b1079e41b9/sb5c00665_0008.jpg",
-            "kind": "摘要图",
-            "caption": "",
-            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12814771/",
-            "provider": "pmc",
-            "match": "pmcid",
-            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
-          },
           "publisherImageStatus": "host_deferred"
         },
         {
@@ -36996,11 +36847,11 @@
           "topics": [
             "gce-core"
           ],
-          "publicationDate": "2026-11-25",
+          "publicationDate": "2026-11-24",
           "datePrecision": "day",
           "dateSource": "online",
-          "onlinePublicationDate": "2026-11-25",
-          "printPublicationDate": "",
+          "onlinePublicationDate": "2026-11-24",
+          "printPublicationDate": "2026-12-23",
           "categories": {
             "type": [
               "research"
@@ -37015,7 +36866,22 @@
             "innovation": [],
             "application": []
           },
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "figure": {
+            "url": "assets/publisher/c679f594da2d2e8385cb1e9e40aaf6fa.png",
+            "kind": "期刊目录图",
+            "provider": "publisher-rss",
+            "source": "https://pubs.acs.org/acscii/article/12/12/2068/5476281/Genetic-Code-Expansion-with-Chalcogenated",
+            "feedSource": "https://pubs.acs.org/rss/acscii/currentIssue.xml",
+            "doi": "10.1021/acscentsci.6c01159",
+            "match": "exact-doi",
+            "evidence": "Publisher-designated RSS article image",
+            "caption": "出版社官方 RSS 为该 DOI 提供的期刊配图。",
+            "storage": "local",
+            "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/acscii/12/12/10.1021_acscentsci.6c01159/1/oc6c01159_0009.png",
+            "sha256": "c679f594da2d2e8385cb1e9e40aaf6fa76c734b56efdc4fcc1e83ccfe99fc183",
+            "checkedAt": "2026-12-24T09:05:25.667700+00:00"
+          }
         },
         {
           "id": "DOI:10.1002/ejoc.71014",
@@ -43838,9 +43704,9 @@
         {
           "id": "DOI:10.1093/bioinformatics/btag910",
           "doi": "10.1093/bioinformatics/btag910",
-          "title": "CyclicBoltz1, structural prediction and design model of cyclic peptides and complexes containing non-canonical amino acids using AlphaFold 3 Framework",
+          "title": "CyclicBoltz1, structural prediction and design model of cyclic peptides and complexes containing non-canonical amino acids using AlphaFold 3 framework",
           "journal": "Bioinformatics",
-          "abstract": "Abstract Motivation Cyclic peptides are promising candidates as therapeutics. While the design and modeling of peptides in general have seen rapid advances since the advent of modern machine learning methods, existing deep learning models cannot effectively predict cyclic peptide structures containing non-canonical amino acids (ncAAs), which are often crucial for peptide therapeutics. Results To address this limitation, we extend the AlphaFold3-style model Boltz1 to cyclic peptides with ncAAs. In this paper, we modify the positional offset encoding, using a simple yet effective extension of the cyclic offset encoding based on AlphaFold3’s tokenization scheme that allows the modeling of cyclic peptides with modified residues. On a benchmark of 17 ncAA-containing cyclic peptides, CyclicBoltz1 achieved the lowest mean Cα-RMSD of 2.132 Å and the best Cα-RMSD in 9 of 17 cases, while substantially improving upon the original Boltz1 across Cα, backbone, and all-atom RMSD metrics. Furthermore, by integrating the protein language model ProteinMPNN, we develop a cyclic peptide binder design pipeline capable of incorporating ncAAs. In benchmarking against Evobind2, our method achieves lower ligand RMSD in 4 out of 6 test cases. Molecular dynamics simulations of MDM2-targeting designs suggest that the generated cyclic peptides are structurally stable and compatible with known binding interfaces. Together, these results establish CyclicBoltz1 as an effective framework for structure prediction and structure-guided design of cyclic peptides with non-canonical amino acids, providing a foundation for future integration with optimization strategies. Availability The source code is available at github (https://github.com/xxiexuezhi/CyclicBoltz1). Supplementary information Supplementary data are available at Bioinformatics online.",
+          "abstract": "Abstract Motivation Cyclic peptides are promising candidates as therapeutics. While the design and modeling of peptides in general have seen rapid advances since the advent of modern machine learning methods, existing deep learning models cannot effectively predict cyclic peptide structures containing non-canonical amino acids (ncAAs), which are often crucial for peptide therapeutics. Results To address this limitation, we extend the AlphaFold3-style model Boltz1 to cyclic peptides with ncAAs. In this paper, we modify the positional offset encoding, using a simple yet effective extension of the cyclic offset encoding based on AlphaFold3’s tokenization scheme that allows the modeling of cyclic peptides with modified residues. On a benchmark of 17 ncAA-containing cyclic peptides, CyclicBoltz1 achieved the lowest mean Cα-RMSD of 2.132 Å and the best Cα-RMSD in 9 of 17 cases, while substantially improving upon the original Boltz1 across Cα, backbone, and all-atom root mean square deviation (RMSD) metrics. Furthermore, by integrating the protein language model ProteinMPNN, we develop a cyclic peptide binder design pipeline capable of incorporating ncAAs. In benchmarking against Evobind2, our method achieves lower ligand RMSD in 4 out of 6 test cases. Molecular dynamics simulations of MDM2-targeting designs suggest that the generated cyclic peptides are structurally stable and compatible with known binding interfaces. Together, these results establish CyclicBoltz1 as an effective framework for structure prediction and structure-guided design of cyclic peptides with non-canonical amino acids, providing a foundation for future integration with optimization strategies. Availability and implementation The source code is available at github (https://github.com/xxiexuezhi/CyclicBoltz1).",
           "authors": "Xuezhi Xie, Christina Z Li, Jin Sub Lee, Dhanya Jagannathan, Philip M Kim",
           "authorDetails": [
             {
@@ -43886,7 +43752,7 @@
           "datePrecision": "day",
           "dateSource": "online",
           "onlinePublicationDate": "2026-12-11",
-          "printPublicationDate": "",
+          "printPublicationDate": "2026-11-30",
           "categories": {
             "type": [
               "research"
@@ -44450,16 +44316,124 @@
             ]
           },
           "publisherImageStatus": "no_graphic_detected"
+        },
+        {
+          "id": "DOI:10.1126/scitranslmed.aeb6273",
+          "doi": "10.1126/scitranslmed.aeb6273",
+          "title": "Repurposing human mitochondrial translation components enables oral control of gene and cell therapies via a noncanonical amino acid",
+          "journal": "Science Translational Medicine",
+          "abstract": "Orthogonal, externally controllable gene and cell therapy systems based on human-derived components are desired to enable precise and safe regulation. Here, we developed a human-derived genetic code expansion (hGCE) system for oral control of gene and cell therapies using a noncanonical amino acid (ncAA). Exploiting the evolutionary differences between mitochondrial and cytosolic translation, we repurposed human mitochondrial translation components to function in the cytosol without disrupting endogenous protein synthesis. The system combines an engineered mitochondrial aminoacyl–transfer RNA (tRNA) synthetase with a suppressor tRNA to read through an introduced stop codon and enable full-length protein synthesis in response to the ncAA. The hGCE components exhibited minimal immunogenicity in assays using human peripheral blood mononuclear cells and primary T cells. In mammalian cells, the hGCE system induced dose-dependent protein expression upon addition of ncAA that was reversed by ncAA withdrawal. After intraperitoneal delivery of adeno-associated virus serotype 2/DJ vectors encoding hGCE and a luciferase reporter in mice, oral administration of the ncAA 2-aminocaprylic acid (AMOA) enabled dose-dependent and inducible control of transgene expression. As proof of concept, oral AMOA administration induced insulin production in mice with streptozotocin-induced type 1 diabetes, reducing fasting blood glucose in a 12-week study and improving glucose tolerance, and it controlled chimeric antigen receptor T cell activity to reduce tumor burden in a systemic xenograft mouse model of human B cell acute lymphoblastic leukemia. In conclusion, these experiments provide proof of concept for a human-compatible synthetic biology platform that may have broad applications for oral control of gene and cell therapies.",
+          "authors": "Xuewen Qin, Yi Zuo, Yang Zhou, Xue Wang, Handan Yan, Fangdi Yang, Yingao Gao, Jiawei Zhao, Dan Wu, Yujia Huang, Haifeng Ye, Tao Liu",
+          "authorDetails": [
+            {
+              "firstName": "Xuewen",
+              "lastName": "Qin",
+              "fullName": "Xuewen Qin"
+            },
+            {
+              "firstName": "Yi",
+              "lastName": "Zuo",
+              "fullName": "Yi Zuo"
+            },
+            {
+              "firstName": "Yang",
+              "lastName": "Zhou",
+              "fullName": "Yang Zhou"
+            },
+            {
+              "firstName": "Xue",
+              "lastName": "Wang",
+              "fullName": "Xue Wang"
+            },
+            {
+              "firstName": "Handan",
+              "lastName": "Yan",
+              "fullName": "Handan Yan"
+            },
+            {
+              "firstName": "Fangdi",
+              "lastName": "Yang",
+              "fullName": "Fangdi Yang"
+            },
+            {
+              "firstName": "Yingao",
+              "lastName": "Gao",
+              "fullName": "Yingao Gao"
+            },
+            {
+              "firstName": "Jiawei",
+              "lastName": "Zhao",
+              "fullName": "Jiawei Zhao"
+            },
+            {
+              "firstName": "Dan",
+              "lastName": "Wu",
+              "fullName": "Dan Wu"
+            },
+            {
+              "firstName": "Yujia",
+              "lastName": "Huang",
+              "fullName": "Yujia Huang"
+            },
+            {
+              "firstName": "Haifeng",
+              "lastName": "Ye",
+              "fullName": "Haifeng Ye"
+            },
+            {
+              "firstName": "Tao",
+              "lastName": "Liu",
+              "fullName": "Tao Liu"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1126/scitranslmed.aeb6273",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1126/scitranslmed.aeb6273",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "gce-core"
+          ],
+          "publicationDate": "2026-12-23",
+          "datePrecision": "day",
+          "dateSource": "print",
+          "onlinePublicationDate": "",
+          "printPublicationDate": "2026-12-23",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "mammalian"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology",
+              "application"
+            ],
+            "innovation": [],
+            "application": [
+              "therapeutics"
+            ]
+          },
+          "publisherImageStatus": "host_deferred"
         }
       ],
-      "total": 264,
+      "total": 263,
       "cursor": null,
-      "query": "TITLE_ABS:(\"genetic code expansion\" OR \"non-canonical amino acid\" OR \"noncanonical amino acid\" OR \"unnatural amino acid\" OR \"amber suppression\" OR \"orthogonal translation\" OR \"orthogonal aminoacyl-tRNA synthetase\" OR \"orthogonal tRNA synthetase\") AND FIRST_PDATE:[2025-12-23 TO 2026-12-23]",
+      "query": "TITLE_ABS:(\"genetic code expansion\" OR \"non-canonical amino acid\" OR \"noncanonical amino acid\" OR \"unnatural amino acid\" OR \"amber suppression\" OR \"orthogonal translation\" OR \"orthogonal aminoacyl-tRNA synthetase\" OR \"orthogonal tRNA synthetase\") AND FIRST_PDATE:[2025-12-24 TO 2026-12-24]",
       "complete": true,
-      "updated": "2026-12-23T08:45:56.774854+00:00",
-      "crossrefCount": 108,
-      "crossrefUpdated": "2026-12-23T08:48:51.376030+00:00",
-      "imageCount": 127
+      "updated": "2026-12-24T08:50:10.178870+00:00",
+      "crossrefCount": 109,
+      "crossrefUpdated": "2026-12-24T08:52:06.655822+00:00",
+      "imageCount": 128
     },
     "directed-evolution": {
       "papers": [
@@ -67209,7 +67183,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42533122",
@@ -73166,7 +73140,7 @@
           "doi": "10.1021/jacs.6c08443",
           "pmcid": "",
           "oa": false,
-          "citations": 0,
+          "citations": 6,
           "license": "",
           "url": "https://europepmc.org/article/MED/42287220",
           "authorDetails": [
@@ -80239,7 +80213,7 @@
           "doi": "10.64898/2026.04.23.719915",
           "pmcid": "",
           "oa": false,
-          "citations": 1,
+          "citations": 2,
           "license": "cc by",
           "url": "https://europepmc.org/article/PPR/PPR1213391",
           "authorDetails": [
@@ -87549,7 +87523,7 @@
           "doi": "10.1016/j.cbpa.2026.102663",
           "pmcid": "",
           "oa": false,
-          "citations": 0,
+          "citations": 1,
           "license": "",
           "url": "https://europepmc.org/article/MED/41793828",
           "authorDetails": [
@@ -90827,7 +90801,7 @@
           "doi": "10.1007/s12551-026-01418-x",
           "pmcid": "",
           "oa": false,
-          "citations": 2,
+          "citations": 5,
           "license": "",
           "url": "https://europepmc.org/article/MED/42317545",
           "authorDetails": [
@@ -100851,11 +100825,11 @@
       ],
       "total": 375,
       "cursor": null,
-      "query": "TITLE_ABS:\"directed evolution\" AND TITLE_ABS:(protein OR enzyme) AND FIRST_PDATE:[2025-12-23 TO 2026-12-23]",
+      "query": "TITLE_ABS:\"directed evolution\" AND TITLE_ABS:(protein OR enzyme) AND FIRST_PDATE:[2025-12-24 TO 2026-12-24]",
       "complete": true,
-      "updated": "2026-12-23T08:45:56.774854+00:00",
+      "updated": "2026-12-24T08:50:10.178870+00:00",
       "crossrefCount": 45,
-      "crossrefUpdated": "2026-12-23T08:48:51.376030+00:00",
+      "crossrefUpdated": "2026-12-24T08:52:06.655822+00:00",
       "imageCount": 118
     },
     "enzyme-engineering": {
@@ -101028,7 +101002,7 @@
         },
         {
           "id": "MED:43216759",
-          "title": "HSM-EnzyGraph: An Interpretable Hierarchical Structural Modeling Framework for Enzyme-Substrate Specificity Prediction.",
+          "title": "HSM-EnzyGraph: An interpretable hierarchical structural modeling framework for enzyme-substrate specificity prediction.",
           "year": "2026",
           "journal": "Biochimie",
           "abstract": "Substrate specificity is a fundamental determinant of enzyme function, governing catalytic selectivity and shaping reaction diversity in complex biological systems. Accurate prediction of enzyme-substrate specificity is essential for understanding biochemical mechanisms and has important implications for enzyme engineering, metabolic pathway design, and drug discovery. However, existing computational approaches, including sequence alignment and fingerprint-based molecular representations, often fail to capture the intricate interplay between enzyme structural features and substrate chemical environments, particularly for diverse substrates and previously uncharacterized enzymes. To address these challenges, we propose HSM-EnzyGraph, a graph neural network framework that integrates a Hierarchical Structural Module (HSM) with a cross-attention mechanism to model enzyme-substrate interactions across multiple structural scales. The proposed framework incorporates complementary representations of amino acid sequences, three-dimensional conformational features, and substrate molecular graphs into a unified embedding space, enabling the learning of coupled sequence-structure-interaction patterns. By capturing both local geometric properties of catalytic sites and their global structural context, HSM-EnzyGraph provides robust and accurate predictions of substrate specificity. Furthermore, visualization and clustering analyses provide qualitative evidence of discriminative embedding organization, supporting the interpretability of learned representations. Overall, HSM-EnzyGraph offers an efficient and extensible framework for enzyme-substrate specificity prediction, providing practical value for enzyme function analysis and rational biocatalyst design.",
@@ -101048,7 +101022,7 @@
               "authorAffiliationDetailsList": {
                 "authorAffiliation": [
                   {
-                    "affiliation": "Academy of Artificial Intelligence, Beijing Institute of Petrochemical Technology, Beijing 102617, China."
+                    "affiliation": "Academy of Artificial Intelligence, Beijing Institute of Petrochemical Technology, Beijing, 102617, China."
                   }
                 ]
               }
@@ -101074,7 +101048,7 @@
               "authorAffiliationDetailsList": {
                 "authorAffiliation": [
                   {
-                    "affiliation": "Academy of Artificial Intelligence, Beijing Institute of Petrochemical Technology, Beijing 102617, China."
+                    "affiliation": "Academy of Artificial Intelligence, Beijing Institute of Petrochemical Technology, Beijing, 102617, China."
                   }
                 ]
               }
@@ -101087,7 +101061,7 @@
               "authorAffiliationDetailsList": {
                 "authorAffiliation": [
                   {
-                    "affiliation": "Academy of Artificial Intelligence, Beijing Institute of Petrochemical Technology, Beijing 102617, China."
+                    "affiliation": "Academy of Artificial Intelligence, Beijing Institute of Petrochemical Technology, Beijing, 102617, China."
                   }
                 ]
               }
@@ -101100,7 +101074,7 @@
               "authorAffiliationDetailsList": {
                 "authorAffiliation": [
                   {
-                    "affiliation": "Academy of Artificial Intelligence, Beijing Institute of Petrochemical Technology, Beijing 102617, China. Electronic address: guoqj@iccas.ac.cn."
+                    "affiliation": "Academy of Artificial Intelligence, Beijing Institute of Petrochemical Technology, Beijing, 102617, China. Electronic address: guoqj@iccas.ac.cn."
                   }
                 ]
               }
@@ -104866,6 +104840,7 @@
           "onlinePublicationDate": "2026-11-05",
           "printPublicationDate": "2026-11",
           "pubTypes": [
+            "Research Support, Non-U.S. Gov't",
             "research-article",
             "Journal Article"
           ],
@@ -127182,96 +127157,6 @@
           "publisherImageStatus": "host_deferred"
         },
         {
-          "id": "PPR:PPR1230286",
-          "title": "Combinatorial Protein Language Model–Guided Engineering of TEV Protease for Enhanced Stability and Production",
-          "year": "2025",
-          "journal": "",
-          "abstract": "Industrial enzyme engineering focuses on improvement of enzyme production yield, stability, catalytic activity, and substrate specificity, but often suffers from low efficiency with time-consuming and labor-intensive design and screening processes of massive libraries. Recent advances in AI and machine learning created protein language models trained by numerous datasets and shed new lights to speed up the enzyme engineering processes with high accuracy structural prediction. Here, we developed a highly efficient enzyme engineering strategy combining three protein language models (xTrimoMPNN-Thermo, ESM-IF, and MPNNsol) and use it to generate TEV protease variants with improved expression, stability, and function. The results indicated that a small number of TEV protease designs (<50 designs) were sufficient to develop variants with desired properties, demonstrating its high efficiency. Our strategy could be broadly applied to accelerate designing and engineering various industrial enzymes.",
-          "authors": "Lee T, Liu S, Li Y, Nguyen T, He Z, Khare S, Yi L.",
-          "doi": "10.64898/2025.12.19.695604",
-          "pmcid": "",
-          "oa": false,
-          "citations": 0,
-          "license": "",
-          "url": "https://europepmc.org/article/PPR/PPR1230286",
-          "authorDetails": [
-            {
-              "fullName": "Lee T",
-              "lastName": "Lee",
-              "firstName": "Tek-Hyung",
-              "initials": "T",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0000-0002-8299-0401"
-              }
-            },
-            {
-              "fullName": "Liu S",
-              "lastName": "Liu",
-              "firstName": "Songming",
-              "initials": "S"
-            },
-            {
-              "fullName": "Li Y",
-              "lastName": "Li",
-              "firstName": "Yifan",
-              "initials": "Y"
-            },
-            {
-              "fullName": "Nguyen T",
-              "lastName": "Nguyen",
-              "firstName": "Trang",
-              "initials": "T"
-            },
-            {
-              "fullName": "He Z",
-              "lastName": "He",
-              "firstName": "Zhaoren",
-              "initials": "Z"
-            },
-            {
-              "fullName": "Khare S",
-              "lastName": "Khare",
-              "firstName": "Sagar",
-              "initials": "S"
-            },
-            {
-              "fullName": "Yi L",
-              "lastName": "Yi",
-              "firstName": "Li",
-              "initials": "L"
-            }
-          ],
-          "publicationDate": "2025",
-          "datePrecision": "year",
-          "dateSource": "",
-          "onlinePublicationDate": "",
-          "printPublicationDate": "",
-          "pubTypes": [
-            "Preprint"
-          ],
-          "categories": {
-            "type": [
-              "unknown"
-            ],
-            "host": [
-              "unknown"
-            ],
-            "strategy": [],
-            "nature": [
-              "methodology"
-            ],
-            "innovation-ee": [
-              "stability"
-            ],
-            "application": []
-          },
-          "topics": [
-            "enzyme-engineering"
-          ],
-          "publisherImageStatus": "host_deferred"
-        },
-        {
           "id": "DOI:10.1021/acscatal.6c06176",
           "doi": "10.1021/acscatal.6c06176",
           "title": "Ancestral Sequence Reconstruction as an Emerging Strategy for AI-Integrated Enzyme Engineering",
@@ -129111,13 +128996,13 @@
           "publisherImageStatus": "no_graphic_detected"
         }
       ],
-      "total": 194,
+      "total": 193,
       "cursor": null,
-      "query": "TITLE_ABS:\"enzyme engineering\" AND TITLE_ABS:(\"amino acid\" OR protein) AND FIRST_PDATE:[2025-12-23 TO 2026-12-23]",
+      "query": "TITLE_ABS:\"enzyme engineering\" AND TITLE_ABS:(\"amino acid\" OR protein) AND FIRST_PDATE:[2025-12-24 TO 2026-12-24]",
       "complete": true,
-      "updated": "2026-12-23T08:45:56.774854+00:00",
+      "updated": "2026-12-24T08:50:10.178870+00:00",
       "crossrefCount": 24,
-      "crossrefUpdated": "2026-12-23T08:48:51.376030+00:00",
+      "crossrefUpdated": "2026-12-24T08:52:06.655822+00:00",
       "imageCount": 55
     },
     "ultrasound-prodrug": {
@@ -138713,7 +138598,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42118934",
@@ -148086,7 +147971,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 1,
+          "citations": 2,
           "url": "https://doi.org/10.1126/sciadv.aed0666",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1126/sciadv.aed0666",
@@ -149369,16 +149254,16 @@
       ],
       "total": 125,
       "cursor": null,
-      "query": "TITLE_ABS:((ultrasound AND prodrug) OR (\"ultrasound-triggered\" AND (drug OR release)) OR (\"ultrasound triggered\" AND (drug OR release))) AND FIRST_PDATE:[2025-12-23 TO 2026-12-23]",
+      "query": "TITLE_ABS:((ultrasound AND prodrug) OR (\"ultrasound-triggered\" AND (drug OR release)) OR (\"ultrasound triggered\" AND (drug OR release))) AND FIRST_PDATE:[2025-12-24 TO 2026-12-24]",
       "complete": true,
-      "updated": "2026-12-23T08:45:56.774854+00:00",
+      "updated": "2026-12-24T08:50:10.178870+00:00",
       "crossrefCount": 55,
-      "crossrefUpdated": "2026-12-23T08:48:51.376030+00:00",
+      "crossrefUpdated": "2026-12-24T08:52:06.655822+00:00",
       "imageCount": 47
     }
   },
-  "crossrefUpdated": "2026-12-23T08:48:51.376030+00:00",
-  "enrichedAt": "2026-12-23T09:05:04.278199+00:00",
-  "publisherEnrichedAt": "2026-12-23T09:05:04.617600+00:00",
-  "automaticGraphicsAt": "2026-12-23T09:11:09.548075+00:00"
+  "crossrefUpdated": "2026-12-24T08:52:06.655822+00:00",
+  "enrichedAt": "2026-12-24T09:00:23.449221+00:00",
+  "publisherEnrichedAt": "2026-12-24T09:00:41.407168+00:00",
+  "automaticGraphicsAt": "2026-12-24T09:05:25.667700+00:00"
 }
