@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-12-24T08:52:06.655822+00:00",
+  "updated": "2026-12-25T09:05:03.825511+00:00",
   "topics": {
     "gce-core": {
-      "lastAttempt": "2026-12-24T08:52:06.655822+00:00",
-      "fromDate": "2025-12-24",
-      "lastSuccess": "2026-12-24T08:52:06.655822+00:00",
+      "lastAttempt": "2026-12-25T09:05:03.825511+00:00",
+      "fromDate": "2025-12-25",
+      "lastSuccess": "2026-12-25T09:05:03.825511+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -13900,9 +13900,9 @@
       ]
     },
     "directed-evolution": {
-      "lastAttempt": "2026-12-24T08:52:06.655822+00:00",
-      "fromDate": "2025-12-24",
-      "lastSuccess": "2026-12-24T08:52:06.655822+00:00",
+      "lastAttempt": "2026-12-25T09:05:03.825511+00:00",
+      "fromDate": "2025-12-25",
+      "lastSuccess": "2026-12-25T09:05:03.825511+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -22621,10 +22621,10 @@
       ]
     },
     "enzyme-engineering": {
-      "lastAttempt": "2026-12-24T08:52:06.655822+00:00",
-      "fromDate": "2025-12-24",
+      "lastAttempt": "2026-12-25T09:05:03.825511+00:00",
+      "fromDate": "2025-12-25",
       "status": "ok",
-      "lastSuccess": "2026-12-24T08:52:06.655822+00:00",
+      "lastSuccess": "2026-12-25T09:05:03.825511+00:00",
       "toDate": "2026-09-30",
       "papers": [
         {
@@ -27385,9 +27385,9 @@
       ]
     },
     "ultrasound-prodrug": {
-      "lastAttempt": "2026-12-24T08:52:06.655822+00:00",
-      "fromDate": "2025-12-24",
-      "lastSuccess": "2026-12-24T08:52:06.655822+00:00",
+      "lastAttempt": "2026-12-25T09:05:03.825511+00:00",
+      "fromDate": "2025-12-25",
+      "lastSuccess": "2026-12-25T09:05:03.825511+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -28383,7 +28383,7 @@
           "datePrecision": "day",
           "dateSource": "online",
           "onlinePublicationDate": "2026-12-02",
-          "printPublicationDate": "",
+          "printPublicationDate": "2026-12-24",
           "categories": {
             "type": [
               "research"
@@ -31193,7 +31193,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 0,
+          "citations": 1,
           "url": "https://doi.org/10.1186/s12951-026-04113-x",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1186/s12951-026-04113-x",
@@ -31397,7 +31397,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 2,
+          "citations": 3,
           "url": "https://doi.org/10.1016/j.cej.2026.174432",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1016/j.cej.2026.174432",
@@ -34904,8 +34904,8 @@
           "authors": "Shannen Gerarda Agnieta Ubbink, Milou Boswinkel, Erik Groot Jebbink, Johannes Frank Wilhelmus Nijsen",
           "authorDetails": [
             {
-              "firstName": "Shannen Gerarda",
-              "lastName": "Agnieta Ubbink",
+              "firstName": "Shannen Gerarda Agnieta",
+              "lastName": "Ubbink",
               "fullName": "Shannen Gerarda Agnieta Ubbink"
             },
             {
@@ -34914,17 +34914,17 @@
               "fullName": "Milou Boswinkel"
             },
             {
-              "firstName": "Erik Groot",
-              "lastName": "Jebbink",
+              "firstName": "Erik",
+              "lastName": "Groot Jebbink",
               "fullName": "Erik Groot Jebbink"
             },
             {
-              "firstName": "Johannes Frank",
-              "lastName": "Wilhelmus Nijsen",
+              "firstName": "Johannes Frank Wilhelmus",
+              "lastName": "Nijsen",
               "fullName": "Johannes Frank Wilhelmus Nijsen"
             }
           ],
-          "year": "2026",
+          "year": "2027",
           "oa": false,
           "pmcid": "",
           "license": "",
@@ -34937,11 +34937,11 @@
           "topics": [
             "ultrasound-prodrug"
           ],
-          "publicationDate": "2026-12",
+          "publicationDate": "2027-05",
           "datePrecision": "month",
           "dateSource": "print",
           "onlinePublicationDate": "",
-          "printPublicationDate": "2026-12",
+          "printPublicationDate": "2027-05",
           "categories": {
             "type": [
               "research"

@@ -1,11 +1,433 @@
 {
-  "updated": "2026-12-24T08:50:10.178870+00:00",
+  "updated": "2026-12-25T08:59:36.435291+00:00",
   "windowDays": 365,
-  "fromDate": "2025-12-24",
-  "toDate": "2026-12-24",
+  "fromDate": "2025-12-25",
+  "toDate": "2026-12-25",
   "topics": {
     "gce-core": {
       "papers": [
+        {
+          "id": "MED:43237397",
+          "title": "From Cell Repopulation to Chondrogenesis: A Decellularized Meniscus Biomaterial as a Chondroconductive Scaffold for Cartilage Regeneration.",
+          "year": "2026",
+          "journal": "The journal of histochemistry and cytochemistry : official journal of the Histochemistry Society",
+          "abstract": "Cartilage damage affects 25 million people annually. Tissue engineering strategies like microfracture and matrix-induced autologous chondrocyte implantation are currently used in the clinic; however, they are accompanied by donor site morbidity, rapid clearance from the injury site, and extensive cost. To overcome these limitations, the tissue engineering field has shown increasing interest in decellularized extracellular matrix (dECM) biomaterials due to their heightened integration with native tissue and regeneration rates. Our lab has developed a new dECM material sourced from porcine meniscus decellularization (MEND), in which elastin fibers are removed via enzymatic digestion, resulting in channels that can be easily recellularized. In this work, we use histology to demonstrate that MEND can be seeded with bone marrow-derived mesenchymal stem cells (MSCs), achieving a sustained distribution of cell nuclei throughout the cross section of the scaffold. We also use histology, gene expression, and fluorescent non-canonical amino acid tagging to show that MEND retains its native structure in the presence of MSCs and can support growth factor-assisted chondrogenesis. We compare these results to other commonly used tissue engineering materials such as methacrylated type I collagen and gelatin/hyaluronic acid hydrogels. Overall, MEND is a promising new dECM biomaterial for cartilage regeneration.",
+          "authors": "Bonelli HM, Klessel S, Ragbirsingh DD, Barbella C, Srinivasan AV, Smith KWY, Gottardi R.",
+          "doi": "10.1369/00221554261507131",
+          "pmcid": "",
+          "oa": false,
+          "citations": 0,
+          "license": "",
+          "url": "https://europepmc.org/article/MED/43237397",
+          "authorDetails": [
+            {
+              "fullName": "Bonelli HM",
+              "lastName": "Bonelli",
+              "firstName": "Hannah M",
+              "initials": "HM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6379-2146"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Bioengineering, University of Pennsylvania, Philadelphia, Pennsylvania."
+                  },
+                  {
+                    "affiliation": "Children's Hospital of Philadelphia, Philadelphia, Pennsylvania."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Klessel S",
+              "lastName": "Klessel",
+              "firstName": "Sophia",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0001-9575-7393"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Bioengineering, University of Pennsylvania, Philadelphia, Pennsylvania."
+                  },
+                  {
+                    "affiliation": "Children's Hospital of Philadelphia, Philadelphia, Pennsylvania."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ragbirsingh DD",
+              "lastName": "Ragbirsingh",
+              "firstName": "Dana D",
+              "initials": "DD",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0006-4795-5180"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Children's Hospital of Philadelphia, Philadelphia, Pennsylvania."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Barbella C",
+              "lastName": "Barbella",
+              "firstName": "Cristina",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Children's Hospital of Philadelphia, Philadelphia, Pennsylvania."
+                  },
+                  {
+                    "affiliation": "Division of Biology and Medicine, Brown University, Providence, Rhode Island."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Srinivasan AV",
+              "lastName": "Srinivasan",
+              "firstName": "Adya V",
+              "initials": "AV",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Bioengineering, University of Pennsylvania, Philadelphia, Pennsylvania."
+                  },
+                  {
+                    "affiliation": "Children's Hospital of Philadelphia, Philadelphia, Pennsylvania."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Smith KWY",
+              "lastName": "Smith",
+              "firstName": "Kyra W Y",
+              "initials": "KWY",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2878-8616"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Bioengineering, University of Pennsylvania, Philadelphia, Pennsylvania."
+                  },
+                  {
+                    "affiliation": "Children's Hospital of Philadelphia, Philadelphia, Pennsylvania."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gottardi R",
+              "lastName": "Gottardi",
+              "firstName": "Riccardo",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8040-5531"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Bioengineering, University of Pennsylvania, Philadelphia, Pennsylvania."
+                  },
+                  {
+                    "affiliation": "Children's Hospital of Philadelphia, Philadelphia, Pennsylvania."
+                  },
+                  {
+                    "affiliation": "Department of Pediatrics, Division of Pulmonary, Allergy and Critical Care, Philadelphia, Pennsylvania."
+                  },
+                  {
+                    "affiliation": "Department of Otorhinolaryngology, University of Pennsylvania, South Pavilion, Philadelphia, Pennsylvania."
+                  },
+                  {
+                    "affiliation": "Department of Orthopaedic Surgery, University of Pennsylvania, West Pavilion, Philadelphia, Pennsylvania."
+                  }
+                ]
+              }
+            }
+          ],
+          "publicationDate": "2026-12-24",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-24",
+          "printPublicationDate": "2026-12",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          },
+          "topics": [
+            "gce-core"
+          ],
+          "publisherImageStatus": "access_restricted"
+        },
+        {
+          "id": "MED:43233283",
+          "title": "Repurposing human mitochondrial translation components enables oral control of gene and cell therapies via a noncanonical amino acid.",
+          "year": "2026",
+          "journal": "Science translational medicine",
+          "abstract": "Orthogonal, externally controllable gene and cell therapy systems based on human-derived components are desired to enable precise and safe regulation. Here, we developed a human-derived genetic code expansion (hGCE) system for oral control of gene and cell therapies using a noncanonical amino acid (ncAA). Exploiting the evolutionary differences between mitochondrial and cytosolic translation, we repurposed human mitochondrial translation components to function in the cytosol without disrupting endogenous protein synthesis. The system combines an engineered mitochondrial aminoacyl-transfer RNA (tRNA) synthetase with a suppressor tRNA to read through an introduced stop codon and enable full-length protein synthesis in response to the ncAA. The hGCE components exhibited minimal immunogenicity in assays using human peripheral blood mononuclear cells and primary T cells. In mammalian cells, the hGCE system induced dose-dependent protein expression upon addition of ncAA that was reversed by ncAA withdrawal. After intraperitoneal delivery of adeno-associated virus serotype 2/DJ vectors encoding hGCE and a luciferase reporter in mice, oral administration of the ncAA 2-aminocaprylic acid (AMOA) enabled dose-dependent and inducible control of transgene expression. As proof of concept, oral AMOA administration induced insulin production in mice with streptozotocin-induced type 1 diabetes, reducing fasting blood glucose in a 12-week study and improving glucose tolerance, and it controlled chimeric antigen receptor T cell activity to reduce tumor burden in a systemic xenograft mouse model of human B cell acute lymphoblastic leukemia. In conclusion, these experiments provide proof of concept for a human-compatible synthetic biology platform that may have broad applications for oral control of gene and cell therapies.",
+          "authors": "Qin X, Zuo Y, Zhou Y, Wang X, Yan H, Yang F, Gao Y, Zhao J, Wu D, Huang Y, Ye H, Liu T.",
+          "doi": "10.1126/scitranslmed.aeb6273",
+          "pmcid": "",
+          "oa": false,
+          "citations": 0,
+          "license": "",
+          "url": "https://europepmc.org/article/MED/43233283",
+          "authorDetails": [
+            {
+              "fullName": "Qin X",
+              "lastName": "Qin",
+              "firstName": "Xuewen",
+              "initials": "X",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0009-9709-9417"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Natural and Biomimetic Drugs, Chemical Biology Center, Department of Molecular and Cellular Pharmacology, School of Pharmaceutical Sciences, Institute of Advanced Clinical Medicine, Peking University Third Hospital, Peking University, Beijing, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zuo Y",
+              "lastName": "Zuo",
+              "firstName": "Yi",
+              "initials": "Y",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0004-7678-8284"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Natural and Biomimetic Drugs, Chemical Biology Center, Department of Molecular and Cellular Pharmacology, School of Pharmaceutical Sciences, Institute of Advanced Clinical Medicine, Peking University Third Hospital, Peking University, Beijing, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhou Y",
+              "lastName": "Zhou",
+              "firstName": "Yang",
+              "initials": "Y",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2957-6321"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Shanghai Frontiers Science Center of Genome Editing and Cell Therapy, Biomedical Synthetic Biology Research Center, Shanghai Key Laboratory of Regulatory Biology, Institute of Biomedical Sciences and School of Life Sciences, East China Normal University, Shanghai 200241, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wang X",
+              "lastName": "Wang",
+              "firstName": "Xue",
+              "initials": "X",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0009-2083-0742"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Natural and Biomimetic Drugs, Chemical Biology Center, Department of Molecular and Cellular Pharmacology, School of Pharmaceutical Sciences, Institute of Advanced Clinical Medicine, Peking University Third Hospital, Peking University, Beijing, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Yan H",
+              "lastName": "Yan",
+              "firstName": "Handan",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Natural and Biomimetic Drugs, Chemical Biology Center, Department of Molecular and Cellular Pharmacology, School of Pharmaceutical Sciences, Institute of Advanced Clinical Medicine, Peking University Third Hospital, Peking University, Beijing, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Yang F",
+              "lastName": "Yang",
+              "firstName": "Fangdi",
+              "initials": "F",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Natural and Biomimetic Drugs, Chemical Biology Center, Department of Molecular and Cellular Pharmacology, School of Pharmaceutical Sciences, Institute of Advanced Clinical Medicine, Peking University Third Hospital, Peking University, Beijing, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gao Y",
+              "lastName": "Gao",
+              "firstName": "Yingao",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Natural and Biomimetic Drugs, Chemical Biology Center, Department of Molecular and Cellular Pharmacology, School of Pharmaceutical Sciences, Institute of Advanced Clinical Medicine, Peking University Third Hospital, Peking University, Beijing, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhao J",
+              "lastName": "Zhao",
+              "firstName": "Jiawei",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0009-9884-9769"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Natural and Biomimetic Drugs, Chemical Biology Center, Department of Molecular and Cellular Pharmacology, School of Pharmaceutical Sciences, Institute of Advanced Clinical Medicine, Peking University Third Hospital, Peking University, Beijing, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wu D",
+              "lastName": "Wu",
+              "firstName": "Dan",
+              "initials": "D",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0004-0062-3504"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Natural and Biomimetic Drugs, Chemical Biology Center, Department of Molecular and Cellular Pharmacology, School of Pharmaceutical Sciences, Institute of Advanced Clinical Medicine, Peking University Third Hospital, Peking University, Beijing, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Huang Y",
+              "lastName": "Huang",
+              "firstName": "Yujia",
+              "initials": "Y",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-9936-6157"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Natural and Biomimetic Drugs, Chemical Biology Center, Department of Molecular and Cellular Pharmacology, School of Pharmaceutical Sciences, Institute of Advanced Clinical Medicine, Peking University Third Hospital, Peking University, Beijing, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ye H",
+              "lastName": "Ye",
+              "firstName": "Haifeng",
+              "initials": "H",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5482-8116"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Shanghai Frontiers Science Center of Genome Editing and Cell Therapy, Biomedical Synthetic Biology Research Center, Shanghai Key Laboratory of Regulatory Biology, Institute of Biomedical Sciences and School of Life Sciences, East China Normal University, Shanghai 200241, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Liu T",
+              "lastName": "Liu",
+              "firstName": "Tao",
+              "initials": "T",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5347-5892"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Natural and Biomimetic Drugs, Chemical Biology Center, Department of Molecular and Cellular Pharmacology, School of Pharmaceutical Sciences, Institute of Advanced Clinical Medicine, Peking University Third Hospital, Peking University, Beijing, China."
+                  },
+                  {
+                    "affiliation": "School of Pharmacy, Anhui Medical University, Hefei 230032, China."
+                  }
+                ]
+              }
+            }
+          ],
+          "publicationDate": "2026-12-23",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-23",
+          "printPublicationDate": "2026-12",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "mammalian"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology",
+              "application"
+            ],
+            "innovation": [],
+            "application": [
+              "therapeutics"
+            ]
+          },
+          "topics": [
+            "gce-core"
+          ],
+          "publisherImageStatus": "access_restricted"
+        },
         {
           "id": "PPR:PPR1401589",
           "title": "Structural basis for dopamine transporter regulation by G-protein βγ-subunits",
@@ -275,7 +697,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-24T09:00:23.449221+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1399817",
@@ -438,7 +860,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "no_graphic_detected"
         },
         {
           "id": "MED:43204883",
@@ -596,7 +1018,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "access_restricted"
         },
         {
           "id": "MED:43183394",
@@ -4230,7 +4652,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1370141",
@@ -4826,7 +5248,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-07T15:04:25.052029+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42985535",
@@ -6434,7 +6856,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1345638",
@@ -8981,7 +9403,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42808469",
@@ -10457,7 +10879,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-14T17:50:44.091585+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42830307",
@@ -10634,7 +11056,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-14T17:50:44.091585+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42686833",
@@ -14702,7 +15124,7 @@
             "caption": "Fig. 1 Inhibition of the catalytic activities of MMP-9 and KLK6. ( A ) Tight-binding curves for inhibition of MMP-9 CAT  catalytic activity by N-TIMP2 WT , N-TIMP2 PrK , and N-TIMP2 PrK –DKFZ-938 in the absence and presence of KLK6. ( B ) IC 50  titration curve of DKFZ-938 and N-TIMP2 PrK –DKFZ-938 interacting with KLK6. The X-axis is on a logarithmic scale. ( C ) Double-reciprocal plot of k obs  (observed rate of the inactivation) vs. inhibitor concentration to determine k inact  and K i  values. The k inact /K i  ratio, reflecting the efficiency of enzyme inactivation, was calculated from the slope. Results are given as means ± SD ( n  = 3). Raw kinetic progress curves are presented in the Supplementary Information.",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13550496/"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42865272",
@@ -16314,7 +16736,7 @@
             "caption": "Fig. 1 Conceptual framework of the long-term field experiment assessing the impacts of pesticide diversity on soil antibiotic resistome. We established a long-term field trial applying four widely used pesticides to create a gradient of pesticide diversity. Soil samples were collected for properties characterization and total community metagenomic sequencing. In parallel, bioorthogonal non-canonical amino acid tagging coupled with fluorescence-activated cell sorting (BONCAT–FACS) was employed to isolate translationally active microbial populations for targeted metagenomic analysis. Both total and active metagenomes were used to profile antibiotic resistance genes (ARGs), bacterial community composition, and ecological risk indicators, including high-risk ARGs, mobile genetic elements (MGEs), and virulence factor genes (VFGs). To elucidate underlying mechanisms, we identified key taxa associated with ARG enrichment at low pesticide diversity, and validated horizontal gene transfer (HGT) as a dominant mechanism under high pesticide diversity through culture-based conjugation assays using model bacterial strains carrying resistance plasmids, alongside transcriptomic profiling of stres",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13486785/"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1278378",
@@ -17076,7 +17498,7 @@
             "caption": "Fig. 1 Overview of gene expression control mechanisms and implementation of the MicC architecture in  Pseudomonas. A  Representative, non-exhaustive strategies for regulating gene expression in bacteria. CRISPR interference (CRISPRi) blocks transcription by interfering with RNA polymerase using a catalytically inactive Cas9 protein (dCas9). Cas13-guided RNA degradation reduces the concentration of targeted mRNA. Riboregulators modulate translation by altering mRNA structures.  RBS , ribosome binding site. RNA-mediated knockdown promotes the degradation of target messenger RNA (mRNA).  B  Structure of the MicC RNA scaffold. The conserved MicC structure ensures recognition by the Hfq chaperone protein. The 24-nt target-binding sequence can be modified to control expression of selected genes.  C  Testing the MicC system in  P .  putida . A target-binding sequence designed to suppress translation of  gfpmut3 * mRNA was fused to the MicC scaffold in a plasmid-based architecture, with expression controlled by the 3-methylbenzoate (3- m Bz)–inducible XylS/ Pm  system (plasmid pSEVA238·MicC·α-GFP) or by the constitutive promoter P 14c  (plasmid pSEVA231·P 14c ·MicC·α-GFP), where α indicate",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13478208/"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1272362",
@@ -17543,7 +17965,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1271323",
@@ -20027,7 +20449,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42308604",
@@ -22037,7 +22459,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42349952",
@@ -23401,7 +23823,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1209733",
@@ -24317,7 +24739,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41206700",
@@ -27612,7 +28034,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42657203",
@@ -30498,7 +30920,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41719395",
@@ -30631,7 +31053,7 @@
             "caption": "Fig. 1. Chemical basis and experimental strategy for Kacac investigation. ( A ) Chemical structure of Kacac. ( B ) Designing of the probe for the detection of Kacac. ( C ) Integrated technical platform combining chemoproteomic profiling and GCE for comprehensive characterization of Kacac.  m/z , mass-to-charge ratio. WB, Western Blot.",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12922729/"
           },
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:41705832",
@@ -31159,7 +31581,7 @@
             "caption": "Fig. 1 Low concentrations of Aβo increased synapse density in secondary dendrites of primary cortical neurons. ( a ) The strategy for revealing synaptic changes with expansion microscopy between the three experimental groups. At DIV 21, primary cortical neurons were daily treated for five days with Aβo (100 nM), or Aβo with eFT508 (2 nM); control cells were not treated. At DIV 26, the neurons were fixed and anchored, followed by embedding in a hydrogel matrix. The embedded cells were denatured at 60 °C, blocked, and labelled with specific antibodies for immunostaining. Confocal microscopy was used to image the expanded cells, and image analysis was performed. This figure panel was created using BioRender.  (b)  Representative images of control (Ctrl) neurons, and neurons treated with Aβo with or without eFT508. For immunostaining synapsin1 (Syn1, green) served as pre-synaptic marker, PSD95 (white) as post-synaptic marker, MAP2 (magenta) as marker of the neuronal structure. Scale bar: 70 µm.  (c)  Representative comparison of primary cortical neurons visualized before expansion (left), after expansion (middle), and in the 3D analysis model (right). For a chosen dendritic region sing",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12972319/"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41684198",
@@ -34464,7 +34886,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41525416",
@@ -35140,7 +35562,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42542477",
@@ -35228,7 +35650,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42273206",
@@ -37721,7 +38143,7 @@
             "innovation": [],
             "application": []
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.1021/jacs.6c14950",
@@ -40116,7 +40538,7 @@
               "basic-tools"
             ]
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.3390/catal16020180",
@@ -41013,7 +41435,7 @@
               "therapeutics"
             ]
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.1021/acsbiomaterials.5c02185",
@@ -41326,7 +41748,7 @@
               "therapeutics"
             ]
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.3389/fsybi.2026.1760385",
@@ -41531,7 +41953,7 @@
             "innovation": [],
             "application": []
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.7554/elife.110161.3",
@@ -43050,7 +43472,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.3389/fchbi.2026.1914162",
@@ -44316,123 +44738,15 @@
             ]
           },
           "publisherImageStatus": "no_graphic_detected"
-        },
-        {
-          "id": "DOI:10.1126/scitranslmed.aeb6273",
-          "doi": "10.1126/scitranslmed.aeb6273",
-          "title": "Repurposing human mitochondrial translation components enables oral control of gene and cell therapies via a noncanonical amino acid",
-          "journal": "Science Translational Medicine",
-          "abstract": "Orthogonal, externally controllable gene and cell therapy systems based on human-derived components are desired to enable precise and safe regulation. Here, we developed a human-derived genetic code expansion (hGCE) system for oral control of gene and cell therapies using a noncanonical amino acid (ncAA). Exploiting the evolutionary differences between mitochondrial and cytosolic translation, we repurposed human mitochondrial translation components to function in the cytosol without disrupting endogenous protein synthesis. The system combines an engineered mitochondrial aminoacyl–transfer RNA (tRNA) synthetase with a suppressor tRNA to read through an introduced stop codon and enable full-length protein synthesis in response to the ncAA. The hGCE components exhibited minimal immunogenicity in assays using human peripheral blood mononuclear cells and primary T cells. In mammalian cells, the hGCE system induced dose-dependent protein expression upon addition of ncAA that was reversed by ncAA withdrawal. After intraperitoneal delivery of adeno-associated virus serotype 2/DJ vectors encoding hGCE and a luciferase reporter in mice, oral administration of the ncAA 2-aminocaprylic acid (AMOA) enabled dose-dependent and inducible control of transgene expression. As proof of concept, oral AMOA administration induced insulin production in mice with streptozotocin-induced type 1 diabetes, reducing fasting blood glucose in a 12-week study and improving glucose tolerance, and it controlled chimeric antigen receptor T cell activity to reduce tumor burden in a systemic xenograft mouse model of human B cell acute lymphoblastic leukemia. In conclusion, these experiments provide proof of concept for a human-compatible synthetic biology platform that may have broad applications for oral control of gene and cell therapies.",
-          "authors": "Xuewen Qin, Yi Zuo, Yang Zhou, Xue Wang, Handan Yan, Fangdi Yang, Yingao Gao, Jiawei Zhao, Dan Wu, Yujia Huang, Haifeng Ye, Tao Liu",
-          "authorDetails": [
-            {
-              "firstName": "Xuewen",
-              "lastName": "Qin",
-              "fullName": "Xuewen Qin"
-            },
-            {
-              "firstName": "Yi",
-              "lastName": "Zuo",
-              "fullName": "Yi Zuo"
-            },
-            {
-              "firstName": "Yang",
-              "lastName": "Zhou",
-              "fullName": "Yang Zhou"
-            },
-            {
-              "firstName": "Xue",
-              "lastName": "Wang",
-              "fullName": "Xue Wang"
-            },
-            {
-              "firstName": "Handan",
-              "lastName": "Yan",
-              "fullName": "Handan Yan"
-            },
-            {
-              "firstName": "Fangdi",
-              "lastName": "Yang",
-              "fullName": "Fangdi Yang"
-            },
-            {
-              "firstName": "Yingao",
-              "lastName": "Gao",
-              "fullName": "Yingao Gao"
-            },
-            {
-              "firstName": "Jiawei",
-              "lastName": "Zhao",
-              "fullName": "Jiawei Zhao"
-            },
-            {
-              "firstName": "Dan",
-              "lastName": "Wu",
-              "fullName": "Dan Wu"
-            },
-            {
-              "firstName": "Yujia",
-              "lastName": "Huang",
-              "fullName": "Yujia Huang"
-            },
-            {
-              "firstName": "Haifeng",
-              "lastName": "Ye",
-              "fullName": "Haifeng Ye"
-            },
-            {
-              "firstName": "Tao",
-              "lastName": "Liu",
-              "fullName": "Tao Liu"
-            }
-          ],
-          "year": "2026",
-          "oa": false,
-          "pmcid": "",
-          "license": "",
-          "citations": 0,
-          "url": "https://doi.org/10.1126/scitranslmed.aeb6273",
-          "metadataSource": "crossref",
-          "metadataURL": "https://api.crossref.org/works/10.1126/scitranslmed.aeb6273",
-          "source": "Crossref",
-          "type": "journal-article",
-          "topics": [
-            "gce-core"
-          ],
-          "publicationDate": "2026-12-23",
-          "datePrecision": "day",
-          "dateSource": "print",
-          "onlinePublicationDate": "",
-          "printPublicationDate": "2026-12-23",
-          "categories": {
-            "type": [
-              "research"
-            ],
-            "host": [
-              "mammalian"
-            ],
-            "synthetase": [
-              "unknown"
-            ],
-            "nature": [
-              "methodology",
-              "application"
-            ],
-            "innovation": [],
-            "application": [
-              "therapeutics"
-            ]
-          },
-          "publisherImageStatus": "host_deferred"
         }
       ],
-      "total": 263,
+      "total": 265,
       "cursor": null,
-      "query": "TITLE_ABS:(\"genetic code expansion\" OR \"non-canonical amino acid\" OR \"noncanonical amino acid\" OR \"unnatural amino acid\" OR \"amber suppression\" OR \"orthogonal translation\" OR \"orthogonal aminoacyl-tRNA synthetase\" OR \"orthogonal tRNA synthetase\") AND FIRST_PDATE:[2025-12-24 TO 2026-12-24]",
+      "query": "TITLE_ABS:(\"genetic code expansion\" OR \"non-canonical amino acid\" OR \"noncanonical amino acid\" OR \"unnatural amino acid\" OR \"amber suppression\" OR \"orthogonal translation\" OR \"orthogonal aminoacyl-tRNA synthetase\" OR \"orthogonal tRNA synthetase\") AND FIRST_PDATE:[2025-12-25 TO 2026-12-25]",
       "complete": true,
-      "updated": "2026-12-24T08:50:10.178870+00:00",
-      "crossrefCount": 109,
-      "crossrefUpdated": "2026-12-24T08:52:06.655822+00:00",
+      "updated": "2026-12-25T08:59:36.435291+00:00",
+      "crossrefCount": 108,
+      "crossrefUpdated": "2026-12-25T09:05:03.825511+00:00",
       "imageCount": 128
     },
     "directed-evolution": {
@@ -45235,7 +45549,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:43170861",
@@ -45345,7 +45659,7 @@
             "directed-evolution",
             "enzyme-engineering"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1389020",
@@ -45901,7 +46215,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:43146497",
@@ -46804,7 +47118,7 @@
             "directed-evolution",
             "enzyme-engineering"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1381599",
@@ -48147,7 +48461,7 @@
             "directed-evolution",
             "enzyme-engineering"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:43063256",
@@ -54130,7 +54444,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42905579",
@@ -55068,7 +55382,7 @@
             "caption": "Fig. 1 Single-molecule identification of variants. a  Schematic representation of the method. Protein variants are attached to DNA barcodes, allowing unique identification at the single-molecule level.  b  Schematic representation of single-molecule identification using DNA barcodes with a single index. The recognition sequence (the index) is flanked by two nicking sites, allowing conversion of the recognition sequence to single-stranded DNA. After immobilisation on a microscope coverslip, fluorescently labelled probes transiently anneal to the barcode.  c  Barcode sequence design showing a single probe with complementarity to three index sequences.  d  Example single-molecule trajectories of probe binding, showing intensity as a function of time, with Hidden-Markov-Model fit shown in black, for the 9-nt (top,  N  = 5600 dwell times), 8-nt (middle,  N  = 22693 dwell times), and 7-nt (bottom,  N  = 13181 dwell times) complementary sequences shown in ( a ).  e  dwell-time distributions corresponding to each barcode sequence. The black line represents a single-exponential fit to the data, giving characteristic time scales of 21.1 ± 0.3 s, 4.50 ± 0.03 s, and 0.87 ± 0.01 s for the 9-nt ",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13748599/"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42887174",
@@ -56396,7 +56710,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-09T02:59:55.786903+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42898688",
@@ -58417,7 +58731,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1327347",
@@ -59419,7 +59733,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1317712",
@@ -63495,7 +63809,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42626107",
@@ -64143,7 +64457,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42616204",
@@ -64212,7 +64526,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:43123961",
@@ -66853,7 +67167,7 @@
             "directed-evolution",
             "enzyme-engineering"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42604089",
@@ -67183,7 +67497,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "http_error"
+          "publisherImageStatus": "no_graphic_detected"
         },
         {
           "id": "MED:42533122",
@@ -67497,7 +67811,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42531134",
@@ -67709,7 +68023,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42928316",
@@ -67969,7 +68283,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42527525",
@@ -68147,7 +68461,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1286505",
@@ -68663,7 +68977,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42548581",
@@ -69214,7 +69528,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42448719",
@@ -69397,7 +69711,7 @@
             "caption": "Fig. 1 Discovery of glycine oxidase homologs with activity on peptidyl-CML. A  CML oxidase reaction catalyzes oxidation of the epsilon nitrogen of CML forming lysine with hydrogen peroxide and glyoxylic acid as byproducts. A box is drawn around the substructure glycine moiety within CML.  B  Various glycine oxidase homologs were tested for activity on CML (proteins harboring CML oxidase activity highlighted in green). Sequences were identified by sequence similarity search using BsGO (orange) or Bs1GO (red) as queries in the databases UniProt and NCBI. Structural searches led to the identification of CrGO (blue). Phylogenetic tree was generated in ClustalW alignment, visualized in iToL.  C  Overlay of AlphaFold models of Bs1GO (red) and CrGO (blue) with CML docked into the active site (yellow). Cutout displays helix α9 in Bs1GO, conserved across the majority of enzymes tested, and the deletion of helix α9 in CrGO.  D  Michaelis–Menten plots of CML oxidase enzymes on CML and  E  CML peptide substrates (AA-CML-AA). Kinetics were measured in triplicate by continuous assay, coupling H 2 O 2  byproduct of the oxidation reaction to a fluorometric readout using horseradish peroxidase. BsG",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13369945/"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42443100",
@@ -70465,7 +70779,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42496048",
@@ -71048,7 +71362,7 @@
           "doi": "10.1165/rcmb.2025-0243ma",
           "pmcid": "",
           "oa": false,
-          "citations": 11,
+          "citations": 12,
           "license": "",
           "url": "https://europepmc.org/article/MED/41124321",
           "authorDetails": [
@@ -72691,7 +73005,7 @@
             "caption": "Fig. 1 Enzymatic hydrolytic dehalogenation reactions. a  Canonical dehalogenative hydroxylation catalyzed by hydrolytic dehalogenases.  b  Established dehalogenative cyclization catalyzed by HHDHs.  c  Remote enantiocontrolled dehalogenative hydroxylation catalyzed by engineered HHDHs.",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434774/"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42376006",
@@ -74080,7 +74394,7 @@
             "caption": "Fig. 1 Overview of ProSolNet, including the feature extraction process and model architecture",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13449401/"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1245935",
@@ -76543,7 +76857,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42155845",
@@ -76555,7 +76869,7 @@
           "doi": "10.1016/j.ymben.2026.05.004",
           "pmcid": "",
           "oa": false,
-          "citations": 0,
+          "citations": 1,
           "license": "cc by-nc-nd",
           "url": "https://europepmc.org/article/MED/42155845",
           "authorDetails": [
@@ -77997,7 +78311,7 @@
             "directed-evolution",
             "enzyme-engineering"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42205537",
@@ -78755,7 +79069,7 @@
           "doi": "10.1126/science.aea1820",
           "pmcid": "PMC12991030",
           "oa": false,
-          "citations": 32,
+          "citations": 46,
           "license": "",
           "url": "https://europepmc.org/article/MED/41712694",
           "authorDetails": [
@@ -80713,7 +81027,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41980643",
@@ -81810,7 +82124,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41926714",
@@ -83444,7 +83758,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41894637",
@@ -84190,7 +84504,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41870126",
@@ -84512,7 +84826,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41863618",
@@ -85523,7 +85837,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41773291",
@@ -87170,7 +87484,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1220700",
@@ -90608,7 +90922,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1156290",
@@ -90886,7 +91200,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41764948",
@@ -91410,7 +91724,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41672399",
@@ -91961,7 +92275,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41641551",
@@ -93135,7 +93449,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41588261",
@@ -93337,7 +93651,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1227770",
@@ -93942,7 +94256,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1225722",
@@ -95241,7 +95555,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42685240",
@@ -95478,7 +95792,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42405694",
@@ -96239,7 +96553,7 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41551743",
@@ -97257,155 +97571,6 @@
           "publisherImageStatus": "host_deferred"
         },
         {
-          "id": "MED:42846454",
-          "title": "Harnessing the central dogma: Enzyme-driven gene diversification strategies for in cellulo continuous directed evolution.",
-          "year": "2026",
-          "journal": "Fundamental research",
-          "abstract": "In cellulo continuous directed evolution offers a powerful route to optimize biomolecules with enhanced or novel functions by enabling rapid, iterative exploration of vast fitness landscapes. At the heart of this approach lie intracellular gene diversification strategies, which have undergone notable innovations in recent years. Although a growing list of techniques has emerged-often tailored to distinct host organisms-they share overarching design principles rooted in the central dogma. By examining how genetic mutations are introduced and propagated through nucleic acid-processing and mutating enzymes, we gain a unifying framework for comparing and adapting these strategies. Here, we review the latest intracellular gene diversification methods within this conceptual lens, highlighting their commonalities, their mechanistic underpinnings, and their adaptability. We then discuss key opportunities for future development, aiming to guide the design of next-generation in cellulo continuous directed evolution systems with greater efficiency, broader host applicability, and finer control over mutagenesis.",
-          "authors": "Ma L, Chen K, Lin Y, Deng Y, Ma S, Lin Y.",
-          "doi": "10.1016/j.fmre.2025.12.018",
-          "pmcid": "PMC13644496",
-          "oa": true,
-          "citations": 0,
-          "license": "cc by-nc-nd",
-          "url": "https://europepmc.org/article/MED/42846454",
-          "authorDetails": [
-            {
-              "fullName": "Ma L",
-              "lastName": "Ma",
-              "firstName": "Liang",
-              "initials": "L",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Center for Quantitative Biology and Peking-Tsinghua Center for Life Sciences, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing 100871, China."
-                  },
-                  {
-                    "affiliation": "The MOE Key Laboratory of Cell Proliferation and Differentiation, School of Life Sciences, Peking University, Beijing 100871, China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Chen K",
-              "lastName": "Chen",
-              "firstName": "Kai",
-              "initials": "K",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Center for Quantitative Biology and Peking-Tsinghua Center for Life Sciences, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing 100871, China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Lin Y",
-              "lastName": "Lin",
-              "firstName": "Yuan",
-              "initials": "Y",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Peking University Chengdu Academy for Advanced Interdisciplinary Biotechnologies, Chengdu 610213, China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Deng Y",
-              "lastName": "Deng",
-              "firstName": "Yihan",
-              "initials": "Y",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Center for Quantitative Biology and Peking-Tsinghua Center for Life Sciences, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing 100871, China."
-                  },
-                  {
-                    "affiliation": "The MOE Key Laboratory of Cell Proliferation and Differentiation, School of Life Sciences, Peking University, Beijing 100871, China."
-                  },
-                  {
-                    "affiliation": "School of Life Sciences, Tsinghua University, Beijing 100084, China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Ma S",
-              "lastName": "Ma",
-              "firstName": "Siyu",
-              "initials": "S",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Center for Quantitative Biology and Peking-Tsinghua Center for Life Sciences, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing 100871, China."
-                  },
-                  {
-                    "affiliation": "School of Public Health, Faculty of Medicine, Imperial College London, London W12 0BZ, United Kingdom."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Lin Y",
-              "lastName": "Lin",
-              "firstName": "Yihan",
-              "initials": "Y",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Center for Quantitative Biology and Peking-Tsinghua Center for Life Sciences, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing 100871, China."
-                  },
-                  {
-                    "affiliation": "The MOE Key Laboratory of Cell Proliferation and Differentiation, School of Life Sciences, Peking University, Beijing 100871, China."
-                  },
-                  {
-                    "affiliation": "Peking University Chengdu Academy for Advanced Interdisciplinary Biotechnologies, Chengdu 610213, China."
-                  }
-                ]
-              }
-            }
-          ],
-          "publicationDate": "2025-12-24",
-          "datePrecision": "day",
-          "dateSource": "online",
-          "onlinePublicationDate": "2025-12-24",
-          "printPublicationDate": "2026-09",
-          "pubTypes": [
-            "review-article",
-            "Review",
-            "Journal Article"
-          ],
-          "categories": {
-            "type": [
-              "review"
-            ],
-            "host": [
-              "unknown"
-            ],
-            "evolution-method": [
-              "continuous"
-            ],
-            "nature": [],
-            "innovation-de": [],
-            "application": []
-          },
-          "topics": [
-            "directed-evolution"
-          ],
-          "figure": {
-            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b527/13644496/245c78262965/gr1.webp",
-            "kind": "正文插图",
-            "caption": "Fig. 1 The central dogma–guided framework for intracellular gene diversification in cellulo continuous directed evolution systems.  (a) Traditional directed evolution workflow: iterative construction of mutant libraries, transformation into host cells, selection for functional mutations, and library regeneration. (b) In cellulo continuous directed evolution workflow: mutagenesis and selection occur simultaneously in host cells or viruses, streamlining the process. (c) Four deoxyribonucleotides, with their base names labeled, and their possible mutations categorized as base transitions or transversions. (d) A representative plot illustrating mutation spectrum data, showing the relative frequencies of different substitution types. (e) The central dogma of molecular biology, highlighting the primary enzymes (e.g., polymerases, reverse transcriptase) and identifying the three genetic information “loops” (loop1: DNA → DNA→ DNA, loop2: DNA → RNA → DNA, loop3: RNA → RNA→ RNA). Fig 1 dummy alt text",
-            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13644496/",
-            "provider": "pmc",
-            "match": "pmcid",
-            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
-          },
-          "publisherImageStatus": "host_deferred"
-        },
-        {
           "id": "DOI:10.1021/acscatal.6c06579",
           "doi": "10.1021/acscatal.6c06579",
           "title": "Directed Evolution of an α-2,3-Sialyltransferase Enables Efficient Sialylation of Glycoproteins",
@@ -97565,7 +97730,7 @@
               "basic-tools"
             ]
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.47262/sl/14.3.132026250",
@@ -97705,7 +97870,7 @@
               "therapeutics"
             ]
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.1021/cbe.6c00208",
@@ -97897,7 +98062,7 @@
               "therapeutics"
             ]
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.1093/neuonc/noag189.617",
@@ -98300,6 +98465,88 @@
             ]
           },
           "publisherImageStatus": "no_graphic_detected"
+        },
+        {
+          "id": "DOI:10.1016/j.fmre.2025.12.018",
+          "doi": "10.1016/j.fmre.2025.12.018",
+          "title": "Harnessing the central dogma: Enzyme-driven gene diversification strategies for in cellulo continuous directed evolution",
+          "journal": "Fundamental Research",
+          "abstract": "",
+          "authors": "Liang Ma, Kai Chen, Yuan Lin, Yihan Deng, Siyu Ma, Yihan Lin",
+          "authorDetails": [
+            {
+              "firstName": "Liang",
+              "lastName": "Ma",
+              "fullName": "Liang Ma"
+            },
+            {
+              "firstName": "Kai",
+              "lastName": "Chen",
+              "fullName": "Kai Chen"
+            },
+            {
+              "firstName": "Yuan",
+              "lastName": "Lin",
+              "fullName": "Yuan Lin"
+            },
+            {
+              "firstName": "Yihan",
+              "lastName": "Deng",
+              "fullName": "Yihan Deng"
+            },
+            {
+              "firstName": "Siyu",
+              "lastName": "Ma",
+              "fullName": "Siyu Ma"
+            },
+            {
+              "firstName": "Yihan",
+              "lastName": "Lin",
+              "fullName": "Yihan Lin"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1016/j.fmre.2025.12.018",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1016/j.fmre.2025.12.018",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "directed-evolution"
+          ],
+          "publicationDate": "2026-09",
+          "datePrecision": "month",
+          "dateSource": "print",
+          "onlinePublicationDate": "",
+          "printPublicationDate": "2026-09",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "evolution-method": [
+              "continuous"
+            ],
+            "nature": [],
+            "innovation-de": [],
+            "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b527/13644496/245c78262965/gr1.webp",
+            "kind": "正文插图",
+            "caption": "Fig. 1 The central dogma–guided framework for intracellular gene diversification in cellulo continuous directed evolution systems.  (a) Traditional directed evolution workflow: iterative construction of mutant libraries, transformation into host cells, selection for functional mutations, and library regeneration. (b) In cellulo continuous directed evolution workflow: mutagenesis and selection occur simultaneously in host cells or viruses, streamlining the process. (c) Four deoxyribonucleotides, with their base names labeled, and their possible mutations categorized as base transitions or transversions. (d) A representative plot illustrating mutation spectrum data, showing the relative frequencies of different substitution types. (e) The central dogma of molecular biology, highlighting the primary enzymes (e.g., polymerases, reverse transcriptase) and identifying the three genetic information “loops” (loop1: DNA → DNA→ DNA, loop2: DNA → RNA → DNA, loop3: RNA → RNA→ RNA). Fig 1 dummy alt text",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13644496/",
+            "provider": "pmc",
+            "match": "pmcid",
+            "checkedAt": "2026-12-12T17:13:44.601629+00:00"
+          },
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "DOI:10.1073/pnas.2608599123",
@@ -98823,7 +99070,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.4011/shikizai.98.331",
@@ -99566,7 +99813,7 @@
             "innovation-de": [],
             "application": []
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.1186/s12934-026-02996-x",
@@ -99632,7 +99879,7 @@
             "innovation-de": [],
             "application": []
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.3390/aichem1020007",
@@ -100069,7 +100316,7 @@
               "basic-tools"
             ]
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.54254/2753-8818/2026.hz35307",
@@ -100762,7 +101009,7 @@
             "innovation-de": [],
             "application": []
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.1002/anie.2818500",
@@ -100823,13 +101070,13 @@
           "publisherImageStatus": "host_deferred"
         }
       ],
-      "total": 375,
+      "total": 374,
       "cursor": null,
-      "query": "TITLE_ABS:\"directed evolution\" AND TITLE_ABS:(protein OR enzyme) AND FIRST_PDATE:[2025-12-24 TO 2026-12-24]",
+      "query": "TITLE_ABS:\"directed evolution\" AND TITLE_ABS:(protein OR enzyme) AND FIRST_PDATE:[2025-12-25 TO 2026-12-25]",
       "complete": true,
-      "updated": "2026-12-24T08:50:10.178870+00:00",
-      "crossrefCount": 45,
-      "crossrefUpdated": "2026-12-24T08:52:06.655822+00:00",
+      "updated": "2026-12-25T08:59:36.435291+00:00",
+      "crossrefCount": 46,
+      "crossrefUpdated": "2026-12-25T09:05:03.825511+00:00",
       "imageCount": 118
     },
     "enzyme-engineering": {
@@ -101760,7 +102007,7 @@
           "topics": [
             "enzyme-engineering"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:43170861",
@@ -101873,7 +102120,7 @@
             "directed-evolution",
             "enzyme-engineering"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1386396",
@@ -102742,7 +102989,7 @@
             "directed-evolution",
             "enzyme-engineering"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1380523",
@@ -103557,7 +103804,7 @@
             "directed-evolution",
             "enzyme-engineering"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:43044896",
@@ -104872,7 +105119,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-16T13:51:54.718585+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42985828",
@@ -108055,7 +108302,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-09T02:59:55.786903+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42929569",
@@ -109924,7 +110171,7 @@
             "caption": "Fig. 1 Physical intuition-guided enzyme engineering. Physical intuitions about enzyme structure and dynamics can motivate design ideas such as enlarging active-site cavities or tuning linker-mediated domain organization, and MutexaGPT translates these qualitative ideas into physics-based modeling tasks and thus actionable designs.",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13686939/"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1311829",
@@ -112026,7 +112273,7 @@
             "caption": "Fig. 1 Overview of the evolutionary trajectories. a  Enantioselective oxidation of 1-borneol by BDHs.  b  Simplification of the evolutionary trajectories leading to the enantioselective  Sr BDH1.  c  The natural trajectory between N30 and N32.  d  Four out of 19 mutations between N30 and N32 suffice to make N30 highly selective ( E  > 200). The amino acids in the active-site (yellow) and second shell (red) lead to enantioselectivity.  e  Mutation of the active-site residue (yellow) in the selective ancestor N32 leading to a loss in selectivity.",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13578766/"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1293913",
@@ -113345,7 +113592,7 @@
             "directed-evolution",
             "enzyme-engineering"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42497742",
@@ -113733,7 +113980,7 @@
           "topics": [
             "enzyme-engineering"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42469205",
@@ -113946,7 +114193,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42511621",
@@ -114621,7 +114868,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1272324",
@@ -115338,7 +115585,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42359840",
@@ -116706,7 +116953,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42270464",
@@ -117171,7 +117418,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42235103",
@@ -118409,7 +118656,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42134581",
@@ -118732,7 +118979,7 @@
             "directed-evolution",
             "enzyme-engineering"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42238545",
@@ -120511,7 +120758,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1215337",
@@ -120903,7 +121150,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41927882",
@@ -121031,7 +121278,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1216909",
@@ -122298,7 +122545,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41863933",
@@ -123402,7 +123649,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41873064",
@@ -123617,7 +123864,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41702498",
@@ -123961,7 +124208,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1215368",
@@ -124245,7 +124492,7 @@
           "topics": [
             "enzyme-engineering"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41629066",
@@ -126156,7 +126403,7 @@
           "topics": [
             "enzyme-engineering"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41489704",
@@ -126293,7 +126540,7 @@
           "topics": [
             "enzyme-engineering"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41983560",
@@ -126604,7 +126851,7 @@
           "topics": [
             "enzyme-engineering"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41427655",
@@ -128998,11 +129245,11 @@
       ],
       "total": 193,
       "cursor": null,
-      "query": "TITLE_ABS:\"enzyme engineering\" AND TITLE_ABS:(\"amino acid\" OR protein) AND FIRST_PDATE:[2025-12-24 TO 2026-12-24]",
+      "query": "TITLE_ABS:\"enzyme engineering\" AND TITLE_ABS:(\"amino acid\" OR protein) AND FIRST_PDATE:[2025-12-25 TO 2026-12-25]",
       "complete": true,
-      "updated": "2026-12-24T08:50:10.178870+00:00",
+      "updated": "2026-12-25T08:59:36.435291+00:00",
       "crossrefCount": 24,
-      "crossrefUpdated": "2026-12-24T08:52:06.655822+00:00",
+      "crossrefUpdated": "2026-12-25T09:05:03.825511+00:00",
       "imageCount": 55
     },
     "ultrasound-prodrug": {
@@ -129435,7 +129682,7 @@
           "topics": [
             "ultrasound-prodrug"
           ],
-          "publisherImageStatus": "request_failed"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:43123643",
@@ -129616,10 +129863,10 @@
               }
             }
           ],
-          "publicationDate": "2026-12-02",
-          "datePrecision": "day",
-          "dateSource": "online",
-          "onlinePublicationDate": "2026-12-02",
+          "publicationDate": "2026-12",
+          "datePrecision": "month",
+          "dateSource": "print",
+          "onlinePublicationDate": "",
           "printPublicationDate": "2026-12",
           "pubTypes": [
             "Journal Article"
@@ -129645,7 +129892,22 @@
           "topics": [
             "ultrasound-prodrug"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "host_deferred",
+          "figure": {
+            "url": "assets/publisher/4c1a02c7a1b1f0943d64856b2b0bf801.png",
+            "kind": "期刊目录图",
+            "provider": "publisher-rss",
+            "source": "https://pubs.acs.org/jmcmar/article/69/24/29688/5480124/Ultrasound-Controlled-Molecular-Prodrug-Enables",
+            "feedSource": "https://pubs.acs.org/rss/jmcmar/currentIssue.xml",
+            "doi": "10.1021/acs.jmedchem.6c02382",
+            "match": "exact-doi",
+            "evidence": "Publisher-designated RSS article image",
+            "caption": "出版社官方 RSS 为该 DOI 提供的期刊配图。",
+            "storage": "local",
+            "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/jmcmar/69/24/10.1021_acs.jmedchem.6c02382/1/jm6c02382_abs.png",
+            "sha256": "4c1a02c7a1b1f0943d64856b2b0bf801c567ff3b8564bcaeb03f42f1bf43f29e",
+            "checkedAt": "2026-12-25T09:23:56.601245+00:00"
+          }
         },
         {
           "id": "MED:42965528",
@@ -131833,7 +132095,7 @@
           "datePrecision": "day",
           "dateSource": "online",
           "onlinePublicationDate": "2026-10-26",
-          "printPublicationDate": "2026-10",
+          "printPublicationDate": "2026-12",
           "pubTypes": [
             "Journal Article"
           ],
@@ -133451,7 +133713,7 @@
             "caption": "Fig. 1 Schematic mechanism of ROS generation in SDT. Ultrasound-induced cavitation activates sonosensitizers and triggers Type I/Type II ROS generation, resulting in oxidative tumor damage",
             "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13538320/"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42619609",
@@ -137676,7 +137938,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:42309466",
@@ -138598,7 +138860,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "http_error"
+          "publisherImageStatus": "no_graphic_detected"
         },
         {
           "id": "MED:42118934",
@@ -142372,7 +142634,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41643569",
@@ -143268,7 +143530,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "MED:41565663",
@@ -143515,7 +143777,7 @@
             "match": "pmcid",
             "checkedAt": "2026-12-12T17:13:44.601629+00:00"
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "PPR:PPR1144161",
@@ -144448,93 +144710,6 @@
             ],
             "application": [
               "protein-function",
-              "therapeutics"
-            ]
-          },
-          "topics": [
-            "ultrasound-prodrug"
-          ],
-          "publisherImageStatus": "host_deferred"
-        },
-        {
-          "id": "MED:41445134",
-          "title": "Ultrasound-triggered drug delivery: recent developments and opportunities.",
-          "year": "2025",
-          "journal": "Therapeutic delivery",
-          "abstract": "While ultrasound-based medical imaging is widely used in clinics, ultrasound-triggered drug delivery represents an emerging modality that takes advantage of the high tissue penetrability, general safety, and high clinical accessibility of ultrasound to solve key challenges around localized drug delivery. In this review, we analyze emerging trends in the design of drug delivery vehicles activated using different ultrasound effects ranging from cavitation, mechanical stimulation, localized heating, reactive oxygen species generation, localized gas generation, and/or penetration enhancement. In particular, we focus on vehicle designs that enable delayed burst release, sustained release, and pulsatile on-off release of drugs locally at the targeted ultrasound site, each of which has direct applications for treating specific diseases. Vehicles in which ultrasound-mediated drug release kinetics control is synergistically coupled with other therapeutic benefits of ultrasound are highlighted. Finally, we discuss key barriers to the practical translation of ultrasound-triggered drug delivery vehicles into the clinic, aiming to motivate the design of scalable and reproducible ultrasound-triggered drug delivery vehicles that can have real-world patient impact.",
-          "authors": "Baker K, Macdonald C, Hoare T.",
-          "doi": "10.1080/20415990.2025.2607304",
-          "pmcid": "",
-          "oa": false,
-          "citations": 1,
-          "license": "",
-          "url": "https://europepmc.org/article/MED/41445134",
-          "authorDetails": [
-            {
-              "fullName": "Baker K",
-              "lastName": "Baker",
-              "firstName": "Kayla",
-              "initials": "K",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Chemical Engineering, McMaster University, Hamilton, Ontario, Canada."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Macdonald C",
-              "lastName": "Macdonald",
-              "firstName": "Cameron",
-              "initials": "C",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Chemical Engineering, McMaster University, Hamilton, Ontario, Canada."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Hoare T",
-              "lastName": "Hoare",
-              "firstName": "Todd",
-              "initials": "T",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Chemical Engineering, McMaster University, Hamilton, Ontario, Canada."
-                  }
-                ]
-              }
-            }
-          ],
-          "publicationDate": "2025-12-24",
-          "datePrecision": "day",
-          "dateSource": "online",
-          "onlinePublicationDate": "2025-12-24",
-          "printPublicationDate": "2025-12",
-          "pubTypes": [
-            "Review",
-            "Journal Article"
-          ],
-          "categories": {
-            "type": [
-              "review"
-            ],
-            "payload": [
-              "imaging"
-            ],
-            "mechanism": [
-              "cavitation-ros",
-              "targeted"
-            ],
-            "nature": [
-              "application"
-            ],
-            "application": [
-              "imaging",
               "therapeutics"
             ]
           },
@@ -146016,7 +146191,7 @@
               "therapeutics"
             ]
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.1186/s43556-026-00572-8",
@@ -146142,7 +146317,7 @@
             "nature": [],
             "application": []
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.1186/s11671-026-04872-4",
@@ -146222,7 +146397,7 @@
               "therapeutics"
             ]
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.1021/acsami.6c16298",
@@ -146958,7 +147133,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 2,
+          "citations": 3,
           "url": "https://doi.org/10.1016/j.cej.2026.174432",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1016/j.cej.2026.174432",
@@ -148408,7 +148583,7 @@
               "imaging"
             ]
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.34133/bmr.0420",
@@ -148856,7 +149031,7 @@
               "therapeutics"
             ]
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.1016/j.cclet.2026.113799",
@@ -149088,8 +149263,8 @@
           "authors": "Shannen Gerarda Agnieta Ubbink, Milou Boswinkel, Erik Groot Jebbink, Johannes Frank Wilhelmus Nijsen",
           "authorDetails": [
             {
-              "firstName": "Shannen Gerarda",
-              "lastName": "Agnieta Ubbink",
+              "firstName": "Shannen Gerarda Agnieta",
+              "lastName": "Ubbink",
               "fullName": "Shannen Gerarda Agnieta Ubbink"
             },
             {
@@ -149098,17 +149273,17 @@
               "fullName": "Milou Boswinkel"
             },
             {
-              "firstName": "Erik Groot",
-              "lastName": "Jebbink",
+              "firstName": "Erik",
+              "lastName": "Groot Jebbink",
               "fullName": "Erik Groot Jebbink"
             },
             {
-              "firstName": "Johannes Frank",
-              "lastName": "Wilhelmus Nijsen",
+              "firstName": "Johannes Frank Wilhelmus",
+              "lastName": "Nijsen",
               "fullName": "Johannes Frank Wilhelmus Nijsen"
             }
           ],
-          "year": "2026",
+          "year": "2027",
           "oa": false,
           "pmcid": "",
           "license": "",
@@ -149121,11 +149296,11 @@
           "topics": [
             "ultrasound-prodrug"
           ],
-          "publicationDate": "2026-12",
+          "publicationDate": "2027-05",
           "datePrecision": "month",
           "dateSource": "print",
           "onlinePublicationDate": "",
-          "printPublicationDate": "2026-12",
+          "printPublicationDate": "2027-05",
           "categories": {
             "type": [
               "research"
@@ -149254,16 +149429,16 @@
       ],
       "total": 125,
       "cursor": null,
-      "query": "TITLE_ABS:((ultrasound AND prodrug) OR (\"ultrasound-triggered\" AND (drug OR release)) OR (\"ultrasound triggered\" AND (drug OR release))) AND FIRST_PDATE:[2025-12-24 TO 2026-12-24]",
+      "query": "TITLE_ABS:((ultrasound AND prodrug) OR (\"ultrasound-triggered\" AND (drug OR release)) OR (\"ultrasound triggered\" AND (drug OR release))) AND FIRST_PDATE:[2025-12-25 TO 2026-12-25]",
       "complete": true,
-      "updated": "2026-12-24T08:50:10.178870+00:00",
+      "updated": "2026-12-25T08:59:36.435291+00:00",
       "crossrefCount": 55,
-      "crossrefUpdated": "2026-12-24T08:52:06.655822+00:00",
-      "imageCount": 47
+      "crossrefUpdated": "2026-12-25T09:05:03.825511+00:00",
+      "imageCount": 48
     }
   },
-  "crossrefUpdated": "2026-12-24T08:52:06.655822+00:00",
-  "enrichedAt": "2026-12-24T09:00:23.449221+00:00",
-  "publisherEnrichedAt": "2026-12-24T09:00:41.407168+00:00",
-  "automaticGraphicsAt": "2026-12-24T09:05:25.667700+00:00"
+  "crossrefUpdated": "2026-12-25T09:05:03.825511+00:00",
+  "enrichedAt": "2026-12-25T09:19:22.905495+00:00",
+  "publisherEnrichedAt": "2026-12-25T09:19:23.223686+00:00",
+  "automaticGraphicsAt": "2026-12-25T09:23:56.601245+00:00"
 }
