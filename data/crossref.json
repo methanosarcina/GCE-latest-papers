@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-12-25T09:05:03.825511+00:00",
+  "updated": "2026-12-26T08:40:14.435130+00:00",
   "topics": {
     "gce-core": {
-      "lastAttempt": "2026-12-25T09:05:03.825511+00:00",
-      "fromDate": "2025-12-25",
-      "lastSuccess": "2026-12-25T09:05:03.825511+00:00",
+      "lastAttempt": "2026-12-26T08:40:14.435130+00:00",
+      "fromDate": "2025-12-26",
+      "lastSuccess": "2026-12-26T08:40:14.435130+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -13900,9 +13900,9 @@
       ]
     },
     "directed-evolution": {
-      "lastAttempt": "2026-12-25T09:05:03.825511+00:00",
-      "fromDate": "2025-12-25",
-      "lastSuccess": "2026-12-25T09:05:03.825511+00:00",
+      "lastAttempt": "2026-12-26T08:40:14.435130+00:00",
+      "fromDate": "2025-12-26",
+      "lastSuccess": "2026-12-26T08:40:14.435130+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -17375,7 +17375,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 1,
+          "citations": 2,
           "url": "https://doi.org/10.1016/j.bioflm.2026.100345",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1016/j.bioflm.2026.100345",
@@ -17888,7 +17888,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 64,
+          "citations": 65,
           "url": "https://doi.org/10.1126/science.aea1820",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1126/science.aea1820",
@@ -19791,6 +19791,12 @@
             "nature": [],
             "innovation-de": [],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5c72/13256232/a711b3d4ef0c/bbag279f1.jpg",
+            "kind": "正文插图",
+            "caption": "Figure 1 Guiding protein evolution with prior information. (a) The objective of protein evolution is to identify high-fitness mutants. Using statistical optimization as an analogy, the ultimate goal is to find the global optimum, while the strategy (or model) employed determines the local optimum attainable. More accurate prior information can significantly enhance the efficiency of discovering high-fitness mutants. Compared to random-based methods such as error-prone PCR (left), approaches that leverage PLM logits to infer amino acid substitution probabilities provide substantially richer prior evolutionary information (Middle). For personalized evolutionary objectives, we further propose that introducing additional targeted prior information (right) could lead to even greater efficiency. (b) PLM-only methods utilize the common evolutionary plausibility of proteins as prior information. However, for specific protein engineering tasks, there exist additional, more personalized requirements. The multiple classification datasets used to train the DPF incorporate diverse evolutionary information for various properties. We hypothesize that DPF can learn a portion of this personalized p",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256232/"
           }
         },
         {
@@ -22621,10 +22627,10 @@
       ]
     },
     "enzyme-engineering": {
-      "lastAttempt": "2026-12-25T09:05:03.825511+00:00",
-      "fromDate": "2025-12-25",
+      "lastAttempt": "2026-12-26T08:40:14.435130+00:00",
+      "fromDate": "2025-12-26",
       "status": "ok",
-      "lastSuccess": "2026-12-25T09:05:03.825511+00:00",
+      "lastSuccess": "2026-12-26T08:40:14.435130+00:00",
       "toDate": "2026-09-30",
       "papers": [
         {
@@ -27385,9 +27391,9 @@
       ]
     },
     "ultrasound-prodrug": {
-      "lastAttempt": "2026-12-25T09:05:03.825511+00:00",
-      "fromDate": "2025-12-25",
-      "lastSuccess": "2026-12-25T09:05:03.825511+00:00",
+      "lastAttempt": "2026-12-26T08:40:14.435130+00:00",
+      "fromDate": "2025-12-26",
+      "lastSuccess": "2026-12-26T08:40:14.435130+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -28401,6 +28407,21 @@
             "application": [
               "therapeutics"
             ]
+          },
+          "figure": {
+            "url": "assets/publisher/4c1a02c7a1b1f0943d64856b2b0bf801.png",
+            "kind": "期刊目录图",
+            "provider": "publisher-rss",
+            "source": "https://pubs.acs.org/jmcmar/article/69/24/29688/5480124/Ultrasound-Controlled-Molecular-Prodrug-Enables",
+            "feedSource": "https://pubs.acs.org/rss/jmcmar/currentIssue.xml",
+            "doi": "10.1021/acs.jmedchem.6c02382",
+            "match": "exact-doi",
+            "evidence": "Publisher-designated RSS article image",
+            "caption": "出版社官方 RSS 为该 DOI 提供的期刊配图。",
+            "storage": "local",
+            "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/jmcmar/69/24/10.1021_acs.jmedchem.6c02382/1/jm6c02382_abs.png",
+            "sha256": "4c1a02c7a1b1f0943d64856b2b0bf801c567ff3b8564bcaeb03f42f1bf43f29e",
+            "checkedAt": "2026-12-25T09:23:56.601245+00:00"
           }
         },
         {
@@ -31084,7 +31105,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 18,
+          "citations": 19,
           "url": "https://doi.org/10.1021/acsnano.5c14557",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/acsnano.5c14557",
@@ -35045,6 +35066,85 @@
               "methodology",
               "application"
             ],
+            "application": [
+              "therapeutics"
+            ]
+          }
+        },
+        {
+          "id": "DOI:10.1016/j.biomaterials.2026.124890",
+          "doi": "10.1016/j.biomaterials.2026.124890",
+          "title": "Molecularly Engineered NIR-II Porphyrinic Sonosensitizer for Ultrasound-Triggered CO Release and Oxygen–ROS Self-Amplifying Sono-Immunotherapy",
+          "journal": "Biomaterials",
+          "abstract": "",
+          "authors": "Xiaoming Hu, Jinshuo Mi, Jingqi Lv, Zejing Chen, Fengwei Sun, Wen Ma, Zhen Yang",
+          "authorDetails": [
+            {
+              "firstName": "Xiaoming",
+              "lastName": "Hu",
+              "fullName": "Xiaoming Hu"
+            },
+            {
+              "firstName": "Jinshuo",
+              "lastName": "Mi",
+              "fullName": "Jinshuo Mi"
+            },
+            {
+              "firstName": "Jingqi",
+              "lastName": "Lv",
+              "fullName": "Jingqi Lv"
+            },
+            {
+              "firstName": "Zejing",
+              "lastName": "Chen",
+              "fullName": "Zejing Chen"
+            },
+            {
+              "firstName": "Fengwei",
+              "lastName": "Sun",
+              "fullName": "Fengwei Sun"
+            },
+            {
+              "firstName": "Wen",
+              "lastName": "Ma",
+              "fullName": "Wen Ma"
+            },
+            {
+              "firstName": "Zhen",
+              "lastName": "Yang",
+              "fullName": "Zhen Yang"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1016/j.biomaterials.2026.124890",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1016/j.biomaterials.2026.124890",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "ultrasound-prodrug"
+          ],
+          "publicationDate": "2026-12",
+          "datePrecision": "month",
+          "dateSource": "print",
+          "onlinePublicationDate": "",
+          "printPublicationDate": "2026-12",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "payload": [
+              "immuno",
+              "sonodynamic"
+            ],
+            "mechanism": [
+              "cavitation-ros"
+            ],
+            "nature": [],
             "application": [
               "therapeutics"
             ]

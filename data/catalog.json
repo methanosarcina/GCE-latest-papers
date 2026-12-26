@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-25T08:59:36.435291+00:00",
+  "updated": "2026-12-26T08:38:30.023794+00:00",
   "windowDays": 365,
-  "fromDate": "2025-12-25",
-  "toDate": "2026-12-25",
+  "fromDate": "2025-12-26",
+  "toDate": "2026-12-26",
   "topics": {
     "gce-core": {
       "papers": [
@@ -860,7 +860,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "access_restricted"
         },
         {
           "id": "MED:43204883",
@@ -1018,7 +1018,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:43183394",
@@ -1336,134 +1336,6 @@
             "sha256": "3982406b42da540db236da6e3aa04576b4ed2fd7a12d9d69495617937bea19f1",
             "checkedAt": "2026-12-15T22:18:18.695255+00:00"
           },
-          "publisherImageStatus": "host_deferred"
-        },
-        {
-          "id": "MED:43182891",
-          "title": "Visible Light-Mediated 1,2,5-Functionalization of Unactivated Alkenes via Cyano Migration and C(sp3)-H Functionalization.",
-          "year": "2026",
-          "journal": "Organic letters",
-          "abstract": "We report a practical and mild approach for unnatural amino acid synthesis and peptide assembly via visible light-mediated 1,2,5-functionalization of unactivated alkenes. The protocol involves cyano migration and C(sp3)-H functionalization of glycine derivatives with the simultaneous installation of a biologically important difluoromethylene group. This transformation is compatible with diverse functional groups in various amino acids. Mechanistic investigation revealed a redox catalytic system of organophotocatalysts and an amine base to achieve photoredox catalysis.",
-          "authors": "Liu S, Suo N, Cheng Y, Zong Y, Wang J, An G.",
-          "doi": "10.1021/acs.orglett.6c04648",
-          "pmcid": "",
-          "oa": false,
-          "citations": 0,
-          "license": "",
-          "url": "https://europepmc.org/article/MED/43182891",
-          "authorDetails": [
-            {
-              "fullName": "Liu S",
-              "lastName": "Liu",
-              "firstName": "Shuai",
-              "initials": "S",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "School of Chemistry and Materials Science, Heilongjiang University, Harbin150080, P. R. China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Suo N",
-              "lastName": "Suo",
-              "firstName": "Ni",
-              "initials": "N",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "School of Chemistry and Materials Science, Heilongjiang University, Harbin150080, P. R. China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Cheng Y",
-              "lastName": "Cheng",
-              "firstName": "Yaohang",
-              "initials": "Y",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "School of Chemistry and Materials, Guizhou Normal University, Guiyang550001, P. R. China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Zong Y",
-              "lastName": "Zong",
-              "firstName": "Yingxiao",
-              "initials": "Y",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Key Laboratory of Hexi Corridor Resources Utilization of Gansu, Hexi University, Zhangye734000, P. R. China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Wang J",
-              "lastName": "Wang",
-              "firstName": "Junke",
-              "initials": "J",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0000-0001-5258-0367"
-              },
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Key Laboratory of Hexi Corridor Resources Utilization of Gansu, Hexi University, Zhangye734000, P. R. China."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "An G",
-              "lastName": "An",
-              "firstName": "Guanghui",
-              "initials": "G",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0000-0002-3437-5834"
-              },
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "School of Chemistry and Materials Science, Heilongjiang University, Harbin150080, P. R. China."
-                  }
-                ]
-              }
-            }
-          ],
-          "publicationDate": "2026-12-14",
-          "datePrecision": "day",
-          "dateSource": "online",
-          "onlinePublicationDate": "2026-12-14",
-          "printPublicationDate": "2026-12",
-          "pubTypes": [
-            "Journal Article"
-          ],
-          "categories": {
-            "type": [
-              "research"
-            ],
-            "host": [
-              "unknown"
-            ],
-            "synthetase": [
-              "unknown"
-            ],
-            "nature": [],
-            "innovation": [],
-            "application": []
-          },
-          "topics": [
-            "gce-core"
-          ],
           "publisherImageStatus": "host_deferred"
         },
         {
@@ -2013,6 +1885,264 @@
             "nature": [
               "application"
             ],
+            "innovation": [],
+            "application": []
+          },
+          "topics": [
+            "gce-core"
+          ],
+          "publisherImageStatus": "host_deferred"
+        },
+        {
+          "id": "MED:43240035",
+          "title": "Orthogonal translation-rotation single-pixel imaging for robust reconstruction through strong scattering media.",
+          "year": "2027",
+          "journal": "Optics letters",
+          "abstract": "Dynamic scattering perturbs sequential single-pixel imaging (SPI), particularly under severe undersampling. We propose orthogonal translation-rotation SPI (OTR-SPI), combining CT-inspired spatial diversity with an orthogonality-constrained Walsh-Hadamard sensing bank. A measurement-dependent gain model characterizes perturbations of the effective sensing operator. Using complementary measurements and identical TV reconstruction, we compare OTR-SPI with Hadamard SPI in a stirred milk-water medium at 1000, 1500, and 2000 rpm. At 6.25% sampling, OTR-SPI improves PSNR by 1.5, 1.5, and 1.7 dB, respectively, for the experimental target. A separately acquired airplane target exhibits condition-dependent improvements. The results suggest that sensing-pattern design can improve low-sampling robustness without explicit temporal correction.",
+          "authors": "Zhu S, Xu X, Wang J, Yao R, Liu S, Qian K.",
+          "doi": "10.1364/ol.619874",
+          "pmcid": "",
+          "oa": false,
+          "citations": 0,
+          "license": "",
+          "url": "https://europepmc.org/article/MED/43240035",
+          "authorDetails": [
+            {
+              "fullName": "Zhu S",
+              "lastName": "Zhu",
+              "firstName": "Shupeng",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0005-4567-7562"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Information and Artificial Intelligence, Yunnan University of Finance and Economics, Kunming 650600, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Xu X",
+              "lastName": "Xu",
+              "firstName": "Xinggui",
+              "initials": "X",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Information and Artificial Intelligence, Yunnan University of Finance and Economics, Kunming 650600, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wang J",
+              "lastName": "Wang",
+              "firstName": "Junsong",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0007-2314-8744"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Information and Artificial Intelligence, Yunnan University of Finance and Economics, Kunming 650600, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Yao R",
+              "lastName": "Yao",
+              "firstName": "Ruihan",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Information and Artificial Intelligence, Yunnan University of Finance and Economics, Kunming 650600, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Liu S",
+              "lastName": "Liu",
+              "firstName": "Sen",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Logistics and Management Engineering, Yunnan University of Finance and Economics, Kunming 650221, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Qian K",
+              "lastName": "Qian",
+              "firstName": "Kun",
+              "initials": "K",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Information and Artificial Intelligence, Yunnan University of Finance and Economics, Kunming 650600, China."
+                  }
+                ]
+              }
+            }
+          ],
+          "publicationDate": "2026-12-01",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-01",
+          "printPublicationDate": "2027-01",
+          "pubTypes": [
+            "Letter"
+          ],
+          "categories": {
+            "type": [
+              "opinion"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": [
+              "imaging"
+            ]
+          },
+          "topics": [
+            "gce-core"
+          ],
+          "publisherImageStatus": "doi_not_verified"
+        },
+        {
+          "id": "MED:43182891",
+          "title": "Visible Light-Mediated 1,2,5-Functionalization of Unactivated Alkenes via Cyano Migration and C(sp3)-H Functionalization.",
+          "year": "2026",
+          "journal": "Organic letters",
+          "abstract": "We report a practical and mild approach for unnatural amino acid synthesis and peptide assembly via visible light-mediated 1,2,5-functionalization of unactivated alkenes. The protocol involves cyano migration and C(sp3)-H functionalization of glycine derivatives with the simultaneous installation of a biologically important difluoromethylene group. This transformation is compatible with diverse functional groups in various amino acids. Mechanistic investigation revealed a redox catalytic system of organophotocatalysts and an amine base to achieve photoredox catalysis.",
+          "authors": "Liu S, Suo N, Cheng Y, Zong Y, Wang J, An G.",
+          "doi": "10.1021/acs.orglett.6c04648",
+          "pmcid": "",
+          "oa": false,
+          "citations": 0,
+          "license": "",
+          "url": "https://europepmc.org/article/MED/43182891",
+          "authorDetails": [
+            {
+              "fullName": "Liu S",
+              "lastName": "Liu",
+              "firstName": "Shuai",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Chemistry and Materials Science, Heilongjiang University, Harbin150080, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Suo N",
+              "lastName": "Suo",
+              "firstName": "Ni",
+              "initials": "N",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Chemistry and Materials Science, Heilongjiang University, Harbin150080, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cheng Y",
+              "lastName": "Cheng",
+              "firstName": "Yaohang",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Chemistry and Materials, Guizhou Normal University, Guiyang550001, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zong Y",
+              "lastName": "Zong",
+              "firstName": "Yingxiao",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Key Laboratory of Hexi Corridor Resources Utilization of Gansu, Hexi University, Zhangye734000, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wang J",
+              "lastName": "Wang",
+              "firstName": "Junke",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5258-0367"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Key Laboratory of Hexi Corridor Resources Utilization of Gansu, Hexi University, Zhangye734000, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "An G",
+              "lastName": "An",
+              "firstName": "Guanghui",
+              "initials": "G",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3437-5834"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Chemistry and Materials Science, Heilongjiang University, Harbin150080, P. R. China."
+                  }
+                ]
+              }
+            }
+          ],
+          "publicationDate": "2026-12",
+          "datePrecision": "month",
+          "dateSource": "print",
+          "onlinePublicationDate": "",
+          "printPublicationDate": "2026-12",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
             "innovation": [],
             "application": []
           },
@@ -38529,7 +38659,7 @@
             "innovation": [],
             "application": []
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.1055/a-2954-4257",
@@ -38571,7 +38701,7 @@
             "innovation": [],
             "application": []
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.1002/ange.1857480",
@@ -39167,7 +39297,7 @@
             "innovation": [],
             "application": []
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.1002/ejoc.70826",
@@ -42058,7 +42188,7 @@
             "innovation": [],
             "application": []
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.1016/j.crbiot.2026.100390",
@@ -43572,7 +43702,7 @@
             "innovation": [],
             "application": []
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.1055/a-2914-9647",
@@ -43614,7 +43744,7 @@
             "innovation": [],
             "application": []
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.1055/a-2917-1082",
@@ -43658,7 +43788,7 @@
             "innovation": [],
             "application": []
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.1039/d6ma01011c",
@@ -44402,7 +44532,7 @@
             "innovation": [],
             "application": []
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.1021/jacs.6c22193",
@@ -44740,13 +44870,13 @@
           "publisherImageStatus": "no_graphic_detected"
         }
       ],
-      "total": 265,
+      "total": 266,
       "cursor": null,
-      "query": "TITLE_ABS:(\"genetic code expansion\" OR \"non-canonical amino acid\" OR \"noncanonical amino acid\" OR \"unnatural amino acid\" OR \"amber suppression\" OR \"orthogonal translation\" OR \"orthogonal aminoacyl-tRNA synthetase\" OR \"orthogonal tRNA synthetase\") AND FIRST_PDATE:[2025-12-25 TO 2026-12-25]",
+      "query": "TITLE_ABS:(\"genetic code expansion\" OR \"non-canonical amino acid\" OR \"noncanonical amino acid\" OR \"unnatural amino acid\" OR \"amber suppression\" OR \"orthogonal translation\" OR \"orthogonal aminoacyl-tRNA synthetase\" OR \"orthogonal tRNA synthetase\") AND FIRST_PDATE:[2025-12-26 TO 2026-12-26]",
       "complete": true,
-      "updated": "2026-12-25T08:59:36.435291+00:00",
+      "updated": "2026-12-26T08:38:30.023794+00:00",
       "crossrefCount": 108,
-      "crossrefUpdated": "2026-12-25T09:05:03.825511+00:00",
+      "crossrefUpdated": "2026-12-26T08:40:14.435130+00:00",
       "imageCount": 128
     },
     "directed-evolution": {
@@ -45107,7 +45237,7 @@
               "authorAffiliationDetailsList": {
                 "authorAffiliation": [
                   {
-                    "affiliation": "College of Pharmaceutical Sciences, Zhejiang University of Technology, Hangzhou, Zhejiang 310032, PR China; Structural Biology, The Rosalind Franklin Institute, Harwell Science & Innovation Campus, Didcot, OX11 0QS, United Kingdom; Department of Zoology (Biochemistry), Faculty of Life Sciences, University of Okara, Okara, Pakistan; School of Biological Sciences, University of the Punjab, Quaid-e-Azam Campus, Lahore, P.O. 54590, Pakistan; Centre of Excellence in Molecular Biology, University of the Punjab, Lahore, Pakistan, 53700. Electronic address: mohsinshad39@gmail.com."
+                    "affiliation": "College of Pharmaceutical Sciences, Zhejiang University of Technology, Hangzhou, Zhejiang, 310032, PR China; Structural Biology, The Rosalind Franklin Institute, Harwell Science & Innovation Campus, Didcot, OX11 0QS, United Kingdom; Department of Biochemistry, Faculty of Life Sciences, University of Okara, Okara, Pakistan; School of Biological Sciences, University of the Punjab, Quaid-e-Azam Campus, P.O. 54590, Lahore, Pakistan; Centre of Excellence in Molecular Biology, University of the Punjab, Lahore, 53700, Pakistan. Electronic address: mohsinshad39@gmail.com."
                   }
                 ]
               }
@@ -45120,7 +45250,7 @@
               "authorAffiliationDetailsList": {
                 "authorAffiliation": [
                   {
-                    "affiliation": "Centre of Excellence in Molecular Biology, University of the Punjab, Lahore, Pakistan, 53700; Department of Bioinformatics, Faculty of Life Sciences, University of Okara, Okara, Pakistan."
+                    "affiliation": "Centre of Excellence in Molecular Biology, University of the Punjab, Lahore, 53700, Pakistan; Department of Bioinformatics, Faculty of Life Sciences, University of Okara, Okara, Pakistan."
                   }
                 ]
               }
@@ -45139,10 +45269,10 @@
               }
             }
           ],
-          "publicationDate": "2026-12-15",
+          "publicationDate": "2026-12-16",
           "datePrecision": "day",
           "dateSource": "online",
-          "onlinePublicationDate": "2026-12-15",
+          "onlinePublicationDate": "2026-12-16",
           "printPublicationDate": "2026-12",
           "pubTypes": [
             "Review",
@@ -45814,190 +45944,6 @@
           "publisherImageStatus": "host_deferred"
         },
         {
-          "id": "MED:43156126",
-          "title": "HiCaRI: A Bright and Photostable mStayGold-Based Calcium Ion Indicator.",
-          "year": "2026",
-          "journal": "ACS sensors",
-          "abstract": "Genetically encoded calcium ion (Ca2+) indicators (GECIs) enable the visualization of Ca2+ dynamics in living systems but often suffer from limited photostability and brightness during prolonged imaging. To address this limitation, we sought to develop a photostable GECI using the exceptionally bright and photostable monomeric variant of StayGold (mStayGold(J)). Using systematic insertion-site screening and directed evolution, we first generated an insertion-tolerant monomeric StayGold variant, i-mSG v.1.0. We then introduced the Ca2+-binding protein comprising CaM and a peptide and performed iterative protein engineering to optimize chromophore maturation, brightness, Ca2+-dependent fluorescence response, and affinity. The final variant, designated HiCaRI (Highly intensiometric Ca2+ Responsive Indicator), exhibited a large inverse fluorescence response (ΔF/Fmin = -30) with an apparent Ca2+ dissociation constant of 155 nM. HiCaRI retains high brightness and improved photostability relative to previously reported GFP-based GECIs. In cultured neurons, the optimized variant consistently showed transient changes in Ca2+ concentration associated with spontaneous neuronal activity. These results establish mStayGold as a viable scaffold for engineering bright, photostable GECIs and demonstrate the potential of HiCaRI for prolonged monitoring of neuronal Ca2+ dynamics.",
-          "authors": "Miyazaki I, Iwasaki K, Tsao KK, Terai T, Takahashi-Yamashiro K, Okada Y, Campbell RE.",
-          "doi": "10.1021/acssensors.6c04053",
-          "pmcid": "",
-          "oa": false,
-          "citations": 0,
-          "license": "",
-          "url": "https://europepmc.org/article/MED/43156126",
-          "authorDetails": [
-            {
-              "fullName": "Miyazaki I",
-              "lastName": "Miyazaki",
-              "firstName": "Ikumi",
-              "initials": "I",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0009-0007-6689-2493"
-              },
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Chemistry, Graduate School of Science, The University of Tokyo, Bunkyo-ku, Tokyo113-0033, Japan."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Iwasaki K",
-              "lastName": "Iwasaki",
-              "firstName": "Kanako",
-              "initials": "K",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0009-0005-5034-827X"
-              },
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Cell Biology, Graduate School of Medicine, The University of Tokyo, Bunkyo-ku, Tokyo113-0033, Japan."
-                  },
-                  {
-                    "affiliation": "Laboratory for Cell Polarity Regulation, RIKEN Center for Biosystems Dynamics Research, Kobe650-0047, Japan."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Tsao KK",
-              "lastName": "Tsao",
-              "firstName": "Kelvin K",
-              "initials": "KK",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Chemistry, Graduate School of Science, The University of Tokyo, Bunkyo-ku, Tokyo113-0033, Japan."
-                  },
-                  {
-                    "affiliation": "Global Standard Science Education Division, Graduate School of Science, The University of Tokyo, Bunkyo-ku, Tokyo113-0033, Japan."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Terai T",
-              "lastName": "Terai",
-              "firstName": "Takuya",
-              "initials": "T",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0000-0002-3425-3589"
-              },
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Chemistry, Graduate School of Science, The University of Tokyo, Bunkyo-ku, Tokyo113-0033, Japan."
-                  },
-                  {
-                    "affiliation": "Core Research for Evolutional Science and Technology (CREST), Japan Science and Technology Agency (JST), Chiyoda-ku, Tokyo102-0076, Japan."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Takahashi-Yamashiro K",
-              "lastName": "Takahashi-Yamashiro",
-              "firstName": "Kei",
-              "initials": "K",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0000-0002-7925-6636"
-              },
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Chemistry, Graduate School of Science, The University of Tokyo, Bunkyo-ku, Tokyo113-0033, Japan."
-                  },
-                  {
-                    "affiliation": "Core Research for Evolutional Science and Technology (CREST), Japan Science and Technology Agency (JST), Chiyoda-ku, Tokyo102-0076, Japan."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Okada Y",
-              "lastName": "Okada",
-              "firstName": "Yasushi",
-              "initials": "Y",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0000-0003-2601-3689"
-              },
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Cell Biology, Graduate School of Medicine, The University of Tokyo, Bunkyo-ku, Tokyo113-0033, Japan."
-                  },
-                  {
-                    "affiliation": "Laboratory for Cell Polarity Regulation, RIKEN Center for Biosystems Dynamics Research, Kobe650-0047, Japan."
-                  },
-                  {
-                    "affiliation": "Department of Physics and Universal Biology Institute, Graduate School of Science, The University of Tokyo, Bunkyo-ku, Tokyo113-0033, Japan."
-                  },
-                  {
-                    "affiliation": "International Research Center for Neurointelligence (WPI-IRCN), Institutes for Advanced Study, The University of Tokyo, Bunkyo-ku, Tokyo113-0033, Japan."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Campbell RE",
-              "lastName": "Campbell",
-              "firstName": "Robert E",
-              "initials": "RE",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0000-0003-0604-092X"
-              },
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Chemistry, Graduate School of Science, The University of Tokyo, Bunkyo-ku, Tokyo113-0033, Japan."
-                  },
-                  {
-                    "affiliation": "Core Research for Evolutional Science and Technology (CREST), Japan Science and Technology Agency (JST), Chiyoda-ku, Tokyo102-0076, Japan."
-                  },
-                  {
-                    "affiliation": "CERVO, Brain Research Center and Department of Biochemistry, Microbiology, and Bioinformatics, Université Laval, Québec, QuébecG1J 2G3, Canada."
-                  }
-                ]
-              }
-            }
-          ],
-          "publicationDate": "2026-12-09",
-          "datePrecision": "day",
-          "dateSource": "online",
-          "onlinePublicationDate": "2026-12-09",
-          "printPublicationDate": "2026-12",
-          "pubTypes": [
-            "Journal Article"
-          ],
-          "categories": {
-            "type": [
-              "research"
-            ],
-            "host": [
-              "unknown"
-            ],
-            "evolution-method": [],
-            "nature": [],
-            "innovation-de": [],
-            "application": [
-              "imaging"
-            ]
-          },
-          "topics": [
-            "directed-evolution"
-          ],
-          "publisherImageStatus": "host_deferred"
-        },
-        {
           "id": "MED:43159786",
           "title": "Development of anti-cadmium antibodies using structurally distinct bifunctional chelators: computational chemistry-assisted structural analysis and specific recognition mechanism.",
           "year": "2026",
@@ -46500,6 +46446,205 @@
             "directed-evolution"
           ],
           "publisherImageStatus": "host_deferred"
+        },
+        {
+          "id": "MED:43156126",
+          "title": "HiCaRI: A Bright and Photostable mStayGold-Based Calcium Ion Indicator.",
+          "year": "2026",
+          "journal": "ACS sensors",
+          "abstract": "Genetically encoded calcium ion (Ca2+) indicators (GECIs) enable the visualization of Ca2+ dynamics in living systems but often suffer from limited photostability and brightness during prolonged imaging. To address this limitation, we sought to develop a photostable GECI using the exceptionally bright and photostable monomeric variant of StayGold (mStayGold(J)). Using systematic insertion-site screening and directed evolution, we first generated an insertion-tolerant monomeric StayGold variant, i-mSG v.1.0. We then introduced the Ca2+-binding protein comprising CaM and a peptide and performed iterative protein engineering to optimize chromophore maturation, brightness, Ca2+-dependent fluorescence response, and affinity. The final variant, designated HiCaRI (Highly intensiometric Ca2+ Responsive Indicator), exhibited a large inverse fluorescence response (ΔF/Fmin = -30) with an apparent Ca2+ dissociation constant of 155 nM. HiCaRI retains high brightness and improved photostability relative to previously reported GFP-based GECIs. In cultured neurons, the optimized variant consistently showed transient changes in Ca2+ concentration associated with spontaneous neuronal activity. These results establish mStayGold as a viable scaffold for engineering bright, photostable GECIs and demonstrate the potential of HiCaRI for prolonged monitoring of neuronal Ca2+ dynamics.",
+          "authors": "Miyazaki I, Iwasaki K, Tsao KK, Terai T, Takahashi-Yamashiro K, Okada Y, Campbell RE.",
+          "doi": "10.1021/acssensors.6c04053",
+          "pmcid": "",
+          "oa": false,
+          "citations": 0,
+          "license": "cc by-nc-nd",
+          "url": "https://europepmc.org/article/MED/43156126",
+          "authorDetails": [
+            {
+              "fullName": "Miyazaki I",
+              "lastName": "Miyazaki",
+              "firstName": "Ikumi",
+              "initials": "I",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0007-6689-2493"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Chemistry, Graduate School of Science, The University of Tokyo, Bunkyo-ku, Tokyo113-0033, Japan."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Iwasaki K",
+              "lastName": "Iwasaki",
+              "firstName": "Kanako",
+              "initials": "K",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0005-5034-827X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cell Biology, Graduate School of Medicine, The University of Tokyo, Bunkyo-ku, Tokyo113-0033, Japan."
+                  },
+                  {
+                    "affiliation": "Laboratory for Cell Polarity Regulation, RIKEN Center for Biosystems Dynamics Research, Kobe650-0047, Japan."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tsao KK",
+              "lastName": "Tsao",
+              "firstName": "Kelvin K",
+              "initials": "KK",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Chemistry, Graduate School of Science, The University of Tokyo, Bunkyo-ku, Tokyo113-0033, Japan."
+                  },
+                  {
+                    "affiliation": "Global Standard Science Education Division, Graduate School of Science, The University of Tokyo, Bunkyo-ku, Tokyo113-0033, Japan."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Terai T",
+              "lastName": "Terai",
+              "firstName": "Takuya",
+              "initials": "T",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3425-3589"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Chemistry, Graduate School of Science, The University of Tokyo, Bunkyo-ku, Tokyo113-0033, Japan."
+                  },
+                  {
+                    "affiliation": "Core Research for Evolutional Science and Technology (CREST), Japan Science and Technology Agency (JST), Chiyoda-ku, Tokyo102-0076, Japan."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Takahashi-Yamashiro K",
+              "lastName": "Takahashi-Yamashiro",
+              "firstName": "Kei",
+              "initials": "K",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7925-6636"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Chemistry, Graduate School of Science, The University of Tokyo, Bunkyo-ku, Tokyo113-0033, Japan."
+                  },
+                  {
+                    "affiliation": "Core Research for Evolutional Science and Technology (CREST), Japan Science and Technology Agency (JST), Chiyoda-ku, Tokyo102-0076, Japan."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Okada Y",
+              "lastName": "Okada",
+              "firstName": "Yasushi",
+              "initials": "Y",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2601-3689"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cell Biology, Graduate School of Medicine, The University of Tokyo, Bunkyo-ku, Tokyo113-0033, Japan."
+                  },
+                  {
+                    "affiliation": "Laboratory for Cell Polarity Regulation, RIKEN Center for Biosystems Dynamics Research, Kobe650-0047, Japan."
+                  },
+                  {
+                    "affiliation": "Department of Physics and Universal Biology Institute, Graduate School of Science, The University of Tokyo, Bunkyo-ku, Tokyo113-0033, Japan."
+                  },
+                  {
+                    "affiliation": "International Research Center for Neurointelligence (WPI-IRCN), Institutes for Advanced Study, The University of Tokyo, Bunkyo-ku, Tokyo113-0033, Japan."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Campbell RE",
+              "lastName": "Campbell",
+              "firstName": "Robert E",
+              "initials": "RE",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-0604-092X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Chemistry, Graduate School of Science, The University of Tokyo, Bunkyo-ku, Tokyo113-0033, Japan."
+                  },
+                  {
+                    "affiliation": "Core Research for Evolutional Science and Technology (CREST), Japan Science and Technology Agency (JST), Chiyoda-ku, Tokyo102-0076, Japan."
+                  },
+                  {
+                    "affiliation": "CERVO, Brain Research Center and Department of Biochemistry, Microbiology, and Bioinformatics, Université Laval, Québec, QuébecG1J 2G3, Canada."
+                  }
+                ]
+              }
+            }
+          ],
+          "publicationDate": "2026-12",
+          "datePrecision": "month",
+          "dateSource": "print",
+          "onlinePublicationDate": "",
+          "printPublicationDate": "2026-12",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "evolution-method": [],
+            "nature": [],
+            "innovation-de": [],
+            "application": [
+              "imaging"
+            ]
+          },
+          "topics": [
+            "directed-evolution"
+          ],
+          "publisherImageStatus": "host_deferred",
+          "figure": {
+            "url": "assets/publisher/bbf8cc4900db2e07145d23d9cc3d5805.png",
+            "kind": "期刊目录图",
+            "provider": "publisher-rss",
+            "source": "https://pubs.acs.org/ascefj/article/11/12/12207/5483755/HiCaRI-A-Bright-and-Photostable-mStayGold-Based",
+            "feedSource": "https://pubs.acs.org/rss/ascefj/currentIssue.xml",
+            "doi": "10.1021/acssensors.6c04053",
+            "match": "exact-doi",
+            "evidence": "Publisher-designated RSS article image",
+            "caption": "出版社官方 RSS 为该 DOI 提供的期刊配图。",
+            "storage": "local",
+            "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/ascefj/11/12/10.1021_acssensors.6c04053/2/se-2026-04053u_0005.png",
+            "sha256": "bbf8cc4900db2e07145d23d9cc3d5805a77f6c09bf21c4b743d553e7efa7f516",
+            "checkedAt": "2026-12-26T09:06:16.826108+00:00"
+          }
         },
         {
           "id": "MED:43134062",
@@ -79553,7 +79698,12 @@
           "topics": [
             "directed-evolution"
           ],
-          "figure": null,
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5c72/13256232/a711b3d4ef0c/bbag279f1.jpg",
+            "kind": "正文插图",
+            "caption": "Figure 1 Guiding protein evolution with prior information. (a) The objective of protein evolution is to identify high-fitness mutants. Using statistical optimization as an analogy, the ultimate goal is to find the global optimum, while the strategy (or model) employed determines the local optimum attainable. More accurate prior information can significantly enhance the efficiency of discovering high-fitness mutants. Compared to random-based methods such as error-prone PCR (left), approaches that leverage PLM logits to infer amino acid substitution probabilities provide substantially richer prior evolutionary information (Middle). For personalized evolutionary objectives, we further propose that introducing additional targeted prior information (right) could lead to even greater efficiency. (b) PLM-only methods utilize the common evolutionary plausibility of proteins as prior information. However, for specific protein engineering tasks, there exist additional, more personalized requirements. The multiple classification datasets used to train the DPF incorporate diverse evolutionary information for various properties. We hypothesize that DPF can learn a portion of this personalized p",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256232/"
+          },
           "publisherImageStatus": "host_deferred"
         },
         {
@@ -80123,7 +80273,7 @@
           "doi": "10.3390/foods15091555",
           "pmcid": "PMC13163881",
           "oa": true,
-          "citations": 3,
+          "citations": 5,
           "license": "cc by",
           "url": "https://europepmc.org/article/MED/42121498",
           "authorDetails": [
@@ -99353,7 +99503,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 1,
+          "citations": 2,
           "url": "https://doi.org/10.1016/j.bioflm.2026.100345",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1016/j.bioflm.2026.100345",
@@ -100857,7 +101007,7 @@
             "innovation-de": [],
             "application": []
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "http_error"
         },
         {
           "id": "DOI:10.1021/acsappcat.6c00123",
@@ -101072,12 +101222,12 @@
       ],
       "total": 374,
       "cursor": null,
-      "query": "TITLE_ABS:\"directed evolution\" AND TITLE_ABS:(protein OR enzyme) AND FIRST_PDATE:[2025-12-25 TO 2026-12-25]",
+      "query": "TITLE_ABS:\"directed evolution\" AND TITLE_ABS:(protein OR enzyme) AND FIRST_PDATE:[2025-12-26 TO 2026-12-26]",
       "complete": true,
-      "updated": "2026-12-25T08:59:36.435291+00:00",
+      "updated": "2026-12-26T08:38:30.023794+00:00",
       "crossrefCount": 46,
-      "crossrefUpdated": "2026-12-25T09:05:03.825511+00:00",
-      "imageCount": 118
+      "crossrefUpdated": "2026-12-26T08:40:14.435130+00:00",
+      "imageCount": 120
     },
     "enzyme-engineering": {
       "papers": [
@@ -129245,15 +129395,320 @@
       ],
       "total": 193,
       "cursor": null,
-      "query": "TITLE_ABS:\"enzyme engineering\" AND TITLE_ABS:(\"amino acid\" OR protein) AND FIRST_PDATE:[2025-12-25 TO 2026-12-25]",
+      "query": "TITLE_ABS:\"enzyme engineering\" AND TITLE_ABS:(\"amino acid\" OR protein) AND FIRST_PDATE:[2025-12-26 TO 2026-12-26]",
       "complete": true,
-      "updated": "2026-12-25T08:59:36.435291+00:00",
+      "updated": "2026-12-26T08:38:30.023794+00:00",
       "crossrefCount": 24,
-      "crossrefUpdated": "2026-12-25T09:05:03.825511+00:00",
+      "crossrefUpdated": "2026-12-26T08:40:14.435130+00:00",
       "imageCount": 55
     },
     "ultrasound-prodrug": {
       "papers": [
+        {
+          "id": "MED:43241256",
+          "title": "Ultrasound-Programmed Cyanine Polymeric Nanomodulators for Deep Tumor Penetration and Immunometabolic Therapy.",
+          "year": "2026",
+          "journal": "Advanced materials (Deerfield Beach, Fla.)",
+          "abstract": "Sonodynamic therapy (SDT) has emerged as a promising tumor immunotherapeutic strategy, in which ultrasound-triggered reactive oxygen species (ROS) generation induces immunogenic cell death and initiates antitumor immune responses. However, its therapeutic efficacy remains limited by insufficient intratumoral penetration of nanomedicines and immunometabolic suppression within solid tumors. Herein, we develop a zwitterionic cyanine polymeric nanomodulator (PlGTau) featuring a spatiotemporally programmed sequential charge-conversion and amplification mechanism for deep tumor sono-immunotherapy. Within the tumor microenvironment, aminopeptidase N-mediated cleavage converts PlGTau from zwitterionic to cationic, enhancing tumor retention. Upon ultrasound activation, cyanine-taurine conjugates generate ROS to trigger immunogenic cell death and promote linker cleavage for on-demand taurine release. Taurine release is accompanied by charge amplification and nanostructure destabilization, facilitating deep tumor penetration, while the released taurine supports immune responses associated with reduced CD8+ T-cell exhaustion features. Consequently, PlGTau achieves potent antitumor efficacy in subcutaneous tumors and orthotopic colorectal cancer models. This work establishes a spatiotemporally programmed nanomodulation strategy that integrates deep tumor penetration, sonodynamic immune activation, and metabolic immune regulation to overcome transport and immunometabolic barriers in solid tumors.",
+          "authors": "He M, Cao Y, Qiao Y, Li Q, Han Y, Wang L, Xie J, Fan J, Peng X, Sun W.",
+          "doi": "10.1002/adma.76249",
+          "pmcid": "",
+          "oa": false,
+          "citations": 0,
+          "license": "",
+          "url": "https://europepmc.org/article/MED/43241256",
+          "authorDetails": [
+            {
+              "fullName": "He M",
+              "lastName": "He",
+              "firstName": "Maomao",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2885-7746"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Fine Chemicals, Frontiers Science Center For Smart Materials Oriented Chemical Engineering, Dalian University of Technology, Dalian, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cao Y",
+              "lastName": "Cao",
+              "firstName": "Yanbing",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Fine Chemicals, Frontiers Science Center For Smart Materials Oriented Chemical Engineering, Dalian University of Technology, Dalian, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Qiao Y",
+              "lastName": "Qiao",
+              "firstName": "Yongchang",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Fine Chemicals, Frontiers Science Center For Smart Materials Oriented Chemical Engineering, Dalian University of Technology, Dalian, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li Q",
+              "lastName": "Li",
+              "firstName": "Qiushi",
+              "initials": "Q",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Fine Chemicals, Frontiers Science Center For Smart Materials Oriented Chemical Engineering, Dalian University of Technology, Dalian, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Han Y",
+              "lastName": "Han",
+              "firstName": "Yunjiao",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Fine Chemicals, Frontiers Science Center For Smart Materials Oriented Chemical Engineering, Dalian University of Technology, Dalian, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wang L",
+              "lastName": "Wang",
+              "firstName": "Lei",
+              "initials": "L",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6915-2713"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Fine Chemicals, Frontiers Science Center For Smart Materials Oriented Chemical Engineering, Dalian University of Technology, Dalian, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Xie J",
+              "lastName": "Xie",
+              "firstName": "Jing",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9394-8110"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "College of Polymer Science and Engineering, Sichuan University, Chengdu, Sichuan, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Fan J",
+              "lastName": "Fan",
+              "firstName": "Jiangli",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4962-5186"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Fine Chemicals, Frontiers Science Center For Smart Materials Oriented Chemical Engineering, Dalian University of Technology, Dalian, China."
+                  },
+                  {
+                    "affiliation": "Ningbo Institute of Dalian University of Technology, Ningbo, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Peng X",
+              "lastName": "Peng",
+              "firstName": "Xiaojun",
+              "initials": "X",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8806-322X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Fine Chemicals, Frontiers Science Center For Smart Materials Oriented Chemical Engineering, Dalian University of Technology, Dalian, China."
+                  },
+                  {
+                    "affiliation": "Ningbo Institute of Dalian University of Technology, Ningbo, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sun W",
+              "lastName": "Sun",
+              "firstName": "Wen",
+              "initials": "W",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4316-5350"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Fine Chemicals, Frontiers Science Center For Smart Materials Oriented Chemical Engineering, Dalian University of Technology, Dalian, China."
+                  },
+                  {
+                    "affiliation": "Ningbo Institute of Dalian University of Technology, Ningbo, China."
+                  }
+                ]
+              }
+            }
+          ],
+          "publicationDate": "2026-12-24",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-24",
+          "printPublicationDate": "2026-12",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "payload": [
+              "immuno",
+              "sonodynamic"
+            ],
+            "mechanism": [
+              "cavitation-ros"
+            ],
+            "nature": [
+              "application"
+            ],
+            "application": [
+              "therapeutics"
+            ]
+          },
+          "topics": [
+            "ultrasound-prodrug"
+          ],
+          "publisherImageStatus": "host_deferred"
+        },
+        {
+          "id": "MED:43240393",
+          "title": "Stability of holmium microspheres during ultrasound-triggered microbubble destruction: Implications for transarterial radioembolization.",
+          "year": "2026",
+          "journal": "Ultrasonics",
+          "abstract": "Objectives Transarterial radioembolization (TARE) is an established locoregional treatment for liver malignancies, but treatment efficacy remains limited in some patients. Ultrasound-triggered microbubble destruction (UTMD) is a potential radiosensitization strategy to enhance the therapeutic effects of TARE. However, the potential destruction of microspheres by cavitation-induced mechanical forces remains an open question which hinders the combination with ultrasound. Therefore, this study evaluated the structural and chemical stability of organic holmium poly-(L-lactic acid) microspheres (Ho-PLLA-MS) and inorganic holmium hydroxide microspheres (Ho-(OH)3-MS) following UTMD. Methods Non-irradiated and gamma-irradiated microspheres were exposed to continuous infusion and destruction of SonoVue® microbubbles for 5, 15, or 30 UTMD cycles (9L4 transducer, 4 MHz, mechanical index (MI) 1.5) using an in vitro setup. Structural stability was assessed by light microscopy and coulter counter based particle size distribution analysis. Chemical stability was assessed by quantifying holmium and acetylacetone release. Results Both microsphere formulations demonstrated high structural stability following UTMD, with no evidence of widespread morphological damage or bulk fragmentation. Approximately ≥ 95% of Ho-PLLA-MS and ≥ 98% of Ho-(OH)3-MS remained morphologically intact across all groups. The debris generation (particles below 20 µm) increased with the number of UTMD cycles for non-irradiated Ho-PLLA-MS and gamma-irradiated Ho-PLLA-MS from 23.4% to 44.8% and 21.7% to 31.0%, respectively. The volume fraction of the generated debris was remarkably low: particles  Conclusion Ho-PLLA-MS and Ho-(OH)3-MS resist exposure to repeated UTMD remarkably well. These findings support further investigation of ultrasound-triggered microbubble destruction as a potential adjunct to transarterial radioembolization.",
+          "authors": "Ubbink SGA, Boswinkel M, Groot Jebbink E, Nijsen JFW.",
+          "doi": "10.1016/j.ultras.2026.108423",
+          "pmcid": "",
+          "oa": false,
+          "citations": 0,
+          "license": "",
+          "url": "https://europepmc.org/article/MED/43240393",
+          "authorDetails": [
+            {
+              "fullName": "Ubbink SGA",
+              "lastName": "Ubbink",
+              "firstName": "Shannen Gerarda Agnieta",
+              "initials": "SGA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Multi-Modality Medical Imaging Group, TechMed Centre, University of Twente, Enschede, the Netherlands; Department of Medical Imaging, Radboud Institute for Health Sciences, Radboud University Medical Center, Nijmegen, the Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Boswinkel M",
+              "lastName": "Boswinkel",
+              "firstName": "Milou",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medical Imaging, Radboud Institute for Health Sciences, Radboud University Medical Center, Nijmegen, the Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Groot Jebbink E",
+              "lastName": "Groot Jebbink",
+              "firstName": "Erik",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Multi-Modality Medical Imaging Group, TechMed Centre, University of Twente, Enschede, the Netherlands. Electronic address: e.grootjebbink@utwente.nl."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Nijsen JFW",
+              "lastName": "Nijsen",
+              "firstName": "Johannes Frank Wilhelmus",
+              "initials": "JFW",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medical Imaging, Radboud Institute for Health Sciences, Radboud University Medical Center, Nijmegen, the Netherlands."
+                  }
+                ]
+              }
+            }
+          ],
+          "publicationDate": "2026-12-22",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-22",
+          "printPublicationDate": "2026-12",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "payload": [],
+            "mechanism": [
+              "nanocarrier",
+              "cavitation-ros"
+            ],
+            "nature": [
+              "application"
+            ],
+            "application": [
+              "therapeutics"
+            ]
+          },
+          "topics": [
+            "ultrasound-prodrug"
+          ],
+          "publisherImageStatus": "host_deferred"
+        },
         {
           "id": "MED:43216152",
           "title": "Cork-Shell Microcapsules with Porous Silica Corks Enabling Both Sustained and Pulsatile Ultrasound-Triggered Insulin Delivery.",
@@ -129892,7 +130347,6 @@
           "topics": [
             "ultrasound-prodrug"
           ],
-          "publisherImageStatus": "host_deferred",
           "figure": {
             "url": "assets/publisher/4c1a02c7a1b1f0943d64856b2b0bf801.png",
             "kind": "期刊目录图",
@@ -129907,7 +130361,8 @@
             "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/jmcmar/69/24/10.1021_acs.jmedchem.6c02382/1/jm6c02382_abs.png",
             "sha256": "4c1a02c7a1b1f0943d64856b2b0bf801c567ff3b8564bcaeb03f42f1bf43f29e",
             "checkedAt": "2026-12-25T09:23:56.601245+00:00"
-          }
+          },
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42965528",
@@ -147000,7 +147455,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 18,
+          "citations": 19,
           "url": "https://doi.org/10.1021/acsnano.5c14557",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/acsnano.5c14557",
@@ -149255,66 +149710,6 @@
           "publisherImageStatus": "host_deferred"
         },
         {
-          "id": "DOI:10.1016/j.ultras.2026.108423",
-          "doi": "10.1016/j.ultras.2026.108423",
-          "title": "Stability of holmium microspheres during ultrasound-triggered microbubble destruction: Implications for transarterial radioembolization",
-          "journal": "Ultrasonics",
-          "abstract": "",
-          "authors": "Shannen Gerarda Agnieta Ubbink, Milou Boswinkel, Erik Groot Jebbink, Johannes Frank Wilhelmus Nijsen",
-          "authorDetails": [
-            {
-              "firstName": "Shannen Gerarda Agnieta",
-              "lastName": "Ubbink",
-              "fullName": "Shannen Gerarda Agnieta Ubbink"
-            },
-            {
-              "firstName": "Milou",
-              "lastName": "Boswinkel",
-              "fullName": "Milou Boswinkel"
-            },
-            {
-              "firstName": "Erik",
-              "lastName": "Groot Jebbink",
-              "fullName": "Erik Groot Jebbink"
-            },
-            {
-              "firstName": "Johannes Frank Wilhelmus",
-              "lastName": "Nijsen",
-              "fullName": "Johannes Frank Wilhelmus Nijsen"
-            }
-          ],
-          "year": "2027",
-          "oa": false,
-          "pmcid": "",
-          "license": "",
-          "citations": 0,
-          "url": "https://doi.org/10.1016/j.ultras.2026.108423",
-          "metadataSource": "crossref",
-          "metadataURL": "https://api.crossref.org/works/10.1016/j.ultras.2026.108423",
-          "source": "Crossref",
-          "type": "journal-article",
-          "topics": [
-            "ultrasound-prodrug"
-          ],
-          "publicationDate": "2027-05",
-          "datePrecision": "month",
-          "dateSource": "print",
-          "onlinePublicationDate": "",
-          "printPublicationDate": "2027-05",
-          "categories": {
-            "type": [
-              "research"
-            ],
-            "payload": [],
-            "mechanism": [
-              "nanocarrier"
-            ],
-            "nature": [],
-            "application": []
-          },
-          "publisherImageStatus": "host_deferred"
-        },
-        {
           "id": "DOI:10.1021/acsnanomed.6c00298",
           "doi": "10.1021/acsnanomed.6c00298",
           "title": "Macrophage-Packaged Phase-Change Nanoparticles Enable Low-Pressure Ultrasound Activation and Image-Guided Drug Delivery to Brain Tumors",
@@ -149425,20 +149820,100 @@
             "sha256": "8f4155d4ee12df740c43384fd8043dbf5c151157b31a987e67f0dba598810fdf",
             "checkedAt": "2026-12-23T09:11:09.548075+00:00"
           }
+        },
+        {
+          "id": "DOI:10.1016/j.biomaterials.2026.124890",
+          "doi": "10.1016/j.biomaterials.2026.124890",
+          "title": "Molecularly Engineered NIR-II Porphyrinic Sonosensitizer for Ultrasound-Triggered CO Release and Oxygen–ROS Self-Amplifying Sono-Immunotherapy",
+          "journal": "Biomaterials",
+          "abstract": "",
+          "authors": "Xiaoming Hu, Jinshuo Mi, Jingqi Lv, Zejing Chen, Fengwei Sun, Wen Ma, Zhen Yang",
+          "authorDetails": [
+            {
+              "firstName": "Xiaoming",
+              "lastName": "Hu",
+              "fullName": "Xiaoming Hu"
+            },
+            {
+              "firstName": "Jinshuo",
+              "lastName": "Mi",
+              "fullName": "Jinshuo Mi"
+            },
+            {
+              "firstName": "Jingqi",
+              "lastName": "Lv",
+              "fullName": "Jingqi Lv"
+            },
+            {
+              "firstName": "Zejing",
+              "lastName": "Chen",
+              "fullName": "Zejing Chen"
+            },
+            {
+              "firstName": "Fengwei",
+              "lastName": "Sun",
+              "fullName": "Fengwei Sun"
+            },
+            {
+              "firstName": "Wen",
+              "lastName": "Ma",
+              "fullName": "Wen Ma"
+            },
+            {
+              "firstName": "Zhen",
+              "lastName": "Yang",
+              "fullName": "Zhen Yang"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1016/j.biomaterials.2026.124890",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1016/j.biomaterials.2026.124890",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "ultrasound-prodrug"
+          ],
+          "publicationDate": "2026-12",
+          "datePrecision": "month",
+          "dateSource": "print",
+          "onlinePublicationDate": "",
+          "printPublicationDate": "2026-12",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "payload": [
+              "immuno",
+              "sonodynamic"
+            ],
+            "mechanism": [
+              "cavitation-ros"
+            ],
+            "nature": [],
+            "application": [
+              "therapeutics"
+            ]
+          },
+          "publisherImageStatus": "host_deferred"
         }
       ],
-      "total": 125,
+      "total": 127,
       "cursor": null,
-      "query": "TITLE_ABS:((ultrasound AND prodrug) OR (\"ultrasound-triggered\" AND (drug OR release)) OR (\"ultrasound triggered\" AND (drug OR release))) AND FIRST_PDATE:[2025-12-25 TO 2026-12-25]",
+      "query": "TITLE_ABS:((ultrasound AND prodrug) OR (\"ultrasound-triggered\" AND (drug OR release)) OR (\"ultrasound triggered\" AND (drug OR release))) AND FIRST_PDATE:[2025-12-26 TO 2026-12-26]",
       "complete": true,
-      "updated": "2026-12-25T08:59:36.435291+00:00",
+      "updated": "2026-12-26T08:38:30.023794+00:00",
       "crossrefCount": 55,
-      "crossrefUpdated": "2026-12-25T09:05:03.825511+00:00",
+      "crossrefUpdated": "2026-12-26T08:40:14.435130+00:00",
       "imageCount": 48
     }
   },
-  "crossrefUpdated": "2026-12-25T09:05:03.825511+00:00",
-  "enrichedAt": "2026-12-25T09:19:22.905495+00:00",
-  "publisherEnrichedAt": "2026-12-25T09:19:23.223686+00:00",
-  "automaticGraphicsAt": "2026-12-25T09:23:56.601245+00:00"
+  "crossrefUpdated": "2026-12-26T08:40:14.435130+00:00",
+  "enrichedAt": "2026-12-26T09:02:04.081937+00:00",
+  "publisherEnrichedAt": "2026-12-26T09:02:04.394942+00:00",
+  "automaticGraphicsAt": "2026-12-26T09:06:16.826108+00:00"
 }
