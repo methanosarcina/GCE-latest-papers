@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-12-27T08:48:47.291016+00:00",
+  "updated": "2026-12-28T09:48:08.988669+00:00",
   "topics": {
     "gce-core": {
-      "lastAttempt": "2026-12-27T08:48:47.291016+00:00",
-      "fromDate": "2025-12-27",
-      "lastSuccess": "2026-12-27T08:48:47.291016+00:00",
+      "lastAttempt": "2026-12-28T09:48:08.988669+00:00",
+      "fromDate": "2025-12-28",
+      "lastSuccess": "2026-12-28T09:48:08.988669+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -13900,9 +13900,9 @@
       ]
     },
     "directed-evolution": {
-      "lastAttempt": "2026-12-27T08:48:47.291016+00:00",
-      "fromDate": "2025-12-27",
-      "lastSuccess": "2026-12-27T08:48:47.291016+00:00",
+      "lastAttempt": "2026-12-28T09:48:08.988669+00:00",
+      "fromDate": "2025-12-28",
+      "lastSuccess": "2026-12-28T09:48:08.988669+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -22684,10 +22684,10 @@
       ]
     },
     "enzyme-engineering": {
-      "lastAttempt": "2026-12-27T08:48:47.291016+00:00",
-      "fromDate": "2025-12-27",
+      "lastAttempt": "2026-12-28T09:48:08.988669+00:00",
+      "fromDate": "2025-12-28",
       "status": "ok",
-      "lastSuccess": "2026-12-27T08:48:47.291016+00:00",
+      "lastSuccess": "2026-12-28T09:48:08.988669+00:00",
       "toDate": "2026-09-30",
       "papers": [
         {
@@ -27448,9 +27448,9 @@
       ]
     },
     "ultrasound-prodrug": {
-      "lastAttempt": "2026-12-27T08:48:47.291016+00:00",
-      "fromDate": "2025-12-27",
-      "lastSuccess": "2026-12-27T08:48:47.291016+00:00",
+      "lastAttempt": "2026-12-28T09:48:08.988669+00:00",
+      "fromDate": "2025-12-28",
+      "lastSuccess": "2026-12-28T09:48:08.988669+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -35202,6 +35202,82 @@
               "cavitation-ros"
             ],
             "nature": [],
+            "application": [
+              "therapeutics"
+            ]
+          }
+        },
+        {
+          "id": "DOI:10.26599/nr.2027.94909458",
+          "doi": "10.26599/nr.2027.94909458",
+          "title": "Ultrasound-triggered bacterial dsDNA release selectively reprograms macrophages to potentiate pancreatic cancer immunotherapy",
+          "journal": "Nano Research",
+          "abstract": "Abstract Pancreatic ductal adenocarcinoma (PDAC) features an immunosuppressive tumor microenvironment, where M2-like tumor associated macrophages facilitate immune evasion and therapeutic resistance. Activation of the cGAS-STING pathway can repolarize TAMs toward an antitumor M1 phenotype, and importantly, high IRF3 expression, a key STING downstream transcription factor, correlates with extended overall survival duration of PDAC sufferers, providing a strong rationale for STING-targeted therapy. However, current STING agonists remain limited by inefficient delivery and systemic toxicity. Here, we developed an ultrasound responsive probiotic platform, NIEcN, based on Escherichia coli Nissle 1917, loaded with indocyanine green and coated with norepinephrine. Following systemic administration, NIEcN preferentially accumulated in hypoxic PDAC tissues via bacterial tropism and was selectively internalized by TAMs. Ultrasound stimulation induced rapid bacterial lysis, releasing abundant double-stranded DNA (dsDNA) and other immunostimulatory components, thereby synergistically activating STING and TLR2 signaling pathways. This dual innate immune activation induced robust production of type I interferons and pro-inflammatory cytokines, thereby promoting TAMs repolarization and enhancing antitumor immune responses.",
+          "authors": "Yongdan Qi, Jiaxu Wu, Mengmeng Xu, Beibo Li, Yi Luo, Pintong Huang",
+          "authorDetails": [
+            {
+              "firstName": "Yongdan",
+              "lastName": "Qi",
+              "fullName": "Yongdan Qi"
+            },
+            {
+              "firstName": "Jiaxu",
+              "lastName": "Wu",
+              "fullName": "Jiaxu Wu"
+            },
+            {
+              "firstName": "Mengmeng",
+              "lastName": "Xu",
+              "fullName": "Mengmeng Xu"
+            },
+            {
+              "firstName": "Beibo",
+              "lastName": "Li",
+              "fullName": "Beibo Li"
+            },
+            {
+              "firstName": "Yi",
+              "lastName": "Luo",
+              "fullName": "Yi Luo"
+            },
+            {
+              "firstName": "Pintong",
+              "lastName": "Huang",
+              "fullName": "Pintong Huang"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.26599/nr.2027.94909458",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.26599/nr.2027.94909458",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "ultrasound-prodrug"
+          ],
+          "publicationDate": "2026-12-23",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-23",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "payload": [
+              "immuno"
+            ],
+            "mechanism": [
+              "targeted"
+            ],
+            "nature": [
+              "methodology",
+              "application"
+            ],
             "application": [
               "therapeutics"
             ]

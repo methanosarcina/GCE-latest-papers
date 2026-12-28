@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-27T08:48:25.221844+00:00",
+  "updated": "2026-12-28T09:47:42.865122+00:00",
   "windowDays": 365,
-  "fromDate": "2025-12-27",
-  "toDate": "2026-12-27",
+  "fromDate": "2025-12-28",
+  "toDate": "2026-12-28",
   "topics": {
     "gce-core": {
       "papers": [
@@ -16178,7 +16178,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "no_graphic_detected"
         },
         {
           "id": "PPR:PPR1283463",
@@ -16323,7 +16323,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "no_graphic_detected"
         },
         {
           "id": "PPR:PPR1281018",
@@ -16447,7 +16447,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "no_graphic_detected"
         },
         {
           "id": "MED:42461699",
@@ -16950,7 +16950,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "no_graphic_detected"
         },
         {
           "id": "PPR:PPR1277334",
@@ -17046,7 +17046,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "no_graphic_detected"
         },
         {
           "id": "MED:42423217",
@@ -17498,7 +17498,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "no_graphic_detected"
         },
         {
           "id": "MED:42420316",
@@ -18205,7 +18205,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "host_deferred"
+          "publisherImageStatus": "access_restricted"
         },
         {
           "id": "MED:42397263",
@@ -21258,7 +21258,7 @@
           "doi": "10.1038/s41557-026-02156-z",
           "pmcid": "",
           "oa": false,
-          "citations": 0,
+          "citations": 2,
           "license": "",
           "url": "https://europepmc.org/article/MED/42225975",
           "authorDetails": [
@@ -44872,15 +44872,115 @@
       ],
       "total": 266,
       "cursor": null,
-      "query": "TITLE_ABS:(\"genetic code expansion\" OR \"non-canonical amino acid\" OR \"noncanonical amino acid\" OR \"unnatural amino acid\" OR \"amber suppression\" OR \"orthogonal translation\" OR \"orthogonal aminoacyl-tRNA synthetase\" OR \"orthogonal tRNA synthetase\") AND FIRST_PDATE:[2025-12-27 TO 2026-12-27]",
+      "query": "TITLE_ABS:(\"genetic code expansion\" OR \"non-canonical amino acid\" OR \"noncanonical amino acid\" OR \"unnatural amino acid\" OR \"amber suppression\" OR \"orthogonal translation\" OR \"orthogonal aminoacyl-tRNA synthetase\" OR \"orthogonal tRNA synthetase\") AND FIRST_PDATE:[2025-12-28 TO 2026-12-28]",
       "complete": true,
-      "updated": "2026-12-27T08:48:25.221844+00:00",
+      "updated": "2026-12-28T09:47:42.865122+00:00",
       "crossrefCount": 108,
-      "crossrefUpdated": "2026-12-27T08:48:47.291016+00:00",
+      "crossrefUpdated": "2026-12-28T09:48:08.988669+00:00",
       "imageCount": 128
     },
     "directed-evolution": {
       "papers": [
+        {
+          "id": "MED:43243260",
+          "title": "Engineering highly active enzymes with a transformer-based deep learning.",
+          "year": "2026",
+          "journal": "Metabolic engineering",
+          "abstract": "The growing demand in enzyme engineering underscores the critical need for computational tools capable of predicting activity-enhancing amino acid mutations. While conventional unsupervised evolutionary models utilize protein fitness landscapes to infer activity-enhancing variants, their capacity to identify high-activity variants (HAVs) remains limited. Here, we show a transformer-based deep learning framework that integrates evolutionary principles to systematically identify HAV candidates. Our model extracts all-to-all residue interactions closely associated with enzyme activity from evolutionary signals and selectively learn enzymatic activity scores, thereby directly capturing the impact of sequence variations on enzyme activity. Furthermore, by providing a fine-tuning version, the model captures enzyme-specific features, thereby optimizing predictive performance. Our model was cross-validated on 10 mutagenesis studies and identified HAVs that conventional models failed to detect. We also confirmed that our model effectively captures long-range interactions between key residues involved in substrate binding and dimerization. In an iterative Design-Build-Test-Learn simulation that started without experimental data for the target enzyme, DeepSCANEER enriched HAVs beyond random selection and continued to identify previously untested HAVs over successive rounds of fine-tuning, demonstrating its utility for engineering uncharacterized enzymes. By providing a user-friendly google colab platform (https://colab.research.google.com/drive/1u4x6J3kjGviaM5u9yWHxq6MHfigC7DGo?usp=sharing), our model sets a new standard for machine-learning-assisted directed evolution, enabling rapid discovery of high-performance enzyme variants for industrial and therapeutic applications.",
+          "authors": "Kim H, Lee G, Kim D, Kim S.",
+          "doi": "10.1016/j.ymben.2026.102605",
+          "pmcid": "",
+          "oa": false,
+          "citations": 0,
+          "license": "",
+          "url": "https://europepmc.org/article/MED/43243260",
+          "authorDetails": [
+            {
+              "fullName": "Kim H",
+              "lastName": "Kim",
+              "firstName": "Hyeongseop",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Interdisciplinary Bioscience & Bioengineering, Pohang University of Science and Technology(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673, Republic of Korea."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lee G",
+              "lastName": "Lee",
+              "firstName": "Geunyeong",
+              "initials": "G",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Interdisciplinary Bioscience & Bioengineering, Pohang University of Science and Technology(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673, Republic of Korea."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kim D",
+              "lastName": "Kim",
+              "firstName": "Donghyo",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Chemical Engineering, Pohang University of Science and Technology, Pohang, Republic of Korea(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673, Republic of Korea."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kim S",
+              "lastName": "Kim",
+              "firstName": "Sanguk",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Interdisciplinary Bioscience & Bioengineering, Pohang University of Science and Technology(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673, Republic of Korea; Department of Life Sciences, Pohang University of Science and Technology, Pohang, Republic of Korea(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673, Republic of Korea. Electronic address: sukim@postech.ac.kr."
+                  }
+                ]
+              }
+            }
+          ],
+          "publicationDate": "2026-12-26",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-26",
+          "printPublicationDate": "2026-12",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "evolution-method": [
+              "ml-computational"
+            ],
+            "nature": [
+              "methodology",
+              "application"
+            ],
+            "innovation-de": [],
+            "application": [
+              "protein-function"
+            ]
+          },
+          "topics": [
+            "directed-evolution",
+            "enzyme-engineering"
+          ],
+          "publisherImageStatus": "host_deferred"
+        },
         {
           "id": "MED:43207537",
           "title": "Remake a Key or Rekey a Lock? Engineering of Substrate-Enzyme Anchoring for P450 Reaction Space Expansion.",
@@ -98912,7 +99012,7 @@
               "imaging"
             ]
           },
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "request_failed"
         },
         {
           "id": "DOI:10.1002/ange.202524718",
@@ -100992,17 +101092,117 @@
           "publisherImageStatus": "host_deferred"
         }
       ],
-      "total": 372,
+      "total": 373,
       "cursor": null,
-      "query": "TITLE_ABS:\"directed evolution\" AND TITLE_ABS:(protein OR enzyme) AND FIRST_PDATE:[2025-12-27 TO 2026-12-27]",
+      "query": "TITLE_ABS:\"directed evolution\" AND TITLE_ABS:(protein OR enzyme) AND FIRST_PDATE:[2025-12-28 TO 2026-12-28]",
       "complete": true,
-      "updated": "2026-12-27T08:48:25.221844+00:00",
+      "updated": "2026-12-28T09:47:42.865122+00:00",
       "crossrefCount": 48,
-      "crossrefUpdated": "2026-12-27T08:48:47.291016+00:00",
+      "crossrefUpdated": "2026-12-28T09:48:08.988669+00:00",
       "imageCount": 120
     },
     "enzyme-engineering": {
       "papers": [
+        {
+          "id": "MED:43243260",
+          "title": "Engineering highly active enzymes with a transformer-based deep learning.",
+          "year": "2026",
+          "journal": "Metabolic engineering",
+          "abstract": "The growing demand in enzyme engineering underscores the critical need for computational tools capable of predicting activity-enhancing amino acid mutations. While conventional unsupervised evolutionary models utilize protein fitness landscapes to infer activity-enhancing variants, their capacity to identify high-activity variants (HAVs) remains limited. Here, we show a transformer-based deep learning framework that integrates evolutionary principles to systematically identify HAV candidates. Our model extracts all-to-all residue interactions closely associated with enzyme activity from evolutionary signals and selectively learn enzymatic activity scores, thereby directly capturing the impact of sequence variations on enzyme activity. Furthermore, by providing a fine-tuning version, the model captures enzyme-specific features, thereby optimizing predictive performance. Our model was cross-validated on 10 mutagenesis studies and identified HAVs that conventional models failed to detect. We also confirmed that our model effectively captures long-range interactions between key residues involved in substrate binding and dimerization. In an iterative Design-Build-Test-Learn simulation that started without experimental data for the target enzyme, DeepSCANEER enriched HAVs beyond random selection and continued to identify previously untested HAVs over successive rounds of fine-tuning, demonstrating its utility for engineering uncharacterized enzymes. By providing a user-friendly google colab platform (https://colab.research.google.com/drive/1u4x6J3kjGviaM5u9yWHxq6MHfigC7DGo?usp=sharing), our model sets a new standard for machine-learning-assisted directed evolution, enabling rapid discovery of high-performance enzyme variants for industrial and therapeutic applications.",
+          "authors": "Kim H, Lee G, Kim D, Kim S.",
+          "doi": "10.1016/j.ymben.2026.102605",
+          "pmcid": "",
+          "oa": false,
+          "citations": 0,
+          "license": "",
+          "url": "https://europepmc.org/article/MED/43243260",
+          "authorDetails": [
+            {
+              "fullName": "Kim H",
+              "lastName": "Kim",
+              "firstName": "Hyeongseop",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Interdisciplinary Bioscience & Bioengineering, Pohang University of Science and Technology(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673, Republic of Korea."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lee G",
+              "lastName": "Lee",
+              "firstName": "Geunyeong",
+              "initials": "G",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Interdisciplinary Bioscience & Bioengineering, Pohang University of Science and Technology(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673, Republic of Korea."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kim D",
+              "lastName": "Kim",
+              "firstName": "Donghyo",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Chemical Engineering, Pohang University of Science and Technology, Pohang, Republic of Korea(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673, Republic of Korea."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kim S",
+              "lastName": "Kim",
+              "firstName": "Sanguk",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Interdisciplinary Bioscience & Bioengineering, Pohang University of Science and Technology(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673, Republic of Korea; Department of Life Sciences, Pohang University of Science and Technology, Pohang, Republic of Korea(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673, Republic of Korea. Electronic address: sukim@postech.ac.kr."
+                  }
+                ]
+              }
+            }
+          ],
+          "publicationDate": "2026-12-26",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-26",
+          "printPublicationDate": "2026-12",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "strategy": [
+              "directed-evolution"
+            ],
+            "nature": [
+              "methodology",
+              "application"
+            ],
+            "innovation-ee": [],
+            "application": [
+              "protein-function"
+            ]
+          },
+          "topics": [
+            "directed-evolution",
+            "enzyme-engineering"
+          ],
+          "publisherImageStatus": "host_deferred"
+        },
         {
           "id": "MED:43224852",
           "title": "Metal-Coordination Strain Drives Domain Swapping in De Novo Metalloproteins.",
@@ -104063,6 +104263,10 @@
               "lastName": "Minami",
               "firstName": "Anzu",
               "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8620-2695"
+              },
               "authorAffiliationDetailsList": {
                 "authorAffiliation": [
                   {
@@ -126982,7 +127186,7 @@
           "doi": "10.1093/nar/gkaf1142",
           "pmcid": "PMC12807667",
           "oa": true,
-          "citations": 5,
+          "citations": 12,
           "license": "cc by",
           "url": "https://europepmc.org/article/MED/41359034",
           "authorDetails": [
@@ -129165,13 +129369,13 @@
           "publisherImageStatus": "no_graphic_detected"
         }
       ],
-      "total": 193,
+      "total": 194,
       "cursor": null,
-      "query": "TITLE_ABS:\"enzyme engineering\" AND TITLE_ABS:(\"amino acid\" OR protein) AND FIRST_PDATE:[2025-12-27 TO 2026-12-27]",
+      "query": "TITLE_ABS:\"enzyme engineering\" AND TITLE_ABS:(\"amino acid\" OR protein) AND FIRST_PDATE:[2025-12-28 TO 2026-12-28]",
       "complete": true,
-      "updated": "2026-12-27T08:48:25.221844+00:00",
+      "updated": "2026-12-28T09:47:42.865122+00:00",
       "crossrefCount": 24,
-      "crossrefUpdated": "2026-12-27T08:48:47.291016+00:00",
+      "crossrefUpdated": "2026-12-28T09:48:08.988669+00:00",
       "imageCount": 55
     },
     "ultrasound-prodrug": {
@@ -132954,6 +133158,7 @@
           "onlinePublicationDate": "2026-10-11",
           "printPublicationDate": "2026-12",
           "pubTypes": [
+            "Research Support, Non-U.S. Gov't",
             "Journal Article"
           ],
           "categories": {
@@ -149507,20 +149712,97 @@
             ]
           },
           "publisherImageStatus": "host_deferred"
+        },
+        {
+          "id": "DOI:10.26599/nr.2027.94909458",
+          "doi": "10.26599/nr.2027.94909458",
+          "title": "Ultrasound-triggered bacterial dsDNA release selectively reprograms macrophages to potentiate pancreatic cancer immunotherapy",
+          "journal": "Nano Research",
+          "abstract": "Abstract Pancreatic ductal adenocarcinoma (PDAC) features an immunosuppressive tumor microenvironment, where M2-like tumor associated macrophages facilitate immune evasion and therapeutic resistance. Activation of the cGAS-STING pathway can repolarize TAMs toward an antitumor M1 phenotype, and importantly, high IRF3 expression, a key STING downstream transcription factor, correlates with extended overall survival duration of PDAC sufferers, providing a strong rationale for STING-targeted therapy. However, current STING agonists remain limited by inefficient delivery and systemic toxicity. Here, we developed an ultrasound responsive probiotic platform, NIEcN, based on Escherichia coli Nissle 1917, loaded with indocyanine green and coated with norepinephrine. Following systemic administration, NIEcN preferentially accumulated in hypoxic PDAC tissues via bacterial tropism and was selectively internalized by TAMs. Ultrasound stimulation induced rapid bacterial lysis, releasing abundant double-stranded DNA (dsDNA) and other immunostimulatory components, thereby synergistically activating STING and TLR2 signaling pathways. This dual innate immune activation induced robust production of type I interferons and pro-inflammatory cytokines, thereby promoting TAMs repolarization and enhancing antitumor immune responses.",
+          "authors": "Yongdan Qi, Jiaxu Wu, Mengmeng Xu, Beibo Li, Yi Luo, Pintong Huang",
+          "authorDetails": [
+            {
+              "firstName": "Yongdan",
+              "lastName": "Qi",
+              "fullName": "Yongdan Qi"
+            },
+            {
+              "firstName": "Jiaxu",
+              "lastName": "Wu",
+              "fullName": "Jiaxu Wu"
+            },
+            {
+              "firstName": "Mengmeng",
+              "lastName": "Xu",
+              "fullName": "Mengmeng Xu"
+            },
+            {
+              "firstName": "Beibo",
+              "lastName": "Li",
+              "fullName": "Beibo Li"
+            },
+            {
+              "firstName": "Yi",
+              "lastName": "Luo",
+              "fullName": "Yi Luo"
+            },
+            {
+              "firstName": "Pintong",
+              "lastName": "Huang",
+              "fullName": "Pintong Huang"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.26599/nr.2027.94909458",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.26599/nr.2027.94909458",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "ultrasound-prodrug"
+          ],
+          "publicationDate": "2026-12-23",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-23",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "payload": [
+              "immuno"
+            ],
+            "mechanism": [
+              "targeted"
+            ],
+            "nature": [
+              "methodology",
+              "application"
+            ],
+            "application": [
+              "therapeutics"
+            ]
+          },
+          "publisherImageStatus": "no_graphic_detected"
         }
       ],
-      "total": 126,
+      "total": 125,
       "cursor": null,
-      "query": "TITLE_ABS:((ultrasound AND prodrug) OR (\"ultrasound-triggered\" AND (drug OR release)) OR (\"ultrasound triggered\" AND (drug OR release))) AND FIRST_PDATE:[2025-12-27 TO 2026-12-27]",
+      "query": "TITLE_ABS:((ultrasound AND prodrug) OR (\"ultrasound-triggered\" AND (drug OR release)) OR (\"ultrasound triggered\" AND (drug OR release))) AND FIRST_PDATE:[2025-12-28 TO 2026-12-28]",
       "complete": true,
-      "updated": "2026-12-27T08:48:25.221844+00:00",
-      "crossrefCount": 55,
-      "crossrefUpdated": "2026-12-27T08:48:47.291016+00:00",
+      "updated": "2026-12-28T09:47:42.865122+00:00",
+      "crossrefCount": 56,
+      "crossrefUpdated": "2026-12-28T09:48:08.988669+00:00",
       "imageCount": 48
     }
   },
-  "crossrefUpdated": "2026-12-27T08:48:47.291016+00:00",
-  "enrichedAt": "2026-12-27T09:05:42.301261+00:00",
-  "publisherEnrichedAt": "2026-12-27T09:05:42.617552+00:00",
-  "automaticGraphicsAt": "2026-12-27T09:10:14.315210+00:00"
+  "crossrefUpdated": "2026-12-28T09:48:08.988669+00:00",
+  "enrichedAt": "2026-12-28T09:57:16.660457+00:00",
+  "publisherEnrichedAt": "2026-12-28T09:57:16.959941+00:00",
+  "automaticGraphicsAt": "2026-12-28T10:02:12.612318+00:00"
 }
