@@ -1,11 +1,192 @@
 {
-  "updated": "2026-12-28T09:47:42.865122+00:00",
+  "updated": "2026-12-29T09:32:50.668534+00:00",
   "windowDays": 365,
-  "fromDate": "2025-12-28",
-  "toDate": "2026-12-28",
+  "fromDate": "2025-12-29",
+  "toDate": "2026-12-29",
   "topics": {
     "gce-core": {
       "papers": [
+        {
+          "id": "MED:43244436",
+          "title": "Alkene-Enabled Radical Relay for Photocatalytic Three-Component Cross-Coupling with Glycine Esters and Diazo Compounds.",
+          "year": "2026",
+          "journal": "Organic letters",
+          "abstract": "A transition-metal-free, redox-neutral α-C(sp3)-H alkylation of glycine derivatives with alkenes and diazo compounds under 395 nm irradiation is reported. Central to this transformation is an alkene-enabled radical relay that furnishes efficient radical cross-coupling. Mechanistic studies indicate that the electrophilic α-carbonyl radical derived from ethyl diazoacetate can be intercepted by styrene to form a thermodynamically favored nucleophilic benzylic radical, which then couples with captodatively stabilized α-C radicals derived from glycine substrates, providing diverse unnatural amino acid derivatives. Short peptides are also compatible with the protocol, affording site-selective products and displaying in vitro cytotoxicity against human colorectal cancer cell lines HCT116 and DLD1.",
+          "authors": "Pan YN, Wu JX, Qin X, Zhu NN, Li ZC, Chu Q, Lu Y.",
+          "doi": "10.1021/acs.orglett.6c04836",
+          "pmcid": "",
+          "oa": false,
+          "citations": 0,
+          "license": "",
+          "url": "https://europepmc.org/article/MED/43244436",
+          "authorDetails": [
+            {
+              "fullName": "Pan YN",
+              "lastName": "Pan",
+              "firstName": "Yan-Nian",
+              "initials": "YN",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Coordination Chemistry, School of Chemistry, Nanjing University, Nanjing210023, China."
+                  },
+                  {
+                    "affiliation": "Jiangsu Key Laboratory of Clean Energy Catalysis and Intelligent Green Chemical Engineering, Nanjing University, Nanjing210023, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wu JX",
+              "lastName": "Wu",
+              "firstName": "Jia-Xue",
+              "initials": "JX",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Coordination Chemistry, School of Chemistry, Nanjing University, Nanjing210023, China."
+                  },
+                  {
+                    "affiliation": "Jiangsu Key Laboratory of Clean Energy Catalysis and Intelligent Green Chemical Engineering, Nanjing University, Nanjing210023, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Qin X",
+              "lastName": "Qin",
+              "firstName": "Xiao",
+              "initials": "X",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Coordination Chemistry, School of Chemistry, Nanjing University, Nanjing210023, China."
+                  },
+                  {
+                    "affiliation": "Jiangsu Key Laboratory of Clean Energy Catalysis and Intelligent Green Chemical Engineering, Nanjing University, Nanjing210023, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhu NN",
+              "lastName": "Zhu",
+              "firstName": "Nan-Nan",
+              "initials": "NN",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicinal Chemistry, School of Pharmacy, China Pharmaceutical University, Nanjing211198, China."
+                  },
+                  {
+                    "affiliation": "Jiangsu Key Laboratory of Drug Design and Optimization, China Pharmaceutical University, Nanjing210009, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li ZC",
+              "lastName": "Li",
+              "firstName": "Zhen-Chun",
+              "initials": "ZC",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Coordination Chemistry, School of Chemistry, Nanjing University, Nanjing210023, China."
+                  },
+                  {
+                    "affiliation": "Jiangsu Key Laboratory of Clean Energy Catalysis and Intelligent Green Chemical Engineering, Nanjing University, Nanjing210023, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Chu Q",
+              "lastName": "Chu",
+              "firstName": "Qian",
+              "initials": "Q",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6550-6975"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicinal Chemistry, School of Pharmacy, China Pharmaceutical University, Nanjing211198, China."
+                  },
+                  {
+                    "affiliation": "Jiangsu Key Laboratory of Drug Design and Optimization, China Pharmaceutical University, Nanjing210009, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lu Y",
+              "lastName": "Lu",
+              "firstName": "Yi",
+              "initials": "Y",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8767-7801"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Coordination Chemistry, School of Chemistry, Nanjing University, Nanjing210023, China."
+                  },
+                  {
+                    "affiliation": "Jiangsu Key Laboratory of Clean Energy Catalysis and Intelligent Green Chemical Engineering, Nanjing University, Nanjing210023, China."
+                  }
+                ]
+              }
+            }
+          ],
+          "publicationDate": "2026-12-28",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-28",
+          "printPublicationDate": "2026-12",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "application"
+            ],
+            "innovation": [],
+            "application": [
+              "therapeutics"
+            ]
+          },
+          "topics": [
+            "gce-core"
+          ],
+          "publisherImageStatus": "access_restricted",
+          "figure": {
+            "url": "assets/publisher/554250a38038bc6219de155ea0273e09.png",
+            "kind": "期刊目录图",
+            "provider": "publisher-rss",
+            "source": "https://pubs.acs.org/orlef7/article/doi/10.1021/acs.orglett.6c04836/5501329/Alkene-Enabled-Radical-Relay-for-Photocatalytic",
+            "feedSource": "https://pubs.acs.org/rss/orlef7/asap.xml",
+            "doi": "10.1021/acs.orglett.6c04836",
+            "match": "exact-doi",
+            "evidence": "Publisher-designated RSS article image",
+            "caption": "出版社官方 RSS 为该 DOI 提供的期刊配图。",
+            "storage": "local",
+            "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04836/1/ol6c04836_0005.png",
+            "sha256": "554250a38038bc6219de155ea0273e09788787dd5b3585cbd13968082d002762",
+            "checkedAt": "2026-12-29T09:56:16.238994+00:00"
+          }
+        },
         {
           "id": "MED:43237397",
           "title": "From Cell Repopulation to Chondrogenesis: A Decellularized Meniscus Biomaterial as a Chondroconductive Scaffold for Cartilage Regeneration.",
@@ -781,6 +962,116 @@
           "publisherImageStatus": "no_graphic_detected"
         },
         {
+          "id": "MED:43249641",
+          "title": "Combining Truncation-Free Genetic Code Expansion with bdSUMO/bdSENP1 On-Column Cleavage for High-Purity Recombinant Protein Production.",
+          "year": "2026",
+          "journal": "Bio-protocol",
+          "abstract": "Production of high-purity recombinant proteins remains challenging, particularly for proteins that are unstable, expressed at low levels, or require site-specific incorporation of noncanonical amino acids (ncAAs). Although polyhistidine-tag immobilized metal affinity chromatography (IMAC) is simple and economical, imidazole elution can co-elute nonspecifically bound host proteins, reducing purity when target protein abundance is low. The bdSUMO/bdSENP1 system provides a selective proteolytic elution strategy that addresses this limitation. Target proteins are expressed as N-terminal His6-bdSUMO fusions, captured on metal-affinity resin, and released directly from the resin by cleavage with the highly active bdSUMO-specific protease bdSENP1. Unlike conventional cleavable-tag workflows that require imidazole elution, buffer exchange, in-solution proteolysis, and subsequent removal of the cleaved affinity tag, bdSENP1-mediated on-column cleavage releases tag-free target protein while His6-bdSUMO, uncleaved fusion protein, and many resin-bound contaminants remain immobilized. The cleavage reaction is compatible with a broad range of buffer conditions and detergents, allowing target proteins to be recovered directly in a buffer appropriate for downstream applications. Here, we describe methods for preparing tag-free bdSENP1, expressing and purifying His6-bdSUMO-tagged proteins from E. coli, and adapting this workflow to RF1-deficient, truncation-free genetic code expansion systems. We demonstrate its application to proteins containing site-specifically incorporated phosphoserine and 3-nitrotyrosine, for which low expression levels can make the recovery of highly purified recombinant proteins particularly challenging. Key features • Selective on-column proteolysis releases highly pure tag-free target proteins from standard His-tag IMAC resin in a single step. • Well suited for low-abundance recombinant proteins, including proteins made with genetic code expansion where conventional IMAC elution can yield poor purity. • Target proteins can be recovered directly in user-selected cleavage buffers, reducing the need for post-purification desalting, dialysis, or reverse affinity chromatography. • Includes adaptations for truncation-free phosphoserine and 3-nitrotyrosine incorporation in RF1-deficient E. coli, with analytical validation of ncAA incorporation fidelity.",
+          "authors": "McGee SB, Stanisheuski S, Mehl RA, Cooley RB.",
+          "doi": "10.21769/bioprotoc.5912",
+          "pmcid": "",
+          "oa": false,
+          "citations": 0,
+          "license": "",
+          "url": "https://europepmc.org/article/MED/43249641",
+          "authorDetails": [
+            {
+              "fullName": "McGee SB",
+              "lastName": "McGee",
+              "firstName": "Sarah B",
+              "initials": "SB",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biochemistry and Biophysics, Oregon State University, 2011 Agricultural and Life Sciences, Corvallis, OR, USA."
+                  },
+                  {
+                    "affiliation": "GCE4All Research Center, Oregon State University, 2011 Agricultural and Life Sciences, Corvallis, OR, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Stanisheuski S",
+              "lastName": "Stanisheuski",
+              "firstName": "Stanislau",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biochemistry and Biophysics, Oregon State University, 2011 Agricultural and Life Sciences, Corvallis, OR, USA."
+                  },
+                  {
+                    "affiliation": "GCE4All Research Center, Oregon State University, 2011 Agricultural and Life Sciences, Corvallis, OR, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mehl RA",
+              "lastName": "Mehl",
+              "firstName": "Ryan A",
+              "initials": "RA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biochemistry and Biophysics, Oregon State University, 2011 Agricultural and Life Sciences, Corvallis, OR, USA."
+                  },
+                  {
+                    "affiliation": "GCE4All Research Center, Oregon State University, 2011 Agricultural and Life Sciences, Corvallis, OR, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cooley RB",
+              "lastName": "Cooley",
+              "firstName": "Richard B",
+              "initials": "RB",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biochemistry and Biophysics, Oregon State University, 2011 Agricultural and Life Sciences, Corvallis, OR, USA."
+                  },
+                  {
+                    "affiliation": "GCE4All Research Center, Oregon State University, 2011 Agricultural and Life Sciences, Corvallis, OR, USA."
+                  }
+                ]
+              }
+            }
+          ],
+          "publicationDate": "2026-12-20",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-20",
+          "printPublicationDate": "2026-12",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "ecoli"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "application"
+            ],
+            "innovation": [
+              "efficiency"
+            ],
+            "application": []
+          },
+          "topics": [
+            "gce-core"
+          ],
+          "publisherImageStatus": "http_error"
+        },
+        {
           "id": "PPR:PPR1398307",
           "title": "Discovery of a biosynthetic pathway for metabolic disease-associated delta-valerobetaine by anaerobic human gut bacteria",
           "year": "2026",
@@ -1018,7 +1309,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "access_restricted"
         },
         {
           "id": "MED:43183394",
@@ -1153,7 +1444,7 @@
             "sha256": "e9e34dc544aa526dfc4325d94b856dd44986cf50a7ac542f11b6d83e1d7b27ad",
             "checkedAt": "2026-12-15T22:18:18.695255+00:00"
           },
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:43183035",
@@ -2021,7 +2312,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "doi_not_verified"
+          "publisherImageStatus": "no_graphic_detected"
         },
         {
           "id": "MED:43182891",
@@ -4465,6 +4756,153 @@
           "publisherImageStatus": "access_restricted"
         },
         {
+          "id": "MED:43248389",
+          "title": "Genetic Code Expansion with Chalcogenated Tyrosines Tunes the Color and Noncovalent Interactions in Fluorescent Proteins.",
+          "year": "2026",
+          "journal": "ACS central science",
+          "abstract": "Genetic code expansion (GCE) enables precise installation of noncanonical amino acids (ncAA) to reprogram protein structure and function. Here, we show that chalcogen-containing tyrosines tune color, noncovalent interactions, and excited-state proton transfer in green fluorescent proteins (GFPs). Using one-pot in-cell biosynthesis and amber suppression, we encoded 3-methoxy-, 3-thiomethyl-, and 3-selenomethyl-l-tyrosines (MeOY, MeSY, MeSeY) at the Tyr66 chromophore and at position 203. Systematic heteroatom substitution (O → S → Se) at Tyr66 progressively red-shifted fluorescence, converting native green GFP into orange-red variants through increased donor strength, polarizability, and heavy-atom effects. At position 203, MeSY and MeSeY altered π-stacking interactions, yielding yellow variants with enhanced emission upon H2O2-induced mono-oxidation. X-ray crystallography, spectroscopy, and residue-205 mutagenesis revealed that the canonical hydrogen-bond (HB) network remains largely intact, while GFP-66MeSY and GFP-66MeSeY display a well-defined S/Se···O contact between the Tyr66 substituent and Ser205, consistent with a chalcogen bond (ChB) embedded within the HB network. A GFP-66MeOY/205Cys mutant further uncovered an excited-state proton-transfer (ESPT) pathway. These findings establish chalcogen bonding as a cooperative, geometry-dependent modifier of GFP color and the chromophore HB network.",
+          "authors": "Jaiswal S, Jakka SR, Singh AK, Agarwal R, Gopal B, Mugesh G.",
+          "doi": "10.1021/acscentsci.6c01159",
+          "pmcid": "",
+          "oa": false,
+          "citations": 0,
+          "license": "",
+          "url": "https://europepmc.org/article/MED/43248389",
+          "authorDetails": [
+            {
+              "fullName": "Jaiswal S",
+              "lastName": "Jaiswal",
+              "firstName": "Sandhya",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Inorganic and Physical Chemistry, Indian Institute of Science, Bangalore 560012, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jakka SR",
+              "lastName": "Jakka",
+              "firstName": "Surendar R",
+              "initials": "SR",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5648-7650"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Inorganic and Physical Chemistry, Indian Institute of Science, Bangalore 560012, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Singh AK",
+              "lastName": "Singh",
+              "firstName": "Ankur Kumar",
+              "initials": "AK",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Molecular Biophysics Unit, Indian Institute of Science, Bangalore 560012, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Agarwal R",
+              "lastName": "Agarwal",
+              "firstName": "Radhika",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Inorganic and Physical Chemistry, Indian Institute of Science, Bangalore 560012, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gopal B",
+              "lastName": "Gopal",
+              "firstName": "Balasubramanian",
+              "initials": "B",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-9097-5052"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Molecular Biophysics Unit, Indian Institute of Science, Bangalore 560012, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mugesh G",
+              "lastName": "Mugesh",
+              "firstName": "Govindasamy",
+              "initials": "G",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5389-5309"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Inorganic and Physical Chemistry, Indian Institute of Science, Bangalore 560012, India."
+                  }
+                ]
+              }
+            }
+          ],
+          "publicationDate": "2026-11-24",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-11-24",
+          "printPublicationDate": "2026-12",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": []
+          },
+          "topics": [
+            "gce-core"
+          ],
+          "publisherImageStatus": "host_deferred",
+          "figure": {
+            "url": "assets/publisher/c679f594da2d2e8385cb1e9e40aaf6fa.png",
+            "kind": "期刊目录图",
+            "provider": "publisher-rss",
+            "source": "https://pubs.acs.org/acscii/article/12/12/2068/5476281/Genetic-Code-Expansion-with-Chalcogenated",
+            "feedSource": "https://pubs.acs.org/rss/acscii/currentIssue.xml",
+            "doi": "10.1021/acscentsci.6c01159",
+            "match": "exact-doi",
+            "evidence": "Publisher-designated RSS article image",
+            "caption": "出版社官方 RSS 为该 DOI 提供的期刊配图。",
+            "storage": "local",
+            "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/acscii/12/12/10.1021_acscentsci.6c01159/1/oc6c01159_0009.png",
+            "sha256": "c679f594da2d2e8385cb1e9e40aaf6fa76c734b56efdc4fcc1e83ccfe99fc183",
+            "checkedAt": "2026-12-24T09:05:25.667700+00:00"
+          }
+        },
+        {
           "id": "MED:43107347",
           "title": "Expanding the methionine toolkit: L-cyanohomoalanine as a multifunctional analog.",
           "year": "2026",
@@ -4846,7 +5284,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42872603",
@@ -6313,7 +6751,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42952372",
@@ -6698,7 +7136,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1348453",
@@ -6771,7 +7209,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42902028",
@@ -7110,7 +7548,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1345214",
@@ -7306,7 +7744,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:43022620",
@@ -7760,7 +8198,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42863605",
@@ -8283,7 +8721,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42916578",
@@ -10024,7 +10462,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42786784",
@@ -13581,7 +14019,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42360871",
@@ -14806,7 +15244,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1293180",
@@ -14880,7 +15318,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42559916",
@@ -16178,7 +16616,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1283463",
@@ -16262,7 +16700,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1281837",
@@ -16323,7 +16761,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1281018",
@@ -16447,7 +16885,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42461699",
@@ -16950,7 +17388,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1277334",
@@ -17046,7 +17484,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42423217",
@@ -17498,7 +17936,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "no_graphic_detected"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42420316",
@@ -18205,7 +18643,7 @@
           "topics": [
             "gce-core"
           ],
-          "publisherImageStatus": "access_restricted"
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "MED:42397263",
@@ -30295,7 +30733,7 @@
           "doi": "10.1021/jacs.5c18603",
           "pmcid": "PMC12983315",
           "oa": true,
-          "citations": 0,
+          "citations": 1,
           "license": "cc by-nc-nd",
           "url": "https://europepmc.org/article/MED/41757712",
           "authorDetails": [
@@ -34758,7 +35196,7 @@
           "doi": "10.1038/s41586-025-09963-3",
           "pmcid": "PMC12935549",
           "oa": true,
-          "citations": 13,
+          "citations": 14,
           "license": "cc by",
           "url": "https://europepmc.org/article/MED/41535472",
           "authorDetails": [
@@ -37348,94 +37786,6 @@
           }
         },
         {
-          "id": "DOI:10.1021/acscentsci.6c01159",
-          "doi": "10.1021/acscentsci.6c01159",
-          "title": "Genetic Code Expansion with Chalcogenated Tyrosines Tunes the Color and Noncovalent Interactions in Fluorescent Proteins",
-          "journal": "ACS Central Science",
-          "abstract": "Abstract Genetic code expansion (GCE) enables precise installation of noncanonical amino acids (ncAA) to reprogram protein structure and function. Here, we show that chalcogen-containing tyrosines tune color, noncovalent interactions, and excited-state proton transfer in green fluorescent proteins (GFPs). Using one-pot in-cell biosynthesis and amber suppression, we encoded 3-methoxy-, 3-thiomethyl-, and 3-selenomethyl-l-tyrosines (MeOY, MeSY, MeSeY) at the Tyr66 chromophore and at position 203. Systematic heteroatom substitution (O → S → Se) at Tyr66 progressively red-shifted fluorescence, converting native green GFP into orange-red variants through increased donor strength, polarizability, and heavy-atom effects. At position 203, MeSY and MeSeY altered π-stacking interactions, yielding yellow variants with enhanced emission upon H2O2-induced mono-oxidation. X-ray crystallography, spectroscopy, and residue-205 mutagenesis revealed that the canonical hydrogen-bond (HB) network remains largely intact, while GFP-66MeSY and GFP-66MeSeY display a well-defined S/Se···O contact between the Tyr66 substituent and Ser205, consistent with a chalcogen bond (ChB) embedded within the HB network. A GFP-66MeOY/205Cys mutant further uncovered an excited-state proton-transfer (ESPT) pathway. These findings establish chalcogen bonding as a cooperative, geometry-dependent modifier of GFP color and the chromophore HB network.",
-          "authors": "Sandhya Jaiswal, Surendar R. Jakka, Ankur Kumar Singh, Radhika Agarwal, Balasubramanian Gopal, Govindasamy Mugesh",
-          "authorDetails": [
-            {
-              "firstName": "Sandhya",
-              "lastName": "Jaiswal",
-              "fullName": "Sandhya Jaiswal"
-            },
-            {
-              "firstName": "Surendar R.",
-              "lastName": "Jakka",
-              "fullName": "Surendar R. Jakka"
-            },
-            {
-              "firstName": "Ankur Kumar",
-              "lastName": "Singh",
-              "fullName": "Ankur Kumar Singh"
-            },
-            {
-              "firstName": "Radhika",
-              "lastName": "Agarwal",
-              "fullName": "Radhika Agarwal"
-            },
-            {
-              "firstName": "Balasubramanian",
-              "lastName": "Gopal",
-              "fullName": "Balasubramanian Gopal"
-            },
-            {
-              "firstName": "Govindasamy",
-              "lastName": "Mugesh",
-              "fullName": "Govindasamy Mugesh"
-            }
-          ],
-          "year": "2026",
-          "oa": false,
-          "pmcid": "",
-          "license": "",
-          "citations": 0,
-          "url": "https://doi.org/10.1021/acscentsci.6c01159",
-          "metadataSource": "crossref",
-          "metadataURL": "https://api.crossref.org/works/10.1021/acscentsci.6c01159",
-          "source": "Crossref",
-          "type": "journal-article",
-          "topics": [
-            "gce-core"
-          ],
-          "publicationDate": "2026-11-24",
-          "datePrecision": "day",
-          "dateSource": "online",
-          "onlinePublicationDate": "2026-11-24",
-          "printPublicationDate": "2026-12-23",
-          "categories": {
-            "type": [
-              "research"
-            ],
-            "host": [
-              "unknown"
-            ],
-            "synthetase": [
-              "unknown"
-            ],
-            "nature": [],
-            "innovation": [],
-            "application": []
-          },
-          "publisherImageStatus": "host_deferred",
-          "figure": {
-            "url": "assets/publisher/c679f594da2d2e8385cb1e9e40aaf6fa.png",
-            "kind": "期刊目录图",
-            "provider": "publisher-rss",
-            "source": "https://pubs.acs.org/acscii/article/12/12/2068/5476281/Genetic-Code-Expansion-with-Chalcogenated",
-            "feedSource": "https://pubs.acs.org/rss/acscii/currentIssue.xml",
-            "doi": "10.1021/acscentsci.6c01159",
-            "match": "exact-doi",
-            "evidence": "Publisher-designated RSS article image",
-            "caption": "出版社官方 RSS 为该 DOI 提供的期刊配图。",
-            "storage": "local",
-            "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/acscii/12/12/10.1021_acscentsci.6c01159/1/oc6c01159_0009.png",
-            "sha256": "c679f594da2d2e8385cb1e9e40aaf6fa76c734b56efdc4fcc1e83ccfe99fc183",
-            "checkedAt": "2026-12-24T09:05:25.667700+00:00"
-          }
-        },
-        {
           "id": "DOI:10.1002/ejoc.71014",
           "doi": "10.1002/ejoc.71014",
           "title": "Derivatization of Amino Acids via Photoredox‐Mediated Decarboxylative C–N Coupling",
@@ -38659,7 +39009,7 @@
             "innovation": [],
             "application": []
           },
-          "publisherImageStatus": "http_error"
+          "publisherImageStatus": "no_graphic_detected"
         },
         {
           "id": "DOI:10.1055/a-2954-4257",
@@ -38701,7 +39051,7 @@
             "innovation": [],
             "application": []
           },
-          "publisherImageStatus": "http_error"
+          "publisherImageStatus": "no_graphic_detected"
         },
         {
           "id": "DOI:10.1002/ange.1857480",
@@ -39297,7 +39647,7 @@
             "innovation": [],
             "application": []
           },
-          "publisherImageStatus": "http_error"
+          "publisherImageStatus": "no_graphic_detected"
         },
         {
           "id": "DOI:10.1002/ejoc.70826",
@@ -41961,7 +42311,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 6,
+          "citations": 7,
           "url": "https://doi.org/10.1038/s41557-026-02116-7",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1038/s41557-026-02116-7",
@@ -42188,7 +42538,7 @@
             "innovation": [],
             "application": []
           },
-          "publisherImageStatus": "http_error"
+          "publisherImageStatus": "no_graphic_detected"
         },
         {
           "id": "DOI:10.1016/j.crbiot.2026.100390",
@@ -43702,7 +44052,7 @@
             "innovation": [],
             "application": []
           },
-          "publisherImageStatus": "http_error"
+          "publisherImageStatus": "no_graphic_detected"
         },
         {
           "id": "DOI:10.1055/a-2914-9647",
@@ -43744,7 +44094,7 @@
             "innovation": [],
             "application": []
           },
-          "publisherImageStatus": "http_error"
+          "publisherImageStatus": "no_graphic_detected"
         },
         {
           "id": "DOI:10.1055/a-2917-1082",
@@ -43788,7 +44138,7 @@
             "innovation": [],
             "application": []
           },
-          "publisherImageStatus": "http_error"
+          "publisherImageStatus": "no_graphic_detected"
         },
         {
           "id": "DOI:10.1039/d6ma01011c",
@@ -44138,69 +44488,6 @@
           "publisherImageStatus": "doi_not_verified"
         },
         {
-          "id": "DOI:10.21769/bioprotoc.5912",
-          "doi": "10.21769/bioprotoc.5912",
-          "title": "Combining Truncation-Free Genetic Code Expansion with bdSUMO/bdSENP1 On-Column Cleavage for High-Purity Recombinant Protein Production",
-          "journal": "BIO-PROTOCOL",
-          "abstract": "",
-          "authors": "Sarah McGee, Stanislau Stanisheuski, Ryan Mehl, Richard Cooley",
-          "authorDetails": [
-            {
-              "firstName": "Sarah",
-              "lastName": "McGee",
-              "fullName": "Sarah McGee"
-            },
-            {
-              "firstName": "Stanislau",
-              "lastName": "Stanisheuski",
-              "fullName": "Stanislau Stanisheuski"
-            },
-            {
-              "firstName": "Ryan",
-              "lastName": "Mehl",
-              "fullName": "Ryan Mehl"
-            },
-            {
-              "firstName": "Richard",
-              "lastName": "Cooley",
-              "fullName": "Richard Cooley"
-            }
-          ],
-          "year": "2026",
-          "oa": false,
-          "pmcid": "",
-          "license": "",
-          "citations": 0,
-          "url": "https://doi.org/10.21769/bioprotoc.5912",
-          "metadataSource": "crossref",
-          "metadataURL": "https://api.crossref.org/works/10.21769/bioprotoc.5912",
-          "source": "Crossref",
-          "type": "journal-article",
-          "topics": [
-            "gce-core"
-          ],
-          "publicationDate": "2026",
-          "datePrecision": "year",
-          "dateSource": "print",
-          "onlinePublicationDate": "",
-          "printPublicationDate": "2026",
-          "categories": {
-            "type": [
-              "research"
-            ],
-            "host": [
-              "unknown"
-            ],
-            "synthetase": [
-              "unknown"
-            ],
-            "nature": [],
-            "innovation": [],
-            "application": []
-          },
-          "publisherImageStatus": "http_error"
-        },
-        {
           "id": "DOI:10.1039/d6cb00201c",
           "doi": "10.1039/d6cb00201c",
           "title": "Unnatural amino acids in biological chemistry",
@@ -44532,7 +44819,7 @@
             "innovation": [],
             "application": []
           },
-          "publisherImageStatus": "http_error"
+          "publisherImageStatus": "no_graphic_detected"
         },
         {
           "id": "DOI:10.1021/jacs.6c22193",
@@ -44868,16 +45155,230 @@
             ]
           },
           "publisherImageStatus": "no_graphic_detected"
+        },
+        {
+          "id": "DOI:10.21769/bioprotoc.5968",
+          "doi": "10.21769/bioprotoc.5968",
+          "title": "Site-Specific L-Anap Incorporation by Genetic Code Expansion for Minimally Perturbative Imaging of TDP-43 in Mammalian Cells",
+          "journal": "BIO-PROTOCOL",
+          "abstract": "",
+          "authors": "Suheng Wu, Weiyang Li, Beijia Feng, Hao Chen, Jiou Wang",
+          "authorDetails": [
+            {
+              "firstName": "Suheng",
+              "lastName": "Wu",
+              "fullName": "Suheng Wu"
+            },
+            {
+              "firstName": "Weiyang",
+              "lastName": "Li",
+              "fullName": "Weiyang Li"
+            },
+            {
+              "firstName": "Beijia",
+              "lastName": "Feng",
+              "fullName": "Beijia Feng"
+            },
+            {
+              "firstName": "Hao",
+              "lastName": "Chen",
+              "fullName": "Hao Chen"
+            },
+            {
+              "firstName": "Jiou",
+              "lastName": "Wang",
+              "fullName": "Jiou Wang"
+            }
+          ],
+          "year": "2027",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.21769/bioprotoc.5968",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.21769/bioprotoc.5968",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "gce-core"
+          ],
+          "publicationDate": "2027",
+          "datePrecision": "year",
+          "dateSource": "print",
+          "onlinePublicationDate": "",
+          "printPublicationDate": "2027",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "mammalian"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": [
+              "imaging"
+            ]
+          },
+          "publisherImageStatus": "http_error"
+        },
+        {
+          "id": "DOI:10.1002/anie-2026-m2412033500",
+          "doi": "10.1002/anie-2026-m2412033500",
+          "title": "Inside Front Cover: Synthesis of a Stable Hydrophilic trans ‐Cyclooctene Amino Acid Unlocks Fast Bioorthogonal Click Chemistry for the Generation of Antibody‐Drug Conjugates by Genetic Code Expansion",
+          "journal": "Angewandte Chemie International Edition",
+          "abstract": "",
+          "authors": "Georgi R. Genov, Dina Osmanović, Ines Bašić, Christine Koehler, Paul F. Sauter",
+          "authorDetails": [
+            {
+              "firstName": "Georgi R.",
+              "lastName": "Genov",
+              "fullName": "Georgi R. Genov"
+            },
+            {
+              "firstName": "Dina",
+              "lastName": "Osmanović",
+              "fullName": "Dina Osmanović"
+            },
+            {
+              "firstName": "Ines",
+              "lastName": "Bašić",
+              "fullName": "Ines Bašić"
+            },
+            {
+              "firstName": "Christine",
+              "lastName": "Koehler",
+              "fullName": "Christine Koehler"
+            },
+            {
+              "firstName": "Paul F.",
+              "lastName": "Sauter",
+              "fullName": "Paul F. Sauter"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1002/anie-2026-m2412033500",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1002/anie-2026-m2412033500",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "gce-core"
+          ],
+          "publicationDate": "2026-12-28",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-28",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "application"
+            ],
+            "innovation": [],
+            "application": [
+              "therapeutics"
+            ]
+          },
+          "publisherImageStatus": "host_deferred"
+        },
+        {
+          "id": "DOI:10.1002/ange-2026-m2412033500",
+          "doi": "10.1002/ange-2026-m2412033500",
+          "title": "Inside Front Cover: Synthesis of a Stable Hydrophilic trans ‐Cyclooctene Amino Acid Unlocks Fast Bioorthogonal Click Chemistry for the Generation of Antibody‐Drug Conjugates by Genetic Code Expansion",
+          "journal": "Angewandte Chemie",
+          "abstract": "",
+          "authors": "Georgi R. Genov, Dina Osmanović, Ines Bašić, Christine Koehler, Paul F. Sauter",
+          "authorDetails": [
+            {
+              "firstName": "Georgi R.",
+              "lastName": "Genov",
+              "fullName": "Georgi R. Genov"
+            },
+            {
+              "firstName": "Dina",
+              "lastName": "Osmanović",
+              "fullName": "Dina Osmanović"
+            },
+            {
+              "firstName": "Ines",
+              "lastName": "Bašić",
+              "fullName": "Ines Bašić"
+            },
+            {
+              "firstName": "Christine",
+              "lastName": "Koehler",
+              "fullName": "Christine Koehler"
+            },
+            {
+              "firstName": "Paul F.",
+              "lastName": "Sauter",
+              "fullName": "Paul F. Sauter"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1002/ange-2026-m2412033500",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1002/ange-2026-m2412033500",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "gce-core"
+          ],
+          "publicationDate": "2026-12-28",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-28",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "application"
+            ],
+            "innovation": [],
+            "application": [
+              "therapeutics"
+            ]
+          },
+          "publisherImageStatus": "host_deferred"
         }
       ],
-      "total": 266,
+      "total": 269,
       "cursor": null,
-      "query": "TITLE_ABS:(\"genetic code expansion\" OR \"non-canonical amino acid\" OR \"noncanonical amino acid\" OR \"unnatural amino acid\" OR \"amber suppression\" OR \"orthogonal translation\" OR \"orthogonal aminoacyl-tRNA synthetase\" OR \"orthogonal tRNA synthetase\") AND FIRST_PDATE:[2025-12-28 TO 2026-12-28]",
+      "query": "TITLE_ABS:(\"genetic code expansion\" OR \"non-canonical amino acid\" OR \"noncanonical amino acid\" OR \"unnatural amino acid\" OR \"amber suppression\" OR \"orthogonal translation\" OR \"orthogonal aminoacyl-tRNA synthetase\" OR \"orthogonal tRNA synthetase\") AND FIRST_PDATE:[2025-12-29 TO 2026-12-29]",
       "complete": true,
-      "updated": "2026-12-28T09:47:42.865122+00:00",
-      "crossrefCount": 108,
-      "crossrefUpdated": "2026-12-28T09:48:08.988669+00:00",
-      "imageCount": 128
+      "updated": "2026-12-29T09:32:50.668534+00:00",
+      "crossrefCount": 109,
+      "crossrefUpdated": "2026-12-29T09:33:32.094744+00:00",
+      "imageCount": 129
     },
     "directed-evolution": {
       "papers": [
@@ -83226,7 +83727,7 @@
           "doi": "10.1021/acscatal.6c00759",
           "pmcid": "PMC13097142",
           "oa": true,
-          "citations": 0,
+          "citations": 1,
           "license": "cc by-nc-nd",
           "url": "https://europepmc.org/article/MED/42022779",
           "authorDetails": [
@@ -89438,7 +89939,7 @@
           "doi": "10.1021/jacs.5c18603",
           "pmcid": "PMC12983315",
           "oa": true,
-          "citations": 0,
+          "citations": 1,
           "license": "cc by-nc-nd",
           "url": "https://europepmc.org/article/MED/41757712",
           "authorDetails": [
@@ -99012,7 +99513,7 @@
               "imaging"
             ]
           },
-          "publisherImageStatus": "request_failed"
+          "publisherImageStatus": "no_graphic_detected"
         },
         {
           "id": "DOI:10.1002/ange.202524718",
@@ -100821,7 +101322,7 @@
             "innovation-de": [],
             "application": []
           },
-          "publisherImageStatus": "http_error"
+          "publisherImageStatus": "no_graphic_detected"
         },
         {
           "id": "DOI:10.1021/acsappcat.6c00123",
@@ -101094,11 +101595,11 @@
       ],
       "total": 373,
       "cursor": null,
-      "query": "TITLE_ABS:\"directed evolution\" AND TITLE_ABS:(protein OR enzyme) AND FIRST_PDATE:[2025-12-28 TO 2026-12-28]",
+      "query": "TITLE_ABS:\"directed evolution\" AND TITLE_ABS:(protein OR enzyme) AND FIRST_PDATE:[2025-12-29 TO 2026-12-29]",
       "complete": true,
-      "updated": "2026-12-28T09:47:42.865122+00:00",
+      "updated": "2026-12-29T09:32:50.668534+00:00",
       "crossrefCount": 48,
-      "crossrefUpdated": "2026-12-28T09:48:08.988669+00:00",
+      "crossrefUpdated": "2026-12-29T09:33:32.094744+00:00",
       "imageCount": 120
     },
     "enzyme-engineering": {
@@ -127446,90 +127947,6 @@
           "publisherImageStatus": "host_deferred"
         },
         {
-          "id": "PPR:PPR1229660",
-          "title": "PocketX: Preference Alignment for Protein Pockets Design through Group Relative Policy Optimization",
-          "year": "2025",
-          "journal": "",
-          "abstract": "Design:   ing protein pockets that target specific ligands is crucial for drug discovery and enzyme engineering. Although deep generative models show promise in proposing high-quality pockets, they are usually trained purely to match the data distribution and therefore overlook key biophysical properties, such as binding affinity, expression, and solubility, that ultimately determine developability and success. We introduce PocketX, an online reinforcement learning framework that explicitly aligns a generative model with desired biophysical properties. The framework first trains a base model that co-designs pocket structures and sequences conditioned on a target ligand, and then fine-tunes this model with Group Relative Policy Optimization (GRPO) to reward the desired attributes. Because GRPO employs group-relative rewards, it produces lower-variance policy updates, resulting in more stable and efficient learning than competing alignment strategies. Evaluated on the CrossDocked2020 benchmark, PocketX surpasses existing methods in metrics such as binding energy and evolutionary plausibility. Ablation studies further show that GRPO outperforms alternative alignment strategies, including Direct Preference Optimization (DPO), confirming GRPO’s effectiveness for biophysical property alignment.",
-          "authors": "Fan Y, He Z, Li B, He B, Zhang M, Zhang J, Zhang H.",
-          "doi": "10.64898/2025.12.28.696754",
-          "pmcid": "",
-          "oa": false,
-          "citations": 0,
-          "license": "",
-          "url": "https://europepmc.org/article/PPR/PPR1229660",
-          "authorDetails": [
-            {
-              "fullName": "Fan Y",
-              "lastName": "Fan",
-              "firstName": "Yuliang",
-              "initials": "Y"
-            },
-            {
-              "fullName": "He Z",
-              "lastName": "He",
-              "firstName": "Zaikai",
-              "initials": "Z"
-            },
-            {
-              "fullName": "Li B",
-              "lastName": "Li",
-              "firstName": "Bin",
-              "initials": "B"
-            },
-            {
-              "fullName": "He B",
-              "lastName": "He",
-              "firstName": "Bin",
-              "initials": "B"
-            },
-            {
-              "fullName": "Zhang M",
-              "lastName": "Zhang",
-              "firstName": "Mingshu",
-              "initials": "M"
-            },
-            {
-              "fullName": "Zhang J",
-              "lastName": "Zhang",
-              "firstName": "Jian",
-              "initials": "J"
-            },
-            {
-              "fullName": "Zhang H",
-              "lastName": "Zhang",
-              "firstName": "Haicang",
-              "initials": "H"
-            }
-          ],
-          "publicationDate": "2025",
-          "datePrecision": "year",
-          "dateSource": "",
-          "onlinePublicationDate": "",
-          "printPublicationDate": "",
-          "pubTypes": [
-            "Preprint"
-          ],
-          "categories": {
-            "type": [
-              "unknown"
-            ],
-            "host": [
-              "unknown"
-            ],
-            "strategy": [],
-            "nature": [],
-            "innovation-ee": [],
-            "application": [
-              "therapeutics"
-            ]
-          },
-          "topics": [
-            "enzyme-engineering"
-          ],
-          "publisherImageStatus": "host_deferred"
-        },
-        {
           "id": "DOI:10.1021/acscatal.6c06176",
           "doi": "10.1021/acscatal.6c06176",
           "title": "Ancestral Sequence Reconstruction as an Emerging Strategy for AI-Integrated Enzyme Engineering",
@@ -129369,13 +129786,13 @@
           "publisherImageStatus": "no_graphic_detected"
         }
       ],
-      "total": 194,
+      "total": 193,
       "cursor": null,
-      "query": "TITLE_ABS:\"enzyme engineering\" AND TITLE_ABS:(\"amino acid\" OR protein) AND FIRST_PDATE:[2025-12-28 TO 2026-12-28]",
+      "query": "TITLE_ABS:\"enzyme engineering\" AND TITLE_ABS:(\"amino acid\" OR protein) AND FIRST_PDATE:[2025-12-29 TO 2026-12-29]",
       "complete": true,
-      "updated": "2026-12-28T09:47:42.865122+00:00",
+      "updated": "2026-12-29T09:32:50.668534+00:00",
       "crossrefCount": 24,
-      "crossrefUpdated": "2026-12-28T09:48:08.988669+00:00",
+      "crossrefUpdated": "2026-12-29T09:33:32.094744+00:00",
       "imageCount": 55
     },
     "ultrasound-prodrug": {
@@ -130113,7 +130530,7 @@
           "topics": [
             "ultrasound-prodrug"
           ],
-          "publisherImageStatus": "http_error"
+          "publisherImageStatus": "request_failed"
         },
         {
           "id": "MED:43123643",
@@ -140121,7 +140538,7 @@
           "doi": "10.3389/fchem.2026.1804709",
           "pmcid": "PMC13057483",
           "oa": true,
-          "citations": 0,
+          "citations": 1,
           "license": "cc by",
           "url": "https://europepmc.org/article/MED/41958636",
           "authorDetails": [
@@ -149636,7 +150053,7 @@
         {
           "id": "DOI:10.1016/j.biomaterials.2026.124890",
           "doi": "10.1016/j.biomaterials.2026.124890",
-          "title": "Molecularly Engineered NIR-II Porphyrinic Sonosensitizer for Ultrasound-Triggered CO Release and Oxygen–ROS Self-Amplifying Sono-Immunotherapy",
+          "title": "Molecularly engineered NIR-II porphyrinic sonosensitizer for ultrasound-triggered CO release and oxygen–ROS self-amplifying sono-immunotherapy",
           "journal": "Biomaterials",
           "abstract": "",
           "authors": "Xiaoming Hu, Jinshuo Mi, Jingqi Lv, Zejing Chen, Fengwei Sun, Wen Ma, Zhen Yang",
@@ -149677,7 +150094,7 @@
               "fullName": "Zhen Yang"
             }
           ],
-          "year": "2026",
+          "year": "2027",
           "oa": false,
           "pmcid": "",
           "license": "",
@@ -149690,11 +150107,11 @@
           "topics": [
             "ultrasound-prodrug"
           ],
-          "publicationDate": "2026-12",
+          "publicationDate": "2027-06",
           "datePrecision": "month",
           "dateSource": "print",
           "onlinePublicationDate": "",
-          "printPublicationDate": "2026-12",
+          "printPublicationDate": "2027-06",
           "categories": {
             "type": [
               "research"
@@ -149793,16 +150210,16 @@
       ],
       "total": 125,
       "cursor": null,
-      "query": "TITLE_ABS:((ultrasound AND prodrug) OR (\"ultrasound-triggered\" AND (drug OR release)) OR (\"ultrasound triggered\" AND (drug OR release))) AND FIRST_PDATE:[2025-12-28 TO 2026-12-28]",
+      "query": "TITLE_ABS:((ultrasound AND prodrug) OR (\"ultrasound-triggered\" AND (drug OR release)) OR (\"ultrasound triggered\" AND (drug OR release))) AND FIRST_PDATE:[2025-12-29 TO 2026-12-29]",
       "complete": true,
-      "updated": "2026-12-28T09:47:42.865122+00:00",
+      "updated": "2026-12-29T09:32:50.668534+00:00",
       "crossrefCount": 56,
-      "crossrefUpdated": "2026-12-28T09:48:08.988669+00:00",
+      "crossrefUpdated": "2026-12-29T09:33:32.094744+00:00",
       "imageCount": 48
     }
   },
-  "crossrefUpdated": "2026-12-28T09:48:08.988669+00:00",
-  "enrichedAt": "2026-12-28T09:57:16.660457+00:00",
-  "publisherEnrichedAt": "2026-12-28T09:57:16.959941+00:00",
-  "automaticGraphicsAt": "2026-12-28T10:02:12.612318+00:00"
+  "crossrefUpdated": "2026-12-29T09:33:32.094744+00:00",
+  "enrichedAt": "2026-12-29T09:52:33.250497+00:00",
+  "publisherEnrichedAt": "2026-12-29T09:52:33.561155+00:00",
+  "automaticGraphicsAt": "2026-12-29T09:56:16.238994+00:00"
 }

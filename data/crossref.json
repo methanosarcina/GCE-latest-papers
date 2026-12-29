@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-12-28T09:48:08.988669+00:00",
+  "updated": "2026-12-29T09:33:32.094744+00:00",
   "topics": {
     "gce-core": {
-      "lastAttempt": "2026-12-28T09:48:08.988669+00:00",
-      "fromDate": "2025-12-28",
-      "lastSuccess": "2026-12-28T09:48:08.988669+00:00",
+      "lastAttempt": "2026-12-29T09:33:32.094744+00:00",
+      "fromDate": "2025-12-29",
+      "lastSuccess": "2026-12-29T09:33:32.094744+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -8666,7 +8666,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 6,
+          "citations": 7,
           "url": "https://doi.org/10.1038/s41557-026-02116-7",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1038/s41557-026-02116-7",
@@ -13896,13 +13896,224 @@
               "therapeutics"
             ]
           }
+        },
+        {
+          "id": "DOI:10.21769/bioprotoc.5968",
+          "doi": "10.21769/bioprotoc.5968",
+          "title": "Site-Specific L-Anap Incorporation by Genetic Code Expansion for Minimally Perturbative Imaging of TDP-43 in Mammalian Cells",
+          "journal": "BIO-PROTOCOL",
+          "abstract": "",
+          "authors": "Suheng Wu, Weiyang Li, Beijia Feng, Hao Chen, Jiou Wang",
+          "authorDetails": [
+            {
+              "firstName": "Suheng",
+              "lastName": "Wu",
+              "fullName": "Suheng Wu"
+            },
+            {
+              "firstName": "Weiyang",
+              "lastName": "Li",
+              "fullName": "Weiyang Li"
+            },
+            {
+              "firstName": "Beijia",
+              "lastName": "Feng",
+              "fullName": "Beijia Feng"
+            },
+            {
+              "firstName": "Hao",
+              "lastName": "Chen",
+              "fullName": "Hao Chen"
+            },
+            {
+              "firstName": "Jiou",
+              "lastName": "Wang",
+              "fullName": "Jiou Wang"
+            }
+          ],
+          "year": "2027",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.21769/bioprotoc.5968",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.21769/bioprotoc.5968",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "gce-core"
+          ],
+          "publicationDate": "2027",
+          "datePrecision": "year",
+          "dateSource": "print",
+          "onlinePublicationDate": "",
+          "printPublicationDate": "2027",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "mammalian"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [],
+            "innovation": [],
+            "application": [
+              "imaging"
+            ]
+          }
+        },
+        {
+          "id": "DOI:10.1002/anie-2026-m2412033500",
+          "doi": "10.1002/anie-2026-m2412033500",
+          "title": "Inside Front Cover: Synthesis of a Stable Hydrophilic trans ‐Cyclooctene Amino Acid Unlocks Fast Bioorthogonal Click Chemistry for the Generation of Antibody‐Drug Conjugates by Genetic Code Expansion",
+          "journal": "Angewandte Chemie International Edition",
+          "abstract": "",
+          "authors": "Georgi R. Genov, Dina Osmanović, Ines Bašić, Christine Koehler, Paul F. Sauter",
+          "authorDetails": [
+            {
+              "firstName": "Georgi R.",
+              "lastName": "Genov",
+              "fullName": "Georgi R. Genov"
+            },
+            {
+              "firstName": "Dina",
+              "lastName": "Osmanović",
+              "fullName": "Dina Osmanović"
+            },
+            {
+              "firstName": "Ines",
+              "lastName": "Bašić",
+              "fullName": "Ines Bašić"
+            },
+            {
+              "firstName": "Christine",
+              "lastName": "Koehler",
+              "fullName": "Christine Koehler"
+            },
+            {
+              "firstName": "Paul F.",
+              "lastName": "Sauter",
+              "fullName": "Paul F. Sauter"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1002/anie-2026-m2412033500",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1002/anie-2026-m2412033500",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "gce-core"
+          ],
+          "publicationDate": "2026-12-28",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-28",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "application"
+            ],
+            "innovation": [],
+            "application": [
+              "therapeutics"
+            ]
+          }
+        },
+        {
+          "id": "DOI:10.1002/ange-2026-m2412033500",
+          "doi": "10.1002/ange-2026-m2412033500",
+          "title": "Inside Front Cover: Synthesis of a Stable Hydrophilic trans ‐Cyclooctene Amino Acid Unlocks Fast Bioorthogonal Click Chemistry for the Generation of Antibody‐Drug Conjugates by Genetic Code Expansion",
+          "journal": "Angewandte Chemie",
+          "abstract": "",
+          "authors": "Georgi R. Genov, Dina Osmanović, Ines Bašić, Christine Koehler, Paul F. Sauter",
+          "authorDetails": [
+            {
+              "firstName": "Georgi R.",
+              "lastName": "Genov",
+              "fullName": "Georgi R. Genov"
+            },
+            {
+              "firstName": "Dina",
+              "lastName": "Osmanović",
+              "fullName": "Dina Osmanović"
+            },
+            {
+              "firstName": "Ines",
+              "lastName": "Bašić",
+              "fullName": "Ines Bašić"
+            },
+            {
+              "firstName": "Christine",
+              "lastName": "Koehler",
+              "fullName": "Christine Koehler"
+            },
+            {
+              "firstName": "Paul F.",
+              "lastName": "Sauter",
+              "fullName": "Paul F. Sauter"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1002/ange-2026-m2412033500",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1002/ange-2026-m2412033500",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "gce-core"
+          ],
+          "publicationDate": "2026-12-28",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-28",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "application"
+            ],
+            "innovation": [],
+            "application": [
+              "therapeutics"
+            ]
+          }
         }
       ]
     },
     "directed-evolution": {
-      "lastAttempt": "2026-12-28T09:48:08.988669+00:00",
-      "fromDate": "2025-12-28",
-      "lastSuccess": "2026-12-28T09:48:08.988669+00:00",
+      "lastAttempt": "2026-12-29T09:33:32.094744+00:00",
+      "fromDate": "2025-12-29",
+      "lastSuccess": "2026-12-29T09:33:32.094744+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -21386,7 +21597,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 7,
+          "citations": 8,
           "url": "https://doi.org/10.1021/jacs.6c08775",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/jacs.6c08775",
@@ -22684,10 +22895,10 @@
       ]
     },
     "enzyme-engineering": {
-      "lastAttempt": "2026-12-28T09:48:08.988669+00:00",
-      "fromDate": "2025-12-28",
+      "lastAttempt": "2026-12-29T09:33:32.094744+00:00",
+      "fromDate": "2025-12-29",
       "status": "ok",
-      "lastSuccess": "2026-12-28T09:48:08.988669+00:00",
+      "lastSuccess": "2026-12-29T09:33:32.094744+00:00",
       "toDate": "2026-09-30",
       "papers": [
         {
@@ -27448,9 +27659,9 @@
       ]
     },
     "ultrasound-prodrug": {
-      "lastAttempt": "2026-12-28T09:48:08.988669+00:00",
-      "fromDate": "2025-12-28",
-      "lastSuccess": "2026-12-28T09:48:08.988669+00:00",
+      "lastAttempt": "2026-12-29T09:33:32.094744+00:00",
+      "fromDate": "2025-12-29",
+      "lastSuccess": "2026-12-29T09:33:32.094744+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -30092,7 +30303,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 0,
+          "citations": 1,
           "url": "https://doi.org/10.1021/jacs.6c11261",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/jacs.6c11261",
@@ -34022,7 +34233,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 0,
+          "citations": 1,
           "url": "https://doi.org/10.1021/jacs.6c13439",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/jacs.6c13439",
@@ -35131,7 +35342,7 @@
         {
           "id": "DOI:10.1016/j.biomaterials.2026.124890",
           "doi": "10.1016/j.biomaterials.2026.124890",
-          "title": "Molecularly Engineered NIR-II Porphyrinic Sonosensitizer for Ultrasound-Triggered CO Release and Oxygen–ROS Self-Amplifying Sono-Immunotherapy",
+          "title": "Molecularly engineered NIR-II porphyrinic sonosensitizer for ultrasound-triggered CO release and oxygen–ROS self-amplifying sono-immunotherapy",
           "journal": "Biomaterials",
           "abstract": "",
           "authors": "Xiaoming Hu, Jinshuo Mi, Jingqi Lv, Zejing Chen, Fengwei Sun, Wen Ma, Zhen Yang",
@@ -35172,7 +35383,7 @@
               "fullName": "Zhen Yang"
             }
           ],
-          "year": "2026",
+          "year": "2027",
           "oa": false,
           "pmcid": "",
           "license": "",
@@ -35185,11 +35396,11 @@
           "topics": [
             "ultrasound-prodrug"
           ],
-          "publicationDate": "2026-12",
+          "publicationDate": "2027-06",
           "datePrecision": "month",
           "dateSource": "print",
           "onlinePublicationDate": "",
-          "printPublicationDate": "2026-12",
+          "printPublicationDate": "2027-06",
           "categories": {
             "type": [
               "research"
