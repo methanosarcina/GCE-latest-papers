@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-12-29T09:33:32.094744+00:00",
+  "updated": "2026-12-30T09:19:45.941192+00:00",
   "topics": {
     "gce-core": {
-      "lastAttempt": "2026-12-29T09:33:32.094744+00:00",
-      "fromDate": "2025-12-29",
-      "lastSuccess": "2026-12-29T09:33:32.094744+00:00",
+      "lastAttempt": "2026-12-30T09:19:45.941192+00:00",
+      "fromDate": "2025-12-30",
+      "lastSuccess": "2026-12-30T09:19:45.941192+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -950,6 +950,21 @@
             "nature": [],
             "innovation": [],
             "application": []
+          },
+          "figure": {
+            "url": "assets/publisher/c679f594da2d2e8385cb1e9e40aaf6fa.png",
+            "kind": "期刊目录图",
+            "provider": "publisher-rss",
+            "source": "https://pubs.acs.org/acscii/article/12/12/2068/5476281/Genetic-Code-Expansion-with-Chalcogenated",
+            "feedSource": "https://pubs.acs.org/rss/acscii/currentIssue.xml",
+            "doi": "10.1021/acscentsci.6c01159",
+            "match": "exact-doi",
+            "evidence": "Publisher-designated RSS article image",
+            "caption": "出版社官方 RSS 为该 DOI 提供的期刊配图。",
+            "storage": "local",
+            "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/acscii/12/12/10.1021_acscentsci.6c01159/1/oc6c01159_0009.png",
+            "sha256": "c679f594da2d2e8385cb1e9e40aaf6fa76c734b56efdc4fcc1e83ccfe99fc183",
+            "checkedAt": "2026-12-24T09:05:25.667700+00:00"
           }
         },
         {
@@ -1708,7 +1723,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 2,
+          "citations": 3,
           "url": "https://doi.org/10.1016/j.ejmech.2026.119160",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1016/j.ejmech.2026.119160",
@@ -4409,7 +4424,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 7,
+          "citations": 8,
           "url": "https://doi.org/10.1016/j.cclet.2025.111678",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1016/j.cclet.2025.111678",
@@ -14111,9 +14126,9 @@
       ]
     },
     "directed-evolution": {
-      "lastAttempt": "2026-12-29T09:33:32.094744+00:00",
-      "fromDate": "2025-12-29",
-      "lastSuccess": "2026-12-29T09:33:32.094744+00:00",
+      "lastAttempt": "2026-12-30T09:19:45.941192+00:00",
+      "fromDate": "2025-12-30",
+      "lastSuccess": "2026-12-30T09:19:45.941192+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -22895,10 +22910,10 @@
       ]
     },
     "enzyme-engineering": {
-      "lastAttempt": "2026-12-29T09:33:32.094744+00:00",
-      "fromDate": "2025-12-29",
+      "lastAttempt": "2026-12-30T09:19:45.941192+00:00",
+      "fromDate": "2025-12-30",
       "status": "ok",
-      "lastSuccess": "2026-12-29T09:33:32.094744+00:00",
+      "lastSuccess": "2026-12-30T09:19:45.941192+00:00",
       "toDate": "2026-09-30",
       "papers": [
         {
@@ -27659,9 +27674,9 @@
       ]
     },
     "ultrasound-prodrug": {
-      "lastAttempt": "2026-12-29T09:33:32.094744+00:00",
-      "fromDate": "2025-12-29",
-      "lastSuccess": "2026-12-29T09:33:32.094744+00:00",
+      "lastAttempt": "2026-12-30T09:19:45.941192+00:00",
+      "fromDate": "2025-12-30",
+      "lastSuccess": "2026-12-30T09:19:45.941192+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -31373,7 +31388,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 19,
+          "citations": 20,
           "url": "https://doi.org/10.1021/acsnano.5c14557",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/acsnano.5c14557",
@@ -35492,6 +35507,108 @@
             "application": [
               "therapeutics"
             ]
+          }
+        },
+        {
+          "id": "DOI:10.1016/j.mtbio.2026.103996",
+          "doi": "10.1016/j.mtbio.2026.103996",
+          "title": "An Ultrasound-Triggered Piezoelectric Nanozyme Microneedle Array Reversing Fibroblast Activation to Mitigate Fibrotic Scarring in Spinal Cord Injury",
+          "journal": "Materials Today Bio",
+          "abstract": "",
+          "authors": "Xiangyu Liu, Duoyi Zhao, Weishi Hong, Kai Jin, Weiwei Zhao, Jingxian Mao, Sihan Hu, Huihui Wang, Zhuobin Xu, Xing Zhang, Chun Pan, Dandan Li, Hao Chen",
+          "authorDetails": [
+            {
+              "firstName": "Xiangyu",
+              "lastName": "Liu",
+              "fullName": "Xiangyu Liu"
+            },
+            {
+              "firstName": "Duoyi",
+              "lastName": "Zhao",
+              "fullName": "Duoyi Zhao"
+            },
+            {
+              "firstName": "Weishi",
+              "lastName": "Hong",
+              "fullName": "Weishi Hong"
+            },
+            {
+              "firstName": "Kai",
+              "lastName": "Jin",
+              "fullName": "Kai Jin"
+            },
+            {
+              "firstName": "Weiwei",
+              "lastName": "Zhao",
+              "fullName": "Weiwei Zhao"
+            },
+            {
+              "firstName": "Jingxian",
+              "lastName": "Mao",
+              "fullName": "Jingxian Mao"
+            },
+            {
+              "firstName": "Sihan",
+              "lastName": "Hu",
+              "fullName": "Sihan Hu"
+            },
+            {
+              "firstName": "Huihui",
+              "lastName": "Wang",
+              "fullName": "Huihui Wang"
+            },
+            {
+              "firstName": "Zhuobin",
+              "lastName": "Xu",
+              "fullName": "Zhuobin Xu"
+            },
+            {
+              "firstName": "Xing",
+              "lastName": "Zhang",
+              "fullName": "Xing Zhang"
+            },
+            {
+              "firstName": "Chun",
+              "lastName": "Pan",
+              "fullName": "Chun Pan"
+            },
+            {
+              "firstName": "Dandan",
+              "lastName": "Li",
+              "fullName": "Dandan Li"
+            },
+            {
+              "firstName": "Hao",
+              "lastName": "Chen",
+              "fullName": "Hao Chen"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1016/j.mtbio.2026.103996",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1016/j.mtbio.2026.103996",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "ultrasound-prodrug"
+          ],
+          "publicationDate": "2026-12",
+          "datePrecision": "month",
+          "dateSource": "print",
+          "onlinePublicationDate": "",
+          "printPublicationDate": "2026-12",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "payload": [],
+            "mechanism": [],
+            "nature": [],
+            "application": []
           }
         }
       ]

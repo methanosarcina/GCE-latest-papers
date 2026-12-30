@@ -3266,6 +3266,18 @@
     "MED:43223944": {
       "checkedAt": "2026-12-24T09:00:23.449221+00:00",
       "status": "found"
+    },
+    "MED:43237397": {
+      "checkedAt": "2026-12-30T09:34:05.169888+00:00",
+      "status": "HTTP Error 500: Internal Server Error"
+    },
+    "MED:43249641": {
+      "checkedAt": "2026-12-30T09:34:05.169888+00:00",
+      "status": "HTTP Error 500: Internal Server Error"
+    },
+    "PMC:PMC13908914": {
+      "checkedAt": "2026-12-30T09:34:05.169888+00:00",
+      "status": "HTTP Error 500: Internal Server Error"
     }
   }
 }
