@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-12-30T09:19:45.941192+00:00",
+  "updated": "2026-12-31T09:25:18.605101+00:00",
   "topics": {
     "gce-core": {
-      "lastAttempt": "2026-12-30T09:19:45.941192+00:00",
-      "fromDate": "2025-12-30",
-      "lastSuccess": "2026-12-30T09:19:45.941192+00:00",
+      "lastAttempt": "2026-12-31T09:25:18.605101+00:00",
+      "fromDate": "2025-12-31",
+      "lastSuccess": "2026-12-31T09:25:18.605101+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -952,6 +952,23 @@
             "application": []
           },
           "figure": {
+            "url": "assets/publisher/6f2014b8245a73e782716f973c0e2643.webp",
+            "kind": "摘要图",
+            "provider": "pmc-cloud",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13913467/",
+            "doi": "10.1021/acscentsci.6c01159",
+            "pmcid": "PMC13913467",
+            "match": "exact-doi-and-pmcid",
+            "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+            "license": "CC BY",
+            "datasetVersion": 1,
+            "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+            "storage": "local",
+            "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13913467.1/oc6c01159_0010.webp",
+            "sha256": "6f2014b8245a73e782716f973c0e26436f9b8da7ab7bd69b617b8ee0ea2739a9",
+            "checkedAt": "2026-12-30T09:39:59.932226+00:00"
+          },
+          "fallbackFigure": {
             "url": "assets/publisher/c679f594da2d2e8385cb1e9e40aaf6fa.png",
             "kind": "期刊目录图",
             "provider": "publisher-rss",
@@ -2190,10 +2207,10 @@
           "topics": [
             "gce-core"
           ],
-          "publicationDate": "2026-10-02",
+          "publicationDate": "2026-12-30",
           "datePrecision": "day",
           "dateSource": "online",
-          "onlinePublicationDate": "2026-10-02",
+          "onlinePublicationDate": "2026-12-30",
           "printPublicationDate": "",
           "categories": {
             "type": [
@@ -8758,7 +8775,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 0,
+          "citations": 1,
           "url": "https://doi.org/10.1021/acs.jproteome.5c00845",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/acs.jproteome.5c00845",
@@ -12983,6 +13000,12 @@
             "nature": [],
             "innovation": [],
             "application": []
+          },
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7fab/13915576/485d308aa696/BioProtoc-16-24-5912-g001.webp",
+            "kind": "正文插图",
+            "caption": "Figure 1. Comparison of conventional imidazole elution and  bd SENP1-mediated on-column cleavage. His 6 - bd SUMO-tagged target proteins and nonspecifically bound host proteins are captured on immobilized metal affinity chromatography (IMAC) resin. Imidazole elution releases both the target fusion protein and resin-associated contaminants, producing a mixed eluate (left). In contrast, tag-free  bd SENP1 selectively cleaves the target protein from immobilized His 6 - bd SUMO, while the tag, uncleaved fusion protein, and many contaminants remain resin-bound (right). This selective proteolytic elution yields a substantially cleaner target-protein fraction directly from the affinity column.",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13915576/"
           }
         },
         {
@@ -13520,7 +13543,7 @@
           "datePrecision": "day",
           "dateSource": "online",
           "onlinePublicationDate": "2026-12-17",
-          "printPublicationDate": "",
+          "printPublicationDate": "2026-12-30",
           "categories": {
             "type": [
               "research"
@@ -14126,9 +14149,9 @@
       ]
     },
     "directed-evolution": {
-      "lastAttempt": "2026-12-30T09:19:45.941192+00:00",
-      "fromDate": "2025-12-30",
-      "lastSuccess": "2026-12-30T09:19:45.941192+00:00",
+      "lastAttempt": "2026-12-31T09:25:18.605101+00:00",
+      "fromDate": "2025-12-31",
+      "lastSuccess": "2026-12-31T09:25:18.605101+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -14965,10 +14988,10 @@
           "topics": [
             "directed-evolution"
           ],
-          "publicationDate": "2026-12-02",
+          "publicationDate": "2026-12-30",
           "datePrecision": "day",
           "dateSource": "online",
-          "onlinePublicationDate": "2026-12-02",
+          "onlinePublicationDate": "2026-12-30",
           "printPublicationDate": "",
           "categories": {
             "type": [
@@ -16286,7 +16309,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 14,
+          "citations": 15,
           "url": "https://doi.org/10.1126/science.aee1792",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1126/science.aee1792",
@@ -18114,7 +18137,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 65,
+          "citations": 66,
           "url": "https://doi.org/10.1126/science.aea1820",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1126/science.aea1820",
@@ -20671,7 +20694,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 0,
+          "citations": 1,
           "url": "https://doi.org/10.1093/protein/gzag012",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1093/protein/gzag012",
@@ -21016,7 +21039,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 3,
+          "citations": 4,
           "url": "https://doi.org/10.1002/1873-3468.70400",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1002/1873-3468.70400",
@@ -22775,10 +22798,10 @@
           "topics": [
             "directed-evolution"
           ],
-          "publicationDate": "2026-12-20",
+          "publicationDate": "2026-12-30",
           "datePrecision": "day",
           "dateSource": "online",
-          "onlinePublicationDate": "2026-12-20",
+          "onlinePublicationDate": "2026-12-30",
           "printPublicationDate": "",
           "categories": {
             "type": [
@@ -22906,14 +22929,64 @@
             "innovation-de": [],
             "application": []
           }
+        },
+        {
+          "id": "DOI:10.1093/chemle/upag257",
+          "doi": "10.1093/chemle/upag257",
+          "title": "Genotype–Phenotype Linkage in Directed Enzyme Evolution: From Display Technologies to Cell-Free Microcompartments",
+          "journal": "Chemistry Letters",
+          "abstract": "Abstract Accurate linkage between genetic information and enzyme function is essential for directed evolution. This Highlight Review surveys activity-based selection strategies, ranging from display technologies to microdroplet screening and hydrogel-based cell-free systems. We discuss how artificial compartments can support the biosynthesis, functional evaluation, and genetic recovery of enzymes, and how single-molecule gene amplification could strengthen the genotype–phenotype link in future enzyme-screening platforms.",
+          "authors": "Taisei Koga, Noriho Kamiya",
+          "authorDetails": [
+            {
+              "firstName": "Taisei",
+              "lastName": "Koga",
+              "fullName": "Taisei Koga"
+            },
+            {
+              "firstName": "Noriho",
+              "lastName": "Kamiya",
+              "fullName": "Noriho Kamiya"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1093/chemle/upag257",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1093/chemle/upag257",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "directed-evolution"
+          ],
+          "publicationDate": "2026-12-29",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-29",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "other"
+            ],
+            "evolution-method": [],
+            "nature": [],
+            "innovation-de": [],
+            "application": []
+          }
         }
       ]
     },
     "enzyme-engineering": {
-      "lastAttempt": "2026-12-30T09:19:45.941192+00:00",
-      "fromDate": "2025-12-30",
+      "lastAttempt": "2026-12-31T09:25:18.605101+00:00",
+      "fromDate": "2025-12-31",
       "status": "ok",
-      "lastSuccess": "2026-12-30T09:19:45.941192+00:00",
+      "lastSuccess": "2026-12-31T09:25:18.605101+00:00",
       "toDate": "2026-09-30",
       "papers": [
         {
@@ -27674,9 +27747,9 @@
       ]
     },
     "ultrasound-prodrug": {
-      "lastAttempt": "2026-12-30T09:19:45.941192+00:00",
-      "fromDate": "2025-12-30",
-      "lastSuccess": "2026-12-30T09:19:45.941192+00:00",
+      "lastAttempt": "2026-12-31T09:25:18.605101+00:00",
+      "fromDate": "2025-12-31",
+      "lastSuccess": "2026-12-31T09:25:18.605101+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -34810,10 +34883,10 @@
           "topics": [
             "ultrasound-prodrug"
           ],
-          "publicationDate": "2026-12-09",
+          "publicationDate": "2026-12-30",
           "datePrecision": "day",
           "dateSource": "online",
-          "onlinePublicationDate": "2026-12-09",
+          "onlinePublicationDate": "2026-12-30",
           "printPublicationDate": "",
           "categories": {
             "type": [
@@ -35512,7 +35585,7 @@
         {
           "id": "DOI:10.1016/j.mtbio.2026.103996",
           "doi": "10.1016/j.mtbio.2026.103996",
-          "title": "An Ultrasound-Triggered Piezoelectric Nanozyme Microneedle Array Reversing Fibroblast Activation to Mitigate Fibrotic Scarring in Spinal Cord Injury",
+          "title": "An ultrasound-triggered piezoelectric nanozyme microneedle array reversing fibroblast activation to mitigate fibrotic scarring in spinal cord injury",
           "journal": "Materials Today Bio",
           "abstract": "",
           "authors": "Xiangyu Liu, Duoyi Zhao, Weishi Hong, Kai Jin, Weiwei Zhao, Jingxian Mao, Sihan Hu, Huihui Wang, Zhuobin Xu, Xing Zhang, Chun Pan, Dandan Li, Hao Chen",
@@ -35583,7 +35656,7 @@
               "fullName": "Hao Chen"
             }
           ],
-          "year": "2026",
+          "year": "2027",
           "oa": false,
           "pmcid": "",
           "license": "",
@@ -35596,11 +35669,11 @@
           "topics": [
             "ultrasound-prodrug"
           ],
-          "publicationDate": "2026-12",
+          "publicationDate": "2027-02",
           "datePrecision": "month",
           "dateSource": "print",
           "onlinePublicationDate": "",
-          "printPublicationDate": "2026-12",
+          "printPublicationDate": "2027-02",
           "categories": {
             "type": [
               "research"
