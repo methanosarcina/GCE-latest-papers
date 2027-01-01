@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-12-31T09:25:18.605101+00:00",
+  "updated": "2027-01-01T09:46:19.390334+00:00",
   "topics": {
     "gce-core": {
-      "lastAttempt": "2026-12-31T09:25:18.605101+00:00",
-      "fromDate": "2025-12-31",
-      "lastSuccess": "2026-12-31T09:25:18.605101+00:00",
+      "lastAttempt": "2027-01-01T09:46:19.390334+00:00",
+      "fromDate": "2026-01-01",
+      "lastSuccess": "2027-01-01T09:46:19.390334+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -3546,7 +3546,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 3,
+          "citations": 4,
           "url": "https://doi.org/10.1002/anie.202523959",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1002/anie.202523959",
@@ -11898,7 +11898,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 0,
+          "citations": 1,
           "url": "https://doi.org/10.1038/s41467-026-76813-9",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1038/s41467-026-76813-9",
@@ -14149,9 +14149,9 @@
       ]
     },
     "directed-evolution": {
-      "lastAttempt": "2026-12-31T09:25:18.605101+00:00",
-      "fromDate": "2025-12-31",
-      "lastSuccess": "2026-12-31T09:25:18.605101+00:00",
+      "lastAttempt": "2027-01-01T09:46:19.390334+00:00",
+      "fromDate": "2026-01-01",
+      "lastSuccess": "2027-01-01T09:46:19.390334+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -22979,14 +22979,95 @@
             "innovation-de": [],
             "application": []
           }
+        },
+        {
+          "id": "DOI:10.1021/acs.jafc.6c15166",
+          "doi": "10.1021/acs.jafc.6c15166",
+          "title": "Deep Learning-Assisted Directed Evolution Enhances the Catalytic Activity of Maltotetraose-Forming Amylase",
+          "journal": "Journal of Agricultural and Food Chemistry",
+          "abstract": "Abstract Maltotetraose-forming amylases (MFAses) preferentially release maltotetraose from starch, enabling the production of oligosaccharides of defined chain length. MFAps-ΔCBM, which lacks its carbohydrate-binding module, has favorable product specificity and thermal stability. To improve its activity, we first represented mutant sequences using protein language model embeddings and then combined transfer learning with iterative experimental feedback to prioritize candidates. Four screening rounds yielded 11 mutants with higher crude-enzyme activity than the parent. In the fourth round, leave-one-out predictions agreed with the measured direction of change for 12 of 15 mutants (80.0%). Further assays showed that E160A, F174L, and G158D/F174L increased crude-enzyme activity by 22.0%, 38.2%, and 66.3%, respectively, relative to the parent. Finally, molecular dynamics simulations explored the structural basis of the mutation effects. Overall, this workflow supports enzyme engineering when experimental data are limited.",
+          "authors": "Chengjun Fu, Danyang Li, Yixiong Tian, Haocun Kong, Caiming Li, Zhengbiao Gu, Zhaofeng Li",
+          "authorDetails": [
+            {
+              "firstName": "Chengjun",
+              "lastName": "Fu",
+              "fullName": "Chengjun Fu"
+            },
+            {
+              "firstName": "Danyang",
+              "lastName": "Li",
+              "fullName": "Danyang Li"
+            },
+            {
+              "firstName": "Yixiong",
+              "lastName": "Tian",
+              "fullName": "Yixiong Tian"
+            },
+            {
+              "firstName": "Haocun",
+              "lastName": "Kong",
+              "fullName": "Haocun Kong"
+            },
+            {
+              "firstName": "Caiming",
+              "lastName": "Li",
+              "fullName": "Caiming Li"
+            },
+            {
+              "firstName": "Zhengbiao",
+              "lastName": "Gu",
+              "fullName": "Zhengbiao Gu"
+            },
+            {
+              "firstName": "Zhaofeng",
+              "lastName": "Li",
+              "fullName": "Zhaofeng Li"
+            }
+          ],
+          "year": "2026",
+          "oa": false,
+          "pmcid": "",
+          "license": "",
+          "citations": 0,
+          "url": "https://doi.org/10.1021/acs.jafc.6c15166",
+          "metadataSource": "crossref",
+          "metadataURL": "https://api.crossref.org/works/10.1021/acs.jafc.6c15166",
+          "source": "Crossref",
+          "type": "journal-article",
+          "topics": [
+            "directed-evolution"
+          ],
+          "publicationDate": "2026-12-31",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-31",
+          "printPublicationDate": "",
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "evolution-method": [
+              "ml-computational"
+            ],
+            "nature": [],
+            "innovation-de": [
+              "stability"
+            ],
+            "application": [
+              "protein-function"
+            ]
+          }
         }
       ]
     },
     "enzyme-engineering": {
-      "lastAttempt": "2026-12-31T09:25:18.605101+00:00",
-      "fromDate": "2025-12-31",
+      "lastAttempt": "2027-01-01T09:46:19.390334+00:00",
+      "fromDate": "2026-01-01",
       "status": "ok",
-      "lastSuccess": "2026-12-31T09:25:18.605101+00:00",
+      "lastSuccess": "2027-01-01T09:46:19.390334+00:00",
       "toDate": "2026-09-30",
       "papers": [
         {
@@ -23032,7 +23113,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 0,
+          "citations": 1,
           "url": "https://doi.org/10.1021/acscatal.6c06176",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/acscatal.6c06176",
@@ -24035,7 +24116,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 0,
+          "citations": 1,
           "url": "https://doi.org/10.1093/nar/gkag1003",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1093/nar/gkag1003",
@@ -24485,7 +24566,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 0,
+          "citations": 1,
           "url": "https://doi.org/10.1093/nar/gkag879",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1093/nar/gkag879",
@@ -24667,7 +24748,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 5,
+          "citations": 6,
           "url": "https://doi.org/10.1038/s43588-026-01049-y",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1038/s43588-026-01049-y",
@@ -26519,7 +26600,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 1,
+          "citations": 2,
           "url": "https://doi.org/10.3390/ijms27135695",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.3390/ijms27135695",
@@ -26782,7 +26863,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 3,
+          "citations": 4,
           "url": "https://doi.org/10.1186/s40643-026-01096-3",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1186/s40643-026-01096-3",
@@ -27747,9 +27828,9 @@
       ]
     },
     "ultrasound-prodrug": {
-      "lastAttempt": "2026-12-31T09:25:18.605101+00:00",
-      "fromDate": "2025-12-31",
-      "lastSuccess": "2026-12-31T09:25:18.605101+00:00",
+      "lastAttempt": "2027-01-01T09:46:19.390334+00:00",
+      "fromDate": "2026-01-01",
+      "lastSuccess": "2027-01-01T09:46:19.390334+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -33360,7 +33441,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 0,
+          "citations": 1,
           "url": "https://doi.org/10.1016/j.matdes.2026.116299",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1016/j.matdes.2026.116299",

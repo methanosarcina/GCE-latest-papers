@@ -1,11 +1,189 @@
 {
-  "updated": "2026-12-31T09:24:32.555064+00:00",
+  "updated": "2027-01-01T09:44:53.355577+00:00",
   "windowDays": 365,
-  "fromDate": "2025-12-31",
-  "toDate": "2026-12-31",
+  "fromDate": "2026-01-01",
+  "toDate": "2027-01-01",
   "topics": {
     "gce-core": {
       "papers": [
+        {
+          "id": "MED:43062590",
+          "title": "Preparing Site-Specific Antibody-Drug Conjugates (ADC) Through Noncanonical Amino Acid Mutagenesis.",
+          "year": "2027",
+          "journal": "Methods in molecular biology (Clifton, N.J.)",
+          "abstract": "Antibody-drug conjugates (ADCs) are targeted biopharmaceuticals, enabling precise delivery of cytotoxic small-molecule drugs to target cells using monoclonal antibodies. Traditional methods for preparing ADCs that leverage native amino acid residues often lack control over the site and stoichiometry of drug attachment, resulting in product heterogeneity and unfavorable pharmacological properties. These challenges can be mitigated using the genetic code expansion (GCE) technology, which enables incorporation of bioorthogonal noncanonical amino acids (ncAAs) into virtually any predefined site within an antibody. This approach enables preparation of homogeneous ADCs with precise control over the site and drug-to-antibody ratio (DAR). In this chapter, we describe a method for recombinantly expressing and purifying a full-length antibody containing an azide-ncAA, labeling it with a cytotoxic drug molecule using a bioorthogonal strain-promoted azide-alkyne cycloaddition reaction to generate a homogeneous ADC, followed by analytical characterization and assessment of its selective cytotoxicity toward cells expressing the target receptor.",
+          "authors": "Joshi M, Pham Q, Sarkar R, Chatterjee A.",
+          "doi": "10.1007/978-1-0716-5719-5_14",
+          "pmcid": "",
+          "oa": false,
+          "citations": 0,
+          "license": "",
+          "url": "https://europepmc.org/article/MED/43062590",
+          "authorDetails": [
+            {
+              "fullName": "Joshi M",
+              "lastName": "Joshi",
+              "firstName": "Manas",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Chemistry, Boston College, 2609 Beacon Street, Chestnut Hill, MA, 02467, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pham Q",
+              "lastName": "Pham",
+              "firstName": "Quan",
+              "initials": "Q",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Chemistry, Boston College, 2609 Beacon Street, Chestnut Hill, MA, 02467, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sarkar R",
+              "lastName": "Sarkar",
+              "firstName": "Rahul",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Chemistry, Boston College, 2609 Beacon Street, Chestnut Hill, MA, 02467, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Chatterjee A",
+              "lastName": "Chatterjee",
+              "firstName": "Abhishek",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Chemistry, Boston College, 2609 Beacon Street, Chestnut Hill, MA, 02467, USA. abhishek.chatterjee@bc.edu."
+                  }
+                ]
+              }
+            }
+          ],
+          "publicationDate": "2027",
+          "datePrecision": "year",
+          "dateSource": "print",
+          "onlinePublicationDate": "",
+          "printPublicationDate": "2027",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "methodology",
+              "application"
+            ],
+            "innovation": [],
+            "application": [
+              "imaging",
+              "therapeutics"
+            ]
+          },
+          "topics": [
+            "gce-core"
+          ],
+          "publisherImageStatus": "no_graphic_detected"
+        },
+        {
+          "id": "MED:43062583",
+          "title": "Dual-Drug ADC Synthesis Using a Combination of Nonnatural Amino Acid and Cysteine-Based Conjugations.",
+          "year": "2027",
+          "journal": "Methods in molecular biology (Clifton, N.J.)",
+          "abstract": "Antibody-drug conjugates (ADCs) require controlled conjugation strategies to achieve defined drug-to-antibody ratios (DAR) and maintain favorable biophysical and functional properties. Here, we describe a modular workflow for the generation and characterization of site-specifically conjugated ADCs using a cyclopentadiene-containing noncanonical amino acid incorporated into IgG1 antibodies, followed by conjugation via inverse-electron-demand Diels-Alder chemistry. This approach enables selective modification at predefined sites and can be combined with conventional cysteine-based thiol-Michael addition to access complementary conjugation modalities. We describe detailed procedures for antibody expression in mammalian cells, purification, conjugation with a panel of drug-linkers, and analytical characterization by mass spectrometry. This platform supports the generation of ADCs with tunable DAR and composition and is compatible with a range of payload-linker constructs.",
+          "authors": "Long B, Owen SC.",
+          "doi": "10.1007/978-1-0716-5719-5_7",
+          "pmcid": "",
+          "oa": false,
+          "citations": 0,
+          "license": "",
+          "url": "https://europepmc.org/article/MED/43062583",
+          "authorDetails": [
+            {
+              "fullName": "Long B",
+              "lastName": "Long",
+              "firstName": "Bonnie",
+              "initials": "B",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Molecular Pharmaceutics, University of Utah, Salt Lake City, UT, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Owen SC",
+              "lastName": "Owen",
+              "firstName": "Shawn C",
+              "initials": "SC",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Molecular Pharmaceutics, University of Utah, Salt Lake City, UT, USA. shawn.owen@hsc.utah.edu."
+                  },
+                  {
+                    "affiliation": "Department of Medicinal Chemistry, College of Pharmacy, University of Utah, Salt Lake City, UT, USA. shawn.owen@hsc.utah.edu."
+                  },
+                  {
+                    "affiliation": "Department of Biomedical Engineering, College of Engineering, University of Utah, Salt Lake City, UT, USA. shawn.owen@hsc.utah.edu."
+                  }
+                ]
+              }
+            }
+          ],
+          "publicationDate": "2027",
+          "datePrecision": "year",
+          "dateSource": "print",
+          "onlinePublicationDate": "",
+          "printPublicationDate": "2027",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "mammalian"
+            ],
+            "synthetase": [
+              "unknown"
+            ],
+            "nature": [
+              "application"
+            ],
+            "innovation": [],
+            "application": [
+              "therapeutics"
+            ]
+          },
+          "topics": [
+            "gce-core"
+          ],
+          "publisherImageStatus": "no_graphic_detected"
+        },
         {
           "id": "MED:43255243",
           "title": "CD38 Receptor Stoichiometry and Density Control Complement Activation by Therapeutic Antibodies.",
@@ -37787,170 +37965,6 @@
           "publisherImageStatus": "host_deferred"
         },
         {
-          "id": "MED:41474055",
-          "title": "Next-Generation Eco-Omics: Integrating Microbial Function Into Predictive Ecosystem Models.",
-          "year": "2026",
-          "journal": "Biotechnology and applied biochemistry",
-          "abstract": "Microorganisms drive essential ecosystem functions by mediating carbon, nitrogen, sulfur, and phosphorus transformations that regulate productivity and shape climate feedbacks. Rapid methodological advances now allow precise linkage of microbial identity, in situ activity, and ecosystem processes across spatial and temporal scales. High-resolution approaches-including long-read metagenomics and Hi-C-generate near-complete metagenome-assembled genomes (MAGs) from diverse environments, enabling reconstruction of microbial and viral-host interaction networks. Activity-resolved tools such as quantitative stable isotope probing (qSIP) and bioorthogonal non-canonical amino acid tagging (BONCAT), combined with fluorescence-activated cell sorting (FACS), yield taxon-specific growth and substrate assimilation rates within hours. Single-cell isotope techniques, including Raman-SIP and nanoSIMS, deliver nanometer-scale metabolic insights. Spatial meta-omics platforms, such as MetaFISH and MALDI-MSI, map metabolites alongside microbial identities with micrometer-level precision. Meanwhile, autonomous sequencing systems, including environmental sample processors and nanopore adaptive sampling, enable real-time (<24 h) ecological surveillance. Integrating these multimodal datasets into trait-based frameworks has reduced uncertainty in carbon flux predictions by nearly 20%. This review synthesizes these innovations, outlines optimized analytical pipelines, and proposes a framework for embedding eco-omics into predictive ecosystem and climate models, supporting evidence-driven management aligned with Climate Action and Life on Land.",
-          "authors": "Mehar K, K KP, Sen AP, Paliwal RK, M BK, Kalidhas AM, Mohapatra TK, Samrat A, Jayabal R.",
-          "doi": "10.1002/bab.70121",
-          "pmcid": "",
-          "oa": false,
-          "citations": 0,
-          "license": "",
-          "url": "https://europepmc.org/article/MED/41474055",
-          "authorDetails": [
-            {
-              "fullName": "Mehar K",
-              "lastName": "Mehar",
-              "firstName": "Kulmani",
-              "initials": "K",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Mechanical and Industrial Engineering, Manipal Institute of Technology, Manipal Academy of Higher Education, Manipal, India."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "K KP",
-              "lastName": "K",
-              "firstName": "Kamakshi Priya",
-              "initials": "KP",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Physics, Saveetha School of Engineering, SIMATS, Saveetha University, Chennai, Tamil Nadu, India."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Sen AP",
-              "lastName": "Sen",
-              "firstName": "Amit Prakash",
-              "initials": "AP",
-              "authorId": {
-                "type": "ORCID",
-                "value": "0000-0002-8196-6549"
-              },
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Electrical and Electronics, ARKA JAIN University, Jamshedpur, Jharkhand, India."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Paliwal RK",
-              "lastName": "Paliwal",
-              "firstName": "Ravi Kumar",
-              "initials": "RK",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Electrical Engineering, Faculty of Engineering and Technology, Parul Institute of Technology, Parul University, Vadodara, Gujarat, India."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "M BK",
-              "lastName": "M",
-              "firstName": "Bhavan Kumar",
-              "initials": "BK",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Civil Engineering, Presidency University, Bengaluru, Karnataka, India."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Kalidhas AM",
-              "lastName": "Kalidhas",
-              "firstName": "Aravindan Munusamy",
-              "initials": "AM",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Mechanical Engineering, Faculty of Engineering and Technology, JAIN (Deemed-to-be University), Bengaluru, Karnataka, India."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Mohapatra TK",
-              "lastName": "Mohapatra",
-              "firstName": "Tapas Kumar",
-              "initials": "TK",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Electrical Engineering, Siksha 'O' Anusandhan (Deemed to be University), Bhubaneswar, Odisha, India."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Samrat A",
-              "lastName": "Samrat",
-              "firstName": "Aseel",
-              "initials": "A",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Hourani Center for Applied Scientific Research, Al-Ahliyya Amman University, Amman, Jordan."
-                  }
-                ]
-              }
-            },
-            {
-              "fullName": "Jayabal R",
-              "lastName": "Jayabal",
-              "firstName": "Ravikumar",
-              "initials": "R",
-              "authorAffiliationDetailsList": {
-                "authorAffiliation": [
-                  {
-                    "affiliation": "Department of Mechanical Engineering, Academy of Maritime Education and Training (AMET) (Deemed to-be University, Chennai, Tamil Nadu, India."
-                  }
-                ]
-              }
-            }
-          ],
-          "publicationDate": "2025-12-31",
-          "datePrecision": "day",
-          "dateSource": "online",
-          "onlinePublicationDate": "2025-12-31",
-          "printPublicationDate": "2026-06",
-          "pubTypes": [
-            "Review",
-            "Journal Article"
-          ],
-          "categories": {
-            "type": [
-              "review"
-            ],
-            "host": [
-              "unknown"
-            ],
-            "synthetase": [
-              "unknown"
-            ],
-            "nature": [],
-            "innovation": [],
-            "application": []
-          },
-          "topics": [
-            "gce-core"
-          ],
-          "publisherImageStatus": "host_deferred"
-        },
-        {
           "id": "DOI:10.1016/j.gresc.2025.04.009",
           "doi": "10.1016/j.gresc.2025.04.009",
           "title": "Efficient bioproduction of 3-(4-thiazolyl)-L-alanine, an unnatural amino acid of pharmaceutical importance, by an enzymatic relay process",
@@ -39659,7 +39673,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 3,
+          "citations": 4,
           "url": "https://doi.org/10.1002/anie.202523959",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1002/anie.202523959",
@@ -44406,7 +44420,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 0,
+          "citations": 1,
           "url": "https://doi.org/10.1038/s41467-026-76813-9",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1038/s41467-026-76813-9",
@@ -45868,17 +45882,622 @@
           "publisherImageStatus": "host_deferred"
         }
       ],
-      "total": 272,
+      "total": 273,
       "cursor": null,
-      "query": "TITLE_ABS:(\"genetic code expansion\" OR \"non-canonical amino acid\" OR \"noncanonical amino acid\" OR \"unnatural amino acid\" OR \"amber suppression\" OR \"orthogonal translation\" OR \"orthogonal aminoacyl-tRNA synthetase\" OR \"orthogonal tRNA synthetase\") AND FIRST_PDATE:[2025-12-31 TO 2026-12-31]",
+      "query": "TITLE_ABS:(\"genetic code expansion\" OR \"non-canonical amino acid\" OR \"noncanonical amino acid\" OR \"unnatural amino acid\" OR \"amber suppression\" OR \"orthogonal translation\" OR \"orthogonal aminoacyl-tRNA synthetase\" OR \"orthogonal tRNA synthetase\") AND FIRST_PDATE:[2026-01-01 TO 2027-01-01]",
       "complete": true,
-      "updated": "2026-12-31T09:24:32.555064+00:00",
+      "updated": "2027-01-01T09:44:53.355577+00:00",
       "crossrefCount": 109,
-      "crossrefUpdated": "2026-12-31T09:25:18.605101+00:00",
+      "crossrefUpdated": "2027-01-01T09:46:19.390334+00:00",
       "imageCount": 132
     },
     "directed-evolution": {
       "papers": [
+        {
+          "id": "PPR:PPR1407043",
+          "title": "Design of glowing plants through the chimeric autoluminescence system",
+          "year": "2026",
+          "journal": "",
+          "abstract": "Bioluminescent systems provide a powerful foundation for engineering luminescent organisms and novel biological tools. The fungal bioluminescence pathway (FBP) is particularly attractive due to its reliance on endogenous, nontoxic substrates, enabling sustained and autonomous light emission. However, heterologous implementation of FBP has been limited by suboptimal enzyme performance. To address this, we identified and engineered a plant-derived polyketide synthase that supported stronger bioluminescence in planta than the corresponding fungal pathway. Directed evolution of core enzymes, combined with spatial coordination of pathway components, further optimized the chimeric autoluminescence system (CAS) and increased light output. The resulting CAS was successfully expressed in eight plant species spanning monocot, dicot, herbaceous, and woody lineages. Despite a substantially reduced construct size, it produced sustained luminescence that made adjacent text legible in dark-room photographs acquired with a 1 s exposure. These findings establish CAS as a promising platform for fundamental plant science and further development of autoluminescent plants.",
+          "authors": "Du H, Luo D, Ge J, Qu C, Yu X, Hu J, Ming X, Lv L, Jiang L, Wang S, Jiang Z, Zhao D, Sun S, Li Y, Zhenkai Wang ZW, Li Y, Xu D, Xu Z, Li H, An S, Tao z, Guan X, Kong C, Sun Y, Wang L, Yu H, Pan C, Zhang L, Tang K, Chen F, Yu J.",
+          "doi": "10.64898/2026.12.29.777439",
+          "pmcid": "",
+          "oa": false,
+          "citations": 0,
+          "license": "",
+          "url": "https://europepmc.org/article/PPR/PPR1407043",
+          "authorDetails": [
+            {
+              "fullName": "Du H",
+              "lastName": "Du",
+              "firstName": "Hao",
+              "initials": "H"
+            },
+            {
+              "fullName": "Luo D",
+              "lastName": "Luo",
+              "firstName": "Daren",
+              "initials": "D"
+            },
+            {
+              "fullName": "Ge J",
+              "lastName": "Ge",
+              "firstName": "Jieyu",
+              "initials": "J"
+            },
+            {
+              "fullName": "Qu C",
+              "lastName": "Qu",
+              "firstName": "Chengyi",
+              "initials": "C"
+            },
+            {
+              "fullName": "Yu X",
+              "lastName": "Yu",
+              "firstName": "Xiaolei",
+              "initials": "X"
+            },
+            {
+              "fullName": "Hu J",
+              "lastName": "Hu",
+              "firstName": "Jin",
+              "initials": "J"
+            },
+            {
+              "fullName": "Ming X",
+              "lastName": "Ming",
+              "firstName": "Xianxu",
+              "initials": "X"
+            },
+            {
+              "fullName": "Lv L",
+              "lastName": "Lv",
+              "firstName": "Lei",
+              "initials": "L"
+            },
+            {
+              "fullName": "Jiang L",
+              "lastName": "Jiang",
+              "firstName": "Ling",
+              "initials": "L"
+            },
+            {
+              "fullName": "Wang S",
+              "lastName": "Wang",
+              "firstName": "Shun",
+              "initials": "S"
+            },
+            {
+              "fullName": "Jiang Z",
+              "lastName": "Jiang",
+              "firstName": "Zhixuan",
+              "initials": "Z"
+            },
+            {
+              "fullName": "Zhao D",
+              "lastName": "Zhao",
+              "firstName": "Dingyan",
+              "initials": "D"
+            },
+            {
+              "fullName": "Sun S",
+              "lastName": "Sun",
+              "firstName": "Siyuan",
+              "initials": "S"
+            },
+            {
+              "fullName": "Li Y",
+              "lastName": "Li",
+              "firstName": "Yingzi",
+              "initials": "Y"
+            },
+            {
+              "fullName": "Zhenkai Wang ZW",
+              "lastName": "Zhenkai Wang",
+              "firstName": "Zhenkai Wang",
+              "initials": "ZW"
+            },
+            {
+              "fullName": "Li Y",
+              "lastName": "Li",
+              "firstName": "Yuhao",
+              "initials": "Y"
+            },
+            {
+              "fullName": "Xu D",
+              "lastName": "Xu",
+              "firstName": "Dang",
+              "initials": "D"
+            },
+            {
+              "fullName": "Xu Z",
+              "lastName": "Xu",
+              "firstName": "Zhitao",
+              "initials": "Z"
+            },
+            {
+              "fullName": "Li H",
+              "lastName": "Li",
+              "firstName": "Hanyu",
+              "initials": "H"
+            },
+            {
+              "fullName": "An S",
+              "lastName": "An",
+              "firstName": "Shijie",
+              "initials": "S"
+            },
+            {
+              "fullName": "Tao z",
+              "lastName": "Tao",
+              "firstName": "zeng",
+              "initials": "z"
+            },
+            {
+              "fullName": "Guan X",
+              "lastName": "Guan",
+              "firstName": "Xueying",
+              "initials": "X"
+            },
+            {
+              "fullName": "Kong C",
+              "lastName": "Kong",
+              "firstName": "Ci",
+              "initials": "C"
+            },
+            {
+              "fullName": "Sun Y",
+              "lastName": "Sun",
+              "firstName": "Yanyan",
+              "initials": "Y"
+            },
+            {
+              "fullName": "Wang L",
+              "lastName": "Wang",
+              "firstName": "Likai",
+              "initials": "L"
+            },
+            {
+              "fullName": "Yu H",
+              "lastName": "Yu",
+              "firstName": "Haoran",
+              "initials": "H"
+            },
+            {
+              "fullName": "Pan C",
+              "lastName": "Pan",
+              "firstName": "Changtian",
+              "initials": "C"
+            },
+            {
+              "fullName": "Zhang L",
+              "lastName": "Zhang",
+              "firstName": "Lihan",
+              "initials": "L"
+            },
+            {
+              "fullName": "Tang K",
+              "lastName": "Tang",
+              "firstName": "Kexuan",
+              "initials": "K"
+            },
+            {
+              "fullName": "Chen F",
+              "lastName": "Chen",
+              "firstName": "Fadi",
+              "initials": "F"
+            },
+            {
+              "fullName": "Yu J",
+              "lastName": "Yu",
+              "firstName": "Jingquan",
+              "initials": "J"
+            }
+          ],
+          "publicationDate": "2026",
+          "datePrecision": "year",
+          "dateSource": "",
+          "onlinePublicationDate": "",
+          "printPublicationDate": "",
+          "pubTypes": [
+            "Preprint"
+          ],
+          "categories": {
+            "type": [
+              "unknown"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "evolution-method": [],
+            "nature": [
+              "methodology"
+            ],
+            "innovation-de": [],
+            "application": []
+          },
+          "topics": [
+            "directed-evolution"
+          ],
+          "publisherImageStatus": "host_deferred"
+        },
+        {
+          "id": "MED:43262666",
+          "title": "Computational and Experimental Design of Renilla muelleri Luciferase Mutants with Improved Reporter Properties.",
+          "year": "2026",
+          "journal": "Biochemistry",
+          "abstract": "Renilla luciferase (RLuc) is a well-known and effective bioluminescent reporter of intracellular and extracellular events that utilizes coelenterazine and its synthetic analogues as substrates in a cofactor-independent reaction. Here, we applied deep-learning-based computational approaches, including AlphaFold2 protein structure modeling and the ProteinMPNN inverse folding neural network, to the directed evolution of the yellow mutant of RLuc from Renilla muelleri (RmY) in order to shift the optimum of its bioluminescence reaction toward higher temperatures, increase its specific activity and thermal stability, and slow its bioluminescence kinetics. Screening of the predicted mutants for desirable traits, followed by the combination of the most effective amino acid substitutions, allowed us to obtain RmY variants with increased bioluminescence activity, a higher reaction temperature optimum, high stability at 37 °C, and slower bioluminescence kinetics. The mutant with enhanced bioluminescence activity and thermal stability, named TRmY, was shown to be a more effective reporter in comparison with the original RmY under constitutive expression in the human cell line HEK293, which is especially suitable for applications involving small-animal imaging when used in combination with the CTZ-v substrate. The newly designed mutants demonstrated the high potential of modern bioinformatic approaches in protein science and their utility for the improvement of both in vitro and in vivo bioluminescence assays involving RLuc.",
+          "authors": "Larionova MD, Eremeeva EV, Ivanisenko NV, Burakova LP, Natashin PV, Korotov IA, Markova SV, Ivanisenko VA, Vysotski ES.",
+          "doi": "10.1021/acs.biochem.6c00724",
+          "pmcid": "",
+          "oa": false,
+          "citations": 0,
+          "license": "",
+          "url": "https://europepmc.org/article/MED/43262666",
+          "authorDetails": [
+            {
+              "fullName": "Larionova MD",
+              "lastName": "Larionova",
+              "firstName": "Marina D",
+              "initials": "MD",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Photobiology Laboratory, Institute of Biophysics of Siberian Branch of the Russian Academy of Sciences, Federal Research Center \"Krasnoyarsk Science Center\" of Siberian Branch of the Russian Academy of Sciences, Krasnoyarsk660036, Russia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Eremeeva EV",
+              "lastName": "Eremeeva",
+              "firstName": "Elena V",
+              "initials": "EV",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Photobiology Laboratory, Institute of Biophysics of Siberian Branch of the Russian Academy of Sciences, Federal Research Center \"Krasnoyarsk Science Center\" of Siberian Branch of the Russian Academy of Sciences, Krasnoyarsk660036, Russia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ivanisenko NV",
+              "lastName": "Ivanisenko",
+              "firstName": "Nikita V",
+              "initials": "NV",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Photobiology Laboratory, Institute of Biophysics of Siberian Branch of the Russian Academy of Sciences, Federal Research Center \"Krasnoyarsk Science Center\" of Siberian Branch of the Russian Academy of Sciences, Krasnoyarsk660036, Russia."
+                  },
+                  {
+                    "affiliation": "Institute of Cytology and Genetics of Siberian Branch of the Russian Academy of Sciences, Novosibirsk630090, Russia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Burakova LP",
+              "lastName": "Burakova",
+              "firstName": "Ludmila P",
+              "initials": "LP",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2548-9837"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Photobiology Laboratory, Institute of Biophysics of Siberian Branch of the Russian Academy of Sciences, Federal Research Center \"Krasnoyarsk Science Center\" of Siberian Branch of the Russian Academy of Sciences, Krasnoyarsk660036, Russia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Natashin PV",
+              "lastName": "Natashin",
+              "firstName": "Pavel V",
+              "initials": "PV",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Photobiology Laboratory, Institute of Biophysics of Siberian Branch of the Russian Academy of Sciences, Federal Research Center \"Krasnoyarsk Science Center\" of Siberian Branch of the Russian Academy of Sciences, Krasnoyarsk660036, Russia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Korotov IA",
+              "lastName": "Korotov",
+              "firstName": "Igor A",
+              "initials": "IA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Photobiology Laboratory, Institute of Biophysics of Siberian Branch of the Russian Academy of Sciences, Federal Research Center \"Krasnoyarsk Science Center\" of Siberian Branch of the Russian Academy of Sciences, Krasnoyarsk660036, Russia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Markova SV",
+              "lastName": "Markova",
+              "firstName": "Svetlana V",
+              "initials": "SV",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Photobiology Laboratory, Institute of Biophysics of Siberian Branch of the Russian Academy of Sciences, Federal Research Center \"Krasnoyarsk Science Center\" of Siberian Branch of the Russian Academy of Sciences, Krasnoyarsk660036, Russia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ivanisenko VA",
+              "lastName": "Ivanisenko",
+              "firstName": "Vladimir A",
+              "initials": "VA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Photobiology Laboratory, Institute of Biophysics of Siberian Branch of the Russian Academy of Sciences, Federal Research Center \"Krasnoyarsk Science Center\" of Siberian Branch of the Russian Academy of Sciences, Krasnoyarsk660036, Russia."
+                  },
+                  {
+                    "affiliation": "Institute of Cytology and Genetics of Siberian Branch of the Russian Academy of Sciences, Novosibirsk630090, Russia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Vysotski ES",
+              "lastName": "Vysotski",
+              "firstName": "Eugene S",
+              "initials": "ES",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5884-3081"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Photobiology Laboratory, Institute of Biophysics of Siberian Branch of the Russian Academy of Sciences, Federal Research Center \"Krasnoyarsk Science Center\" of Siberian Branch of the Russian Academy of Sciences, Krasnoyarsk660036, Russia."
+                  }
+                ]
+              }
+            }
+          ],
+          "publicationDate": "2026-12-31",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-31",
+          "printPublicationDate": "2026-12",
+          "pubTypes": [
+            "IM",
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "mammalian"
+            ],
+            "evolution-method": [],
+            "nature": [],
+            "innovation-de": [
+              "stability"
+            ],
+            "application": [
+              "imaging",
+              "basic-tools"
+            ]
+          },
+          "topics": [
+            "directed-evolution"
+          ],
+          "publisherImageStatus": "host_deferred",
+          "figure": {
+            "url": "assets/publisher/331c0946be922096aa1744220e509d1b.png",
+            "kind": "期刊目录图",
+            "provider": "publisher-rss",
+            "source": "https://pubs.acs.org/bichaw/article/doi/10.1021/acs.biochem.6c00724/5503828/Computational-and-Experimental-Design-of-Renilla",
+            "feedSource": "https://pubs.acs.org/rss/bichaw/asap.xml",
+            "doi": "10.1021/acs.biochem.6c00724",
+            "match": "exact-doi",
+            "evidence": "Publisher-designated RSS article image",
+            "caption": "出版社官方 RSS 为该 DOI 提供的期刊配图。",
+            "storage": "local",
+            "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/bichaw/pap/10.1021_acs.biochem.6c00724/1/bi6c00724_0008.png",
+            "sha256": "331c0946be922096aa1744220e509d1bb3d3efa087c7a2fd6241e62131663c32",
+            "checkedAt": "2027-01-01T10:20:23.812175+00:00"
+          }
+        },
+        {
+          "id": "MED:43259628",
+          "title": "Deep Learning-Assisted Directed Evolution Enhances the Catalytic Activity of Maltotetraose-Forming Amylase.",
+          "year": "2026",
+          "journal": "Journal of agricultural and food chemistry",
+          "abstract": "Maltotetraose-forming amylases (MFAses) preferentially release maltotetraose from starch, enabling the production of oligosaccharides of defined chain length. MFAps-ΔCBM, which lacks its carbohydrate-binding module, has favorable product specificity and thermal stability. To improve its activity, we first represented mutant sequences using protein language model embeddings and then combined transfer learning with iterative experimental feedback to prioritize candidates. Four screening rounds yielded 11 mutants with higher crude-enzyme activity than the parent. In the fourth round, leave-one-out predictions agreed with the measured direction of change for 12 of 15 mutants (80.0%). Further assays showed that E160A, F174L, and G158D/F174L increased crude-enzyme activity by 22.0%, 38.2%, and 66.3%, respectively, relative to the parent. Finally, molecular dynamics simulations explored the structural basis of the mutation effects. Overall, this workflow supports enzyme engineering when experimental data are limited.",
+          "authors": "Fu C, Li D, Tian Y, Kong H, Li C, Gu Z, Li Z.",
+          "doi": "10.1021/acs.jafc.6c15166",
+          "pmcid": "",
+          "oa": false,
+          "citations": 0,
+          "license": "",
+          "url": "https://europepmc.org/article/MED/43259628",
+          "authorDetails": [
+            {
+              "fullName": "Fu C",
+              "lastName": "Fu",
+              "firstName": "Chengjun",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Food Science and Resources, Jiangnan University, Wuxi214122, China."
+                  },
+                  {
+                    "affiliation": "School of Food Science and Technology, Jiangnan University, Wuxi214122, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li D",
+              "lastName": "Li",
+              "firstName": "Danyang",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Food Science and Resources, Jiangnan University, Wuxi214122, China."
+                  },
+                  {
+                    "affiliation": "School of Food Science and Technology, Jiangnan University, Wuxi214122, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tian Y",
+              "lastName": "Tian",
+              "firstName": "Yixiong",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Food Science and Resources, Jiangnan University, Wuxi214122, China."
+                  },
+                  {
+                    "affiliation": "School of Food Science and Technology, Jiangnan University, Wuxi214122, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kong H",
+              "lastName": "Kong",
+              "firstName": "Haocun",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Future Food Technology, JITRI, Yixing214200, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li C",
+              "lastName": "Li",
+              "firstName": "Caiming",
+              "initials": "C",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1594-515X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Food Science and Resources, Jiangnan University, Wuxi214122, China."
+                  },
+                  {
+                    "affiliation": "School of Food Science and Technology, Jiangnan University, Wuxi214122, China."
+                  },
+                  {
+                    "affiliation": "Institute of Future Food Technology, JITRI, Yixing214200, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gu Z",
+              "lastName": "Gu",
+              "firstName": "Zhengbiao",
+              "initials": "Z",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Food Science and Resources, Jiangnan University, Wuxi214122, China."
+                  },
+                  {
+                    "affiliation": "School of Food Science and Technology, Jiangnan University, Wuxi214122, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li Z",
+              "lastName": "Li",
+              "firstName": "Zhaofeng",
+              "initials": "Z",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7571-1083"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Food Science and Resources, Jiangnan University, Wuxi214122, China."
+                  },
+                  {
+                    "affiliation": "School of Food Science and Technology, Jiangnan University, Wuxi214122, China."
+                  },
+                  {
+                    "affiliation": "Institute of Future Food Technology, JITRI, Yixing214200, China."
+                  }
+                ]
+              }
+            }
+          ],
+          "publicationDate": "2026-12-31",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-31",
+          "printPublicationDate": "2026-12",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "evolution-method": [
+              "ml-computational"
+            ],
+            "nature": [],
+            "innovation-de": [
+              "stability"
+            ],
+            "application": [
+              "protein-function"
+            ]
+          },
+          "topics": [
+            "directed-evolution",
+            "enzyme-engineering"
+          ],
+          "publisherImageStatus": "host_deferred",
+          "figure": {
+            "url": "assets/publisher/3269856a64a102035f039d2a9baddd04.png",
+            "kind": "期刊目录图",
+            "provider": "publisher-rss",
+            "source": "https://pubs.acs.org/jafcau/article/doi/10.1021/acs.jafc.6c15166/5503303/Deep-Learning-Assisted-Directed-Evolution-Enhances",
+            "feedSource": "https://pubs.acs.org/rss/jafcau/asap.xml",
+            "doi": "10.1021/acs.jafc.6c15166",
+            "match": "exact-doi",
+            "evidence": "Publisher-designated RSS article image",
+            "caption": "出版社官方 RSS 为该 DOI 提供的期刊配图。",
+            "storage": "local",
+            "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/jafcau/pap/10.1021_acs.jafc.6c15166/1/jf6c15166_0009.png",
+            "sha256": "3269856a64a102035f039d2a9baddd0476cdf36f26bfca3f57643f1ceba77dd7",
+            "checkedAt": "2027-01-01T10:20:23.812175+00:00"
+          }
+        },
         {
           "id": "PPR:PPR1406102",
           "title": "Enzyme Pre-organization Enables In Vivo Redox Cycle Using Synthetic Cofactors",
@@ -46290,7 +46909,7 @@
               "authorAffiliationDetailsList": {
                 "authorAffiliation": [
                   {
-                    "affiliation": "Division of Interdisciplinary Bioscience & Bioengineering, Pohang University of Science and Technology(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673, Republic of Korea."
+                    "affiliation": "Division of Interdisciplinary Bioscience & Bioengineering, Pohang University of Science and Technology(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk, 37673, Republic of Korea."
                   }
                 ]
               }
@@ -46303,7 +46922,7 @@
               "authorAffiliationDetailsList": {
                 "authorAffiliation": [
                   {
-                    "affiliation": "Division of Interdisciplinary Bioscience & Bioengineering, Pohang University of Science and Technology(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673, Republic of Korea."
+                    "affiliation": "Division of Interdisciplinary Bioscience & Bioengineering, Pohang University of Science and Technology(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk, 37673, Republic of Korea."
                   }
                 ]
               }
@@ -46316,7 +46935,7 @@
               "authorAffiliationDetailsList": {
                 "authorAffiliation": [
                   {
-                    "affiliation": "Department of Chemical Engineering, Pohang University of Science and Technology, Pohang, Republic of Korea(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673, Republic of Korea."
+                    "affiliation": "Department of Chemical Engineering, Pohang University of Science and Technology, Pohang, Republic of Korea(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk, 37673, Republic of Korea."
                   }
                 ]
               }
@@ -46329,7 +46948,7 @@
               "authorAffiliationDetailsList": {
                 "authorAffiliation": [
                   {
-                    "affiliation": "Division of Interdisciplinary Bioscience & Bioengineering, Pohang University of Science and Technology(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673, Republic of Korea; Department of Life Sciences, Pohang University of Science and Technology, Pohang, Republic of Korea(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673, Republic of Korea. Electronic address: sukim@postech.ac.kr."
+                    "affiliation": "Division of Interdisciplinary Bioscience & Bioengineering, Pohang University of Science and Technology(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk, 37673, Republic of Korea; Department of Life Sciences, Pohang University of Science and Technology, Pohang, Republic of Korea(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk, 37673, Republic of Korea. Electronic address: sukim@postech.ac.kr."
                   }
                 ]
               }
@@ -47548,10 +48167,10 @@
           "abstract": "N6-methyladenosine (m6A) is a critical RNA modification, but tools to manipulate it in cells remain limited. Current m6A demethylases (FTO and ALKBH5) exhibit low catalytic efficiencies, hindering their applications in epitranscriptomic research and biotechnology. Here we develop a fluorescence-based directed evolution platform that enables rapid screening of m6A demethylases with enhanced activities. Using this platform, we developed FTO-818, an evolved FTO variant with 13-fold increased catalytic efficiency compared with wild-type FTO. FTO-818 demonstrates enhanced demethylation performance both on biological RNAs in vitro and when overexpressed in human cells. Furthermore, we constructed a targeted m6A editor dCas13b-FTO-818 that achieves site-specific demethylation of m6A from individual messenger RNAs and long noncoding RNA with greater efficiency than the wild-type FTO-based editor. Targeted m6A demethylation by dCas13b-FTO-818 shows more pronounced functional modulations on m6A-mediated processes including RNA stability and alternative splicing. This directed evolution platform and the resulting FTO-818 enzyme expand the toolkit for investigating m6A biology and potentially advancing epitranscriptomic biotechnology.",
           "authors": "Wang CH, Teng C, Bao JL, Zhou H.",
           "doi": "10.1038/s41592-026-03365-7",
-          "pmcid": "",
-          "oa": false,
+          "pmcid": "PMC13926340",
+          "oa": true,
           "citations": 0,
-          "license": "",
+          "license": "cc by-nc-nd",
           "url": "https://europepmc.org/article/MED/43149757",
           "authorDetails": [
             {
@@ -47625,6 +48244,7 @@
           "onlinePublicationDate": "2026-12-07",
           "printPublicationDate": "2026-12",
           "pubTypes": [
+            "research-article",
             "Journal Article"
           ],
           "categories": {
@@ -47648,6 +48268,12 @@
           "topics": [
             "directed-evolution"
           ],
+          "figure": {
+            "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/53db/13926340/e000b1eda4b3/nihms-2229558-f0007.webp",
+            "kind": "正文插图",
+            "caption": "Extended Data Fig. 1 | Characterizations of promising FTO variants from the second round of directed evolution. ( A ) Reproducibility test for selected FTO variants using FA assay with cell lysates. Data are presented as mean ± SD with  n  = 3 biological replicates. The two-tailed  t -test was used to assess the statistical significance of the difference between the two samples, with the p value indicated as  ns  for  P  ≥ 0.05, * for  P  < 0.05, ** for  P  < 0.01, or *** for  P  < 0.001. The exact p values were reported in the Source Data file. ( B ) Genotypes of the seven FTO variants identified as positive hits in the reproducibility test shown in ( A ) are listed. ( C ) Shown are FA assay results of purified FTO-753, FTO-761, FTO-818, and FTO-836, comparing to FTO-701, under a series of diluted enzyme concentrations. Data are presented as mean ± SD with  n  = 3 biological replicates. The  t -test and p values are reported as described in ( A ).",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13926340/"
+          },
           "publisherImageStatus": "no_graphic_detected"
         },
         {
@@ -48874,7 +49500,7 @@
           "abstract": "Directed evolution enables the catalytic functions of enzymes to be improved through iterative rounds of mutagenesis and screening. The identification of an enzyme with a detectable level of activity serves as a universal requirement for the development of any new-to-nature biocatalytic reaction. However, validation of these initial hits can be challenging due to the low levels of activity exhibited by unoptimized enzymes for non-native reactions. Here we show that liquid chromatography-mass spectrometry (LC-MS) coupled with a chiral stationary phase provides a highly sensitive method for enantioselectivity determination, enabling unambiguous validation of trace enzymatic activity that would otherwise remain unexplored. Using this approach, we identified the nonheme iron oxygenase 4-hydroxyphenylpyruvate dioxygenase from Streptomyces avermitilis (SavHPPD) as a promising scaffold for enantioselective intermolecular C(sp3)─H azidation. Chiral LC-MS analysis was then utilized in combination with a high-throughput fluorogenic assay in a two-stage evolutionary campaign, yielding an engineered azidase that catalyzes the formation of chiral azide products in up to 85% yield and 92% enantiomeric excess (e.e.). This work expands the scope of enzymatic C(sp3)─H functionalization and, more importantly, establishes a general analytical strategy that will greatly facilitate the discovery and development of new biocatalytic reactions.",
           "authors": "Zhang JG, Huang X.",
           "doi": "10.1002/anie.7315722",
-          "pmcid": "",
+          "pmcid": "PMC13926193",
           "oa": false,
           "citations": 0,
           "license": "",
@@ -48917,6 +49543,7 @@
           "onlinePublicationDate": "2026-11-30",
           "printPublicationDate": "2026-11",
           "pubTypes": [
+            "research-article",
             "Journal Article"
           ],
           "categories": {
@@ -57203,10 +57830,10 @@
           "abstract": "Galactose oxidases (GalOxs) are copper-radical enzymes that selectively oxidize primary alcohols, yet the structure-function determinants governing their catalytic efficiency and substrate scope remain incompletely understood, particularly in bacterial enzymes. Here, we combine biochemical and structural characterization with directed evolution of PsGalOx from Pseudarthrobacter siccitolerans. Spectroscopic analysis showed that PsGalOx can form the catalytically competent Cu-(II)-tyrosyl radical state. The enzyme also displays an unusual modular architecture comprising two tandem carbohydrate-binding modules (CBMs). The enzyme preferentially oxidizes d-galactose and d-galactose-containing oligo- and polysaccharides. Functional analyses reveal distinct roles for the two CBM32 domains: CBM32-I enhances polysaccharide binding but limits soluble expression, whereas CBM32-II primarily contributes to protein stability. During directed evolution with d-galactose, recombination between the homologous CBMs generated chimeric single-CBM variants enriched primarily through increased soluble production rather than intrinsic catalytic improvement. Subsequent screening with benzyl alcohol as a model noncarbohydrate substrate selected second-shell substitutions near the copper center that increased intrinsic catalytic turnover and broadened substrate scope. The final variant, 14G3, exhibited approximately 40-, 900-, and 1800-fold higher catalytic efficiencies (k cat/K m) than WT toward d-galactose, 5-hydroxymethylfurfural, and benzyl alcohol, respectively, while retaining the primary copper coordination geometry. These findings identify accessory-domain architecture and second-shell composition as distinct engineering levers for improving soluble enzyme production and catalytic performance in a modular bacterial copper radical oxidase (CRO).",
           "authors": "Taborda A, Frazão T, Lopes TH, Dias C, Folgosa F, Rénio M, Conceição C, Ventura MR, Sancho F, Borges PT, Martins LO.",
           "doi": "10.1021/cbe.6c00167",
-          "pmcid": "",
-          "oa": false,
+          "pmcid": "PMC13918520",
+          "oa": true,
           "citations": 0,
-          "license": "",
+          "license": "cc by",
           "url": "https://europepmc.org/article/MED/43256192",
           "authorDetails": [
             {
@@ -57367,6 +57994,7 @@
           "onlinePublicationDate": "2026-10-11",
           "printPublicationDate": "2026-12",
           "pubTypes": [
+            "research-article",
             "Journal Article"
           ],
           "categories": {
@@ -57390,8 +58018,25 @@
           "topics": [
             "directed-evolution"
           ],
-          "publisherImageStatus": "host_deferred",
           "figure": {
+            "url": "assets/publisher/b7bbce2b3f9f855cf6d68920b1cffb36.webp",
+            "kind": "摘要图",
+            "provider": "pmc-cloud",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13918520/",
+            "doi": "10.1021/cbe.6c00167",
+            "pmcid": "PMC13918520",
+            "match": "exact-doi-and-pmcid",
+            "evidence": "JATS explicitly labeled graphical abstract with disclosed media URL",
+            "license": "CC BY",
+            "datasetVersion": 1,
+            "caption": "PMC / 美国国家医学图书馆（NLM）开放数据中的图形摘要。",
+            "storage": "local",
+            "publisherAsset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13918520.1/be6c00167_0009.webp",
+            "sha256": "b7bbce2b3f9f855cf6d68920b1cffb36948f96016c27de35f537ba41894a7756",
+            "checkedAt": "2027-01-01T10:20:23.812175+00:00"
+          },
+          "publisherImageStatus": "host_deferred",
+          "fallbackFigure": {
             "url": "assets/publisher/3dd84274b980aa590881324682370f18.png",
             "kind": "期刊目录图",
             "provider": "publisher-rss",
@@ -60576,6 +61221,128 @@
             "directed-evolution"
           ],
           "publisherImageStatus": "no_graphic_detected"
+        },
+        {
+          "id": "MED:43260782",
+          "title": "Machine learning-guided prioritization of high-activity and thermostable xylanase mutants.",
+          "year": "2026",
+          "journal": "Biodesign research",
+          "abstract": "Xylanases are widely applied in various industrial fields, where thermostability and catalytic efficiency are critical to performance. Although traditional strategies such as directed evolution and rational design have been used for enzyme engineering, they remain limited by extensive screening requirements or reliance on detailed structural information. Machine learning (ML) provides an alternative approach by enabling predictive exploration of vast mutational spaces. However, developing reliable ML-guided mutant prioritization remains challenging for enzyme systems with limited experimental datasets. Therefore, this study focused on improving model reliability and mutant prioritization within a single xylanase system under low-data conditions. To improve the reliability of ML-guided mutant prioritization under low-data conditions, we established a leakage-controlled workflow integrating sequence-based feature representation, nested cross-validation, feature redundancy reduction, and model optimization. This framework was designed to provide a more rigorous assessment of model generalization while maintaining practical utility for prioritizing promising xylanase variants. Following task-specific model selection, the final models were applied to the combinatorial mutant space to independently prioritize candidates for catalytic activity and thermostability. The 50 highest-ranked eligible variants were retained for each property. Experimental evaluation of ten activity-oriented and ten thermostability-oriented combinatorial variants showed that all tested variants exceeded the WT for their respective target properties, with maximum improvements of 5.77-fold in catalytic activity and 2.86-fold in thermostability. This study demonstrates that systematic feature optimization can enhance the utility of ML models as practical ranking and prioritization tools for enriching promising xylanase mutants from large combinatorial sequence spaces.",
+          "authors": "Li Z, Lu Y, Zheng J, Yuan Z, Li Y, Han S.",
+          "doi": "10.1016/j.bidere.2026.100112",
+          "pmcid": "",
+          "oa": false,
+          "citations": 0,
+          "license": "",
+          "url": "https://europepmc.org/article/MED/43260782",
+          "authorDetails": [
+            {
+              "fullName": "Li Z",
+              "lastName": "Li",
+              "firstName": "Zhixuan",
+              "initials": "Z",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Guangdong Key Laboratory of Fermentation and Enzyme Engineering, School of Biology and Biological Engineering, South China University of Technology, Guangzhou, 510640, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lu Y",
+              "lastName": "Lu",
+              "firstName": "Yutong",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Guangdong Key Laboratory of Fermentation and Enzyme Engineering, School of Biology and Biological Engineering, South China University of Technology, Guangzhou, 510640, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zheng J",
+              "lastName": "Zheng",
+              "firstName": "Jia",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Wuliangye Yibin Co., Ltd, Yibin, Sichuan, 644000, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Yuan Z",
+              "lastName": "Yuan",
+              "firstName": "Zijia",
+              "initials": "Z",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Guangdong Key Laboratory of Fermentation and Enzyme Engineering, School of Biology and Biological Engineering, South China University of Technology, Guangzhou, 510640, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li Y",
+              "lastName": "Li",
+              "firstName": "Yuxi",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Guangdong Key Laboratory of Fermentation and Enzyme Engineering, School of Biology and Biological Engineering, South China University of Technology, Guangzhou, 510640, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Han S",
+              "lastName": "Han",
+              "firstName": "Shuangyan",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Guangdong Key Laboratory of Fermentation and Enzyme Engineering, School of Biology and Biological Engineering, South China University of Technology, Guangzhou, 510640, China."
+                  }
+                ]
+              }
+            }
+          ],
+          "publicationDate": "2026-09-24",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-09-24",
+          "printPublicationDate": "2026-12",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "evolution-method": [
+              "ml-computational"
+            ],
+            "nature": [],
+            "innovation-de": [
+              "stability"
+            ],
+            "application": []
+          },
+          "topics": [
+            "directed-evolution"
+          ],
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1327347",
@@ -74330,7 +75097,7 @@
           "doi": "10.1007/s00284-026-05018-6",
           "pmcid": "",
           "oa": false,
-          "citations": 0,
+          "citations": 1,
           "license": "",
           "url": "https://europepmc.org/article/MED/42340456",
           "authorDetails": [
@@ -82371,7 +83138,7 @@
           "title": "Additive baselines furnish no evidence for epistasis learning by MULTI-evolve",
           "year": "2026",
           "journal": "",
-          "abstract": "Recent work from Tran et al. (Science, 2026) introduced MULTI-evolve, a framework for protein engineering that combines single-mutant nomination via a protein language model (PLM) or a deep mutational scan (DMS), experimental single- and double-mutant characterization, and neural networks to engineer hyperactive multimutant proteins across distinct phenotypes. The authors attribute the framework's performance to \"epistasis-aware modeling\" and claim that their neural networks \"learn the epistatic landscape\" and \"identify synergistic interactions\" from limited double-mutant training data. Additive models—which make multimutant predictions via adding together single-mutant predictions—cannot, by definition, represent epistasis, making them a natural null baseline for such claims. Here we show that MULTI-evolve's multimutant predictions are almost perfectly correlated with those of an additive model across all three engineering applications presented in Tran et al. (the APEX peroxidase, the dCasRx RNA-targeting CRISPR effector, and the HuABC2 anti-CD122 antibody), such that the engineering of multimutants carried with MULTI-evolve reduces to combining beneficial mutations with the largest additive effects—a standard protein engineering strategy for over four decades. We also find that MULTI-evolve's neural networks do not outperform an additive model on held-out validation set predictions, and do not even represent epistasis in their training data. Finally, we revisit a DMS benchmark finding presented in Tran et al. as evidence of epistasis learning and show that the same pattern is expected even under a null additive model, due to an elementary statistical phenomenon; when we fit an additive model to the benchmark data, it reproduces the reported pattern. More broadly, our findings underscore the need to benchmark models for machine learning-guided directed evolution against additive null baselines before attributing performance to learned epistasis.",
+          "abstract": "Recent work from Tran  et al . (2026a) introduced MULTI-evolve, a framework for protein engineering that combines single-mutant nomination via a protein language model (PLM) or a deep mutational scan (DMS), experimental single- and double-mutant characterization, and neural networks to engineer hyperactive multimutant proteins across distinct phenotypes. The authors attribute the framework’s performance to “epistasis-aware modeling” and claim that their neural networks “learn the epistatic landscape” and “identify synergistic interactions” from limited double-mutant training data. Additive models—which make multimutant predictions via adding together single-mutant predictions—cannot, by definition, represent epistasis, making them a natural null baseline for such claims. Here we show that MULTI-evolve’s multimutant predictions are almost perfectly correlated with those of an additive model across all three engineering applications presented in Tran  et al . (2026a) (the APEX peroxidase, the dCasRx RNA-targeting CRISPR effector, and the HuABC2 anti-CD122 antibody), such that the engineering of multimutants carried with MULTI-evolve reduces to combining beneficial mutations with the largest additive effects—a standard protein engineering strategy for over four decades. We also find that MULTI-evolve’s neural networks do not outperform an additive model on held-out validation set predictions, and do not even represent epistasis in their training data. Finally, we revisit a DMS benchmark finding presented in Tran  et al . (2026a) as evidence of epistasis learning and show that the same pattern is expected even under a null additive model, due to an elementary statistical phenomenon; when we fit an additive model to the benchmark data, it reproduces the reported pattern. More broadly, our findings underscore the need to benchmark models for machine learning-guided directed evolution against additive null baselines before attributing performance to learned epistasis.",
           "authors": "Visani GM, Verma A, DeWitt WS.",
           "doi": "10.64898/2026.04.23.719915",
           "pmcid": "",
@@ -102188,17 +102955,202 @@
           "publisherImageStatus": "host_deferred"
         }
       ],
-      "total": 374,
+      "total": 378,
       "cursor": null,
-      "query": "TITLE_ABS:\"directed evolution\" AND TITLE_ABS:(protein OR enzyme) AND FIRST_PDATE:[2025-12-31 TO 2026-12-31]",
+      "query": "TITLE_ABS:\"directed evolution\" AND TITLE_ABS:(protein OR enzyme) AND FIRST_PDATE:[2026-01-01 TO 2027-01-01]",
       "complete": true,
-      "updated": "2026-12-31T09:24:32.555064+00:00",
+      "updated": "2027-01-01T09:44:53.355577+00:00",
       "crossrefCount": 50,
-      "crossrefUpdated": "2026-12-31T09:25:18.605101+00:00",
-      "imageCount": 120
+      "crossrefUpdated": "2027-01-01T09:46:19.390334+00:00",
+      "imageCount": 123
     },
     "enzyme-engineering": {
       "papers": [
+        {
+          "id": "MED:43259628",
+          "title": "Deep Learning-Assisted Directed Evolution Enhances the Catalytic Activity of Maltotetraose-Forming Amylase.",
+          "year": "2026",
+          "journal": "Journal of agricultural and food chemistry",
+          "abstract": "Maltotetraose-forming amylases (MFAses) preferentially release maltotetraose from starch, enabling the production of oligosaccharides of defined chain length. MFAps-ΔCBM, which lacks its carbohydrate-binding module, has favorable product specificity and thermal stability. To improve its activity, we first represented mutant sequences using protein language model embeddings and then combined transfer learning with iterative experimental feedback to prioritize candidates. Four screening rounds yielded 11 mutants with higher crude-enzyme activity than the parent. In the fourth round, leave-one-out predictions agreed with the measured direction of change for 12 of 15 mutants (80.0%). Further assays showed that E160A, F174L, and G158D/F174L increased crude-enzyme activity by 22.0%, 38.2%, and 66.3%, respectively, relative to the parent. Finally, molecular dynamics simulations explored the structural basis of the mutation effects. Overall, this workflow supports enzyme engineering when experimental data are limited.",
+          "authors": "Fu C, Li D, Tian Y, Kong H, Li C, Gu Z, Li Z.",
+          "doi": "10.1021/acs.jafc.6c15166",
+          "pmcid": "",
+          "oa": false,
+          "citations": 0,
+          "license": "",
+          "url": "https://europepmc.org/article/MED/43259628",
+          "authorDetails": [
+            {
+              "fullName": "Fu C",
+              "lastName": "Fu",
+              "firstName": "Chengjun",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Food Science and Resources, Jiangnan University, Wuxi214122, China."
+                  },
+                  {
+                    "affiliation": "School of Food Science and Technology, Jiangnan University, Wuxi214122, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li D",
+              "lastName": "Li",
+              "firstName": "Danyang",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Food Science and Resources, Jiangnan University, Wuxi214122, China."
+                  },
+                  {
+                    "affiliation": "School of Food Science and Technology, Jiangnan University, Wuxi214122, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tian Y",
+              "lastName": "Tian",
+              "firstName": "Yixiong",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Food Science and Resources, Jiangnan University, Wuxi214122, China."
+                  },
+                  {
+                    "affiliation": "School of Food Science and Technology, Jiangnan University, Wuxi214122, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kong H",
+              "lastName": "Kong",
+              "firstName": "Haocun",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Future Food Technology, JITRI, Yixing214200, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li C",
+              "lastName": "Li",
+              "firstName": "Caiming",
+              "initials": "C",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1594-515X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Food Science and Resources, Jiangnan University, Wuxi214122, China."
+                  },
+                  {
+                    "affiliation": "School of Food Science and Technology, Jiangnan University, Wuxi214122, China."
+                  },
+                  {
+                    "affiliation": "Institute of Future Food Technology, JITRI, Yixing214200, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gu Z",
+              "lastName": "Gu",
+              "firstName": "Zhengbiao",
+              "initials": "Z",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Food Science and Resources, Jiangnan University, Wuxi214122, China."
+                  },
+                  {
+                    "affiliation": "School of Food Science and Technology, Jiangnan University, Wuxi214122, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li Z",
+              "lastName": "Li",
+              "firstName": "Zhaofeng",
+              "initials": "Z",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7571-1083"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "State Key Laboratory of Food Science and Resources, Jiangnan University, Wuxi214122, China."
+                  },
+                  {
+                    "affiliation": "School of Food Science and Technology, Jiangnan University, Wuxi214122, China."
+                  },
+                  {
+                    "affiliation": "Institute of Future Food Technology, JITRI, Yixing214200, China."
+                  }
+                ]
+              }
+            }
+          ],
+          "publicationDate": "2026-12-31",
+          "datePrecision": "day",
+          "dateSource": "online",
+          "onlinePublicationDate": "2026-12-31",
+          "printPublicationDate": "2026-12",
+          "pubTypes": [
+            "Journal Article"
+          ],
+          "categories": {
+            "type": [
+              "research"
+            ],
+            "host": [
+              "unknown"
+            ],
+            "strategy": [
+              "directed-evolution"
+            ],
+            "nature": [],
+            "innovation-ee": [
+              "stability"
+            ],
+            "application": [
+              "protein-function"
+            ]
+          },
+          "topics": [
+            "directed-evolution",
+            "enzyme-engineering"
+          ],
+          "publisherImageStatus": "host_deferred",
+          "figure": {
+            "url": "assets/publisher/3269856a64a102035f039d2a9baddd04.png",
+            "kind": "期刊目录图",
+            "provider": "publisher-rss",
+            "source": "https://pubs.acs.org/jafcau/article/doi/10.1021/acs.jafc.6c15166/5503303/Deep-Learning-Assisted-Directed-Evolution-Enhances",
+            "feedSource": "https://pubs.acs.org/rss/jafcau/asap.xml",
+            "doi": "10.1021/acs.jafc.6c15166",
+            "match": "exact-doi",
+            "evidence": "Publisher-designated RSS article image",
+            "caption": "出版社官方 RSS 为该 DOI 提供的期刊配图。",
+            "storage": "local",
+            "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/jafcau/pap/10.1021_acs.jafc.6c15166/1/jf6c15166_0009.png",
+            "sha256": "3269856a64a102035f039d2a9baddd0476cdf36f26bfca3f57643f1ceba77dd7",
+            "checkedAt": "2027-01-01T10:20:23.812175+00:00"
+          }
+        },
         {
           "id": "MED:43257571",
           "title": "AI-Assisted Improvement of Aspergillus oryzae β-Galactosidase Using an Ensemble of Protein Language Models.",
@@ -102342,7 +103294,6 @@
           "topics": [
             "enzyme-engineering"
           ],
-          "publisherImageStatus": "host_deferred",
           "figure": {
             "url": "assets/publisher/97be65af8e2db5c0d9c1bfc1271bccea.png",
             "kind": "期刊目录图",
@@ -102357,7 +103308,8 @@
             "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/asbcd6/pap/10.1021_acssynbio.6c00368/1/sb6c00368_abs.png",
             "sha256": "97be65af8e2db5c0d9c1bfc1271bccea3c0e7d50941b57b3a69e1a85058294fb",
             "checkedAt": "2026-12-31T09:51:19.870515+00:00"
-          }
+          },
+          "publisherImageStatus": "host_deferred"
         },
         {
           "id": "PPR:PPR1406282",
@@ -102456,7 +103408,7 @@
               "authorAffiliationDetailsList": {
                 "authorAffiliation": [
                   {
-                    "affiliation": "Division of Interdisciplinary Bioscience & Bioengineering, Pohang University of Science and Technology(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673, Republic of Korea."
+                    "affiliation": "Division of Interdisciplinary Bioscience & Bioengineering, Pohang University of Science and Technology(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk, 37673, Republic of Korea."
                   }
                 ]
               }
@@ -102469,7 +103421,7 @@
               "authorAffiliationDetailsList": {
                 "authorAffiliation": [
                   {
-                    "affiliation": "Division of Interdisciplinary Bioscience & Bioengineering, Pohang University of Science and Technology(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673, Republic of Korea."
+                    "affiliation": "Division of Interdisciplinary Bioscience & Bioengineering, Pohang University of Science and Technology(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk, 37673, Republic of Korea."
                   }
                 ]
               }
@@ -102482,7 +103434,7 @@
               "authorAffiliationDetailsList": {
                 "authorAffiliation": [
                   {
-                    "affiliation": "Department of Chemical Engineering, Pohang University of Science and Technology, Pohang, Republic of Korea(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673, Republic of Korea."
+                    "affiliation": "Department of Chemical Engineering, Pohang University of Science and Technology, Pohang, Republic of Korea(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk, 37673, Republic of Korea."
                   }
                 ]
               }
@@ -102495,7 +103447,7 @@
               "authorAffiliationDetailsList": {
                 "authorAffiliation": [
                   {
-                    "affiliation": "Division of Interdisciplinary Bioscience & Bioengineering, Pohang University of Science and Technology(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673, Republic of Korea; Department of Life Sciences, Pohang University of Science and Technology, Pohang, Republic of Korea(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673, Republic of Korea. Electronic address: sukim@postech.ac.kr."
+                    "affiliation": "Division of Interdisciplinary Bioscience & Bioengineering, Pohang University of Science and Technology(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk, 37673, Republic of Korea; Department of Life Sciences, Pohang University of Science and Technology, Pohang, Republic of Korea(POSTECH), 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk, 37673, Republic of Korea. Electronic address: sukim@postech.ac.kr."
                   }
                 ]
               }
@@ -122235,7 +123187,11 @@
               "fullName": "Xiang R",
               "lastName": "Xiang",
               "firstName": "Ruite",
-              "initials": "R"
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3541-599X"
+              }
             },
             {
               "fullName": "Floor M",
@@ -125191,7 +126147,7 @@
           "doi": "10.1038/s41467-026-69913-z",
           "pmcid": "PMC13062109",
           "oa": true,
-          "citations": 3,
+          "citations": 7,
           "license": "cc by-nc-nd",
           "url": "https://europepmc.org/article/MED/41748636",
           "authorDetails": [
@@ -128819,7 +129775,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 0,
+          "citations": 1,
           "url": "https://doi.org/10.1021/acscatal.6c06176",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1021/acscatal.6c06176",
@@ -130616,14 +131572,14 @@
           "publisherImageStatus": "no_graphic_detected"
         }
       ],
-      "total": 195,
+      "total": 196,
       "cursor": null,
-      "query": "TITLE_ABS:\"enzyme engineering\" AND TITLE_ABS:(\"amino acid\" OR protein) AND FIRST_PDATE:[2025-12-31 TO 2026-12-31]",
+      "query": "TITLE_ABS:\"enzyme engineering\" AND TITLE_ABS:(\"amino acid\" OR protein) AND FIRST_PDATE:[2026-01-01 TO 2027-01-01]",
       "complete": true,
-      "updated": "2026-12-31T09:24:32.555064+00:00",
+      "updated": "2027-01-01T09:44:53.355577+00:00",
       "crossrefCount": 24,
-      "crossrefUpdated": "2026-12-31T09:25:18.605101+00:00",
-      "imageCount": 56
+      "crossrefUpdated": "2027-01-01T09:46:19.390334+00:00",
+      "imageCount": 57
     },
     "ultrasound-prodrug": {
       "papers": [
@@ -132666,7 +133622,7 @@
           "datePrecision": "day",
           "dateSource": "online",
           "onlinePublicationDate": "2026-11-14",
-          "printPublicationDate": "2026-11",
+          "printPublicationDate": "2026-12",
           "pubTypes": [
             "Journal Article"
           ],
@@ -149587,7 +150543,7 @@
           "oa": false,
           "pmcid": "",
           "license": "",
-          "citations": 0,
+          "citations": 1,
           "url": "https://doi.org/10.1016/j.matdes.2026.116299",
           "metadataSource": "crossref",
           "metadataURL": "https://api.crossref.org/works/10.1016/j.matdes.2026.116299",
@@ -151205,16 +152161,16 @@
       ],
       "total": 126,
       "cursor": null,
-      "query": "TITLE_ABS:((ultrasound AND prodrug) OR (\"ultrasound-triggered\" AND (drug OR release)) OR (\"ultrasound triggered\" AND (drug OR release))) AND FIRST_PDATE:[2025-12-31 TO 2026-12-31]",
+      "query": "TITLE_ABS:((ultrasound AND prodrug) OR (\"ultrasound-triggered\" AND (drug OR release)) OR (\"ultrasound triggered\" AND (drug OR release))) AND FIRST_PDATE:[2026-01-01 TO 2027-01-01]",
       "complete": true,
-      "updated": "2026-12-31T09:24:32.555064+00:00",
+      "updated": "2027-01-01T09:44:53.355577+00:00",
       "crossrefCount": 56,
-      "crossrefUpdated": "2026-12-31T09:25:18.605101+00:00",
+      "crossrefUpdated": "2027-01-01T09:46:19.390334+00:00",
       "imageCount": 48
     }
   },
-  "crossrefUpdated": "2026-12-31T09:25:18.605101+00:00",
-  "enrichedAt": "2026-12-31T09:45:25.538554+00:00",
-  "publisherEnrichedAt": "2026-12-31T09:45:25.898946+00:00",
-  "automaticGraphicsAt": "2026-12-31T09:51:19.870515+00:00"
+  "crossrefUpdated": "2027-01-01T09:46:19.390334+00:00",
+  "enrichedAt": "2027-01-01T10:14:21.680985+00:00",
+  "publisherEnrichedAt": "2027-01-01T10:14:21.960624+00:00",
+  "automaticGraphicsAt": "2027-01-01T10:20:23.812175+00:00"
 }
