@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2027-01-01T09:46:19.390334+00:00",
+  "updated": "2027-01-02T09:07:50.269154+00:00",
   "topics": {
     "gce-core": {
-      "lastAttempt": "2027-01-01T09:46:19.390334+00:00",
-      "fromDate": "2026-01-01",
-      "lastSuccess": "2027-01-01T09:46:19.390334+00:00",
+      "lastAttempt": "2027-01-02T09:07:50.269154+00:00",
+      "fromDate": "2026-01-02",
+      "lastSuccess": "2027-01-02T09:07:50.269154+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -14149,9 +14149,9 @@
       ]
     },
     "directed-evolution": {
-      "lastAttempt": "2027-01-01T09:46:19.390334+00:00",
-      "fromDate": "2026-01-01",
-      "lastSuccess": "2027-01-01T09:46:19.390334+00:00",
+      "lastAttempt": "2027-01-02T09:07:50.269154+00:00",
+      "fromDate": "2026-01-02",
+      "lastSuccess": "2027-01-02T09:07:50.269154+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
@@ -23059,15 +23059,30 @@
             "application": [
               "protein-function"
             ]
+          },
+          "figure": {
+            "url": "assets/publisher/3269856a64a102035f039d2a9baddd04.png",
+            "kind": "期刊目录图",
+            "provider": "publisher-rss",
+            "source": "https://pubs.acs.org/jafcau/article/doi/10.1021/acs.jafc.6c15166/5503303/Deep-Learning-Assisted-Directed-Evolution-Enhances",
+            "feedSource": "https://pubs.acs.org/rss/jafcau/asap.xml",
+            "doi": "10.1021/acs.jafc.6c15166",
+            "match": "exact-doi",
+            "evidence": "Publisher-designated RSS article image",
+            "caption": "出版社官方 RSS 为该 DOI 提供的期刊配图。",
+            "storage": "local",
+            "publisherAsset": "https://acs.silverchair-cdn.com/acs/content_public/journal/jafcau/pap/10.1021_acs.jafc.6c15166/1/jf6c15166_0009.png",
+            "sha256": "3269856a64a102035f039d2a9baddd0476cdf36f26bfca3f57643f1ceba77dd7",
+            "checkedAt": "2027-01-01T10:20:23.812175+00:00"
           }
         }
       ]
     },
     "enzyme-engineering": {
-      "lastAttempt": "2027-01-01T09:46:19.390334+00:00",
-      "fromDate": "2026-01-01",
+      "lastAttempt": "2027-01-02T09:07:50.269154+00:00",
+      "fromDate": "2026-01-02",
       "status": "ok",
-      "lastSuccess": "2027-01-01T09:46:19.390334+00:00",
+      "lastSuccess": "2027-01-02T09:07:50.269154+00:00",
       "toDate": "2026-09-30",
       "papers": [
         {
@@ -27828,9 +27843,9 @@
       ]
     },
     "ultrasound-prodrug": {
-      "lastAttempt": "2027-01-01T09:46:19.390334+00:00",
-      "fromDate": "2026-01-01",
-      "lastSuccess": "2027-01-01T09:46:19.390334+00:00",
+      "lastAttempt": "2027-01-02T09:07:50.269154+00:00",
+      "fromDate": "2026-01-02",
+      "lastSuccess": "2027-01-02T09:07:50.269154+00:00",
       "status": "ok",
       "toDate": "2026-09-30",
       "papers": [
